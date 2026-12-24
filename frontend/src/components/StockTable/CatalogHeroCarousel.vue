@@ -130,14 +130,14 @@ const baseUrl = import.meta.env.BASE_URL || '/';
 
 const banners = [
   {
-    id: 'solea',
-    title: 'Paragon Solea',
-    subtitle: 'Elegance & Comfort For Women',
-    tab: 'PARAGON LADIES',
-    brand: 'SOLEA',
-    color: '#9333ea',
-    cloudinaryUrl: 'https://res.cloudinary.com/emxrzem0/image/upload/v1798118513/e-sf/banners/02_solea_cover.webp',
-    filename: '02_solea_cover.webp'
+    id: 'vertex',
+    title: 'Paragon Vertex & Slickers',
+    subtitle: 'Premium PU Footwear for Men',
+    tab: 'Vertex',
+    brand: 'VERTEX',
+    color: '#b45309',
+    cloudinaryUrl: 'https://res.cloudinary.com/emxrzem0/image/upload/v1798118513/e-sf/banners/03_vertex_cover.webp',
+    filename: '03_vertex_cover.webp'
   },
   {
     id: 'paralite',
@@ -150,6 +150,26 @@ const banners = [
     filename: '06_paralite_cover.webp'
   },
   {
+    id: 'solea',
+    title: 'Paragon Solea',
+    subtitle: 'Elegance & Comfort For Women',
+    tab: 'Solea',
+    brand: 'SOLEA',
+    color: '#9333ea',
+    cloudinaryUrl: 'https://res.cloudinary.com/emxrzem0/image/upload/v1798118513/e-sf/banners/02_solea_cover.webp',
+    filename: '02_solea_cover.webp'
+  },
+  {
+    id: 'ptoes',
+    title: 'P-Toes Kids Footwear',
+    subtitle: 'Smart Footwear For Kids & Junior',
+    tab: 'P-TOES',
+    brand: 'P-TOES',
+    color: '#ea580c',
+    cloudinaryUrl: 'https://res.cloudinary.com/emxrzem0/image/upload/v1798118515/e-sf/banners/09_ptoes_cover.webp',
+    filename: '09_ptoes_cover.webp'
+  },
+  {
     id: 'eeken_clogs',
     title: 'Eeken Casual Clogs',
     subtitle: 'Men\'s Collection - Max Comfort #WeekendEveryday',
@@ -158,56 +178,6 @@ const banners = [
     color: '#0d9488',
     cloudinaryUrl: 'https://res.cloudinary.com/emxrzem0/image/upload/v1798118515/e-sf/banners/13_eeken_clogs.webp',
     filename: '13_eeken_clogs.webp'
-  },
-  {
-    id: 'ptoes',
-    title: 'P-Toes Kids Footwear',
-    subtitle: 'Smart Footwear For Kids & Junior',
-    tab: 'P-TOES PARALITE',
-    brand: 'P-TOES',
-    color: '#ea580c',
-    cloudinaryUrl: 'https://res.cloudinary.com/emxrzem0/image/upload/v1798118515/e-sf/banners/09_ptoes_cover.webp',
-    filename: '09_ptoes_cover.webp'
-  },
-  {
-    id: 'vertex',
-    title: 'Paragon Vertex',
-    subtitle: 'Premium PU Footwear for Men',
-    tab: 'PARAGON GENTS',
-    brand: 'VERTEX',
-    color: '#b45309',
-    cloudinaryUrl: 'https://res.cloudinary.com/emxrzem0/image/upload/v1798118513/e-sf/banners/03_vertex_cover.webp',
-    filename: '03_vertex_cover.webp'
-  },
-  {
-    id: 'comfy',
-    title: 'Paragon Comfy',
-    subtitle: 'Ultra Soft Daily Comfort',
-    tab: 'PARAGON GENTS',
-    brand: 'COMFY',
-    color: '#0284c7',
-    cloudinaryUrl: 'https://res.cloudinary.com/emxrzem0/image/upload/v1798118514/e-sf/banners/04_comfy_cover.webp',
-    filename: '04_comfy_cover.webp'
-  },
-  {
-    id: 'escoute',
-    title: 'Escoute Premium Men',
-    subtitle: 'Sophisticated Men\'s PU Collection',
-    tab: 'Escoute',
-    brand: 'ESCOUTE',
-    color: '#475569',
-    cloudinaryUrl: 'https://res.cloudinary.com/emxrzem0/image/upload/v1798118514/e-sf/banners/05_escoute_cover.webp',
-    filename: '05_escoute_cover.webp'
-  },
-  {
-    id: 'meriva',
-    title: 'Meriva by Paragon',
-    subtitle: 'Stylish & Soft Women\'s PU Footwear',
-    tab: 'PARAGON LADIES',
-    brand: 'MERIVA',
-    color: '#db2777',
-    cloudinaryUrl: 'https://res.cloudinary.com/emxrzem0/image/upload/v1798118514/e-sf/banners/07_meriva_cover.webp',
-    filename: '07_meriva_cover.webp'
   },
   {
     id: 'paragon_max',
@@ -221,23 +191,13 @@ const banners = [
   },
   {
     id: 'school_shoes',
-    title: 'Paragon School Shoes',
-    subtitle: 'Durolite All-Weather School Collection',
+    title: 'School Shoes Collection',
+    subtitle: 'Paragon & Durolite All-Weather School Shoes',
     tab: 'School',
     brand: 'SCHOOL',
     color: '#3b82f6',
     cloudinaryUrl: 'https://res.cloudinary.com/emxrzem0/image/upload/v1798118515/e-sf/banners/10_school_shoes_cover.webp',
     filename: '10_school_shoes_cover.webp'
-  },
-  {
-    id: 'tuffboot',
-    title: 'Tuffboot Heavy Duty',
-    subtitle: 'Heavy Duty Industrial & Safety Footwear',
-    tab: 'Safety',
-    brand: 'TUFFBOOT',
-    color: '#dc2626',
-    cloudinaryUrl: 'https://res.cloudinary.com/emxrzem0/image/upload/v1798118515/e-sf/banners/11_tuffboot_cover.webp',
-    filename: '11_tuffboot_cover.webp'
   },
   {
     id: 'eeken_main',
@@ -253,7 +213,7 @@ const banners = [
     id: 'paragon_main',
     title: 'Paragon 2026 Collection',
     subtitle: 'India\'s Most Trusted Footwear Brand',
-    tab: 'PARAGON GENTS',
+    tab: 'PARAGON',
     brand: 'PARAGON',
     color: '#e11d48',
     cloudinaryUrl: 'https://res.cloudinary.com/emxrzem0/image/upload/v1798118513/e-sf/banners/01_paragon_main.webp',

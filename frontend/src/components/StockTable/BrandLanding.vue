@@ -919,27 +919,26 @@
           />
         </div>
 
-      <!-- 4. PARAGON 40% DISCOUNT STRIP: Eye-Catching Marquee -->
+      <!-- 4. SHREE FOOTWEAR WHOLESALE STRIP: Live Stock Marquee -->
       <div class="mt-4 sm:mt-5 px-3 sm:px-6">
-        <div 
-          class="w-full h-14 sm:h-16 rounded-2xl overflow-hidden relative cursor-pointer bg-gradient-to-r from-red-600 via-red-700 to-red-600 shadow-md flex items-center group transition-transform duration-300 hover:scale-[1.01]"
-          @click="selectTab('ParagonDiscount')"
+        <div
+          class="w-full h-14 sm:h-16 rounded-2xl overflow-hidden relative cursor-pointer bg-gradient-to-r from-[#18181b] via-slate-900 to-[#18181b] border border-amber-500/40 shadow-md flex items-center group transition-transform duration-300 hover:scale-[1.01]"
+          @click="selectTab('BrowseAll')"
         >
           <!-- Logo Section -->
-          <div class="w-20 sm:w-28 h-full bg-white flex items-center justify-center rounded-r-2xl border-r-2 border-red-800 z-10 shadow-md px-2 shrink-0">
-            <CachedImage
-              :src="ParagonLogo"
-              alt="Paragon"
+          <div class="w-20 sm:w-28 h-full bg-white flex items-center justify-center rounded-r-2xl border-r-2 border-amber-500 z-10 shadow-md px-2 shrink-0">
+            <img
+              :src="`${baseUrl}assets/logo.png`"
+              alt="Shree Footwear"
               class="h-2/3 w-auto object-contain"
-              transformations="w_200,c_fit"
             />
           </div>
-          
+
           <!-- Moving Marquee Text -->
           <div class="flex-1 h-full overflow-hidden flex items-center relative">
-            <div class="marquee-content text-white font-black font-['Clash_Display'] text-sm sm:text-lg tracking-wider uppercase drop-shadow-md flex whitespace-nowrap">
-              <span class="mx-3">🌟 40% DISCOUNT ON SELECTED ARTICLES - TAP HERE 🌟</span>
-              <span class="mx-3">🌟 40% DISCOUNT ON SELECTED ARTICLES - TAP HERE 🌟</span>
+            <div class="marquee-content text-amber-300 font-black font-['Clash_Display'] text-sm sm:text-base tracking-wider uppercase drop-shadow-md flex whitespace-nowrap">
+              <span class="mx-4">✨ SHREE FOOTWEAR SRIKAKULAM • {{ totalActiveStyles }} STYLES ACROSS {{ totalActiveBrands }} BRANDS — TAP TO BROWSE ALL ✨</span>
+              <span class="mx-4">✨ PARAGON • AJANTA • HAMPER • K-STAR • BROCKKIE • STIMULUS • EEKEN • ACTION ✨</span>
             </div>
           </div>
         </div>
@@ -1149,10 +1148,12 @@
             <div class="flex items-center gap-3">
               <div class="h-8 sm:h-10 w-20 sm:w-28 bg-slate-50 rounded-xl p-1 border border-slate-100 flex items-center justify-center">
                 <CachedImage
+                  v-if="brand.logo"
                   :src="brand.logo"
                   :alt="brand.label"
                   class="h-full w-auto object-contain"
                 />
+                <i v-else :class="[brand.icon || 'fa-solid fa-shoe-prints', brand.iconColor || 'text-amber-600', 'text-lg sm:text-xl']"></i>
               </div>
               <div>
                 <h3 class="text-base sm:text-lg font-black font-['Clash_Display'] text-slate-900 leading-none uppercase">
@@ -1875,6 +1876,7 @@ const XpaniaLogo = `${baseUrl}assets/logos/xpania-logo.png`;
 const hasProductImage = (p) => Boolean(p && getProductImage(p));
 
 const looseGroupNames = [
+  'DELHI LOOSE MALL', 'Local Mall 05%',
   'ASHU', 'PANKAJ PLASTIC', 'TARA', 'J.K Plastic', 'MAGNET', 'MARUTI PLASTICS',
   'AAGAM POLYMER', 'AAGAM POLYMERE', 'A G ENTERPRISES', 'NAV DURGA ENTERPRISES', 'NEXUS', 'R K TRADERS',
   'SRG ENTERPRISES', 'VARDHMAN PLASTICS', 'YASH FOOTWEAR', 'KRISHNA AGENCY', 'SHYAM',
@@ -1883,81 +1885,55 @@ const looseGroupNames = [
 ];
 
 const boxGroupNames = [
+  'HAMPER @5%', 'K-STAR@ 05%', 'ATHROX', 'SUNNY01 & TOSS @12%', 'PU MINI@12%', 'VKG RIDE', 'FENCER@12%',
   'Mini F/w', 'ADDA', 'ADDOXY', 'AIRFAX', 'HITWAY', 'PARIS', 'TEUZ', 'VAISHNO PLASTIC',
   'AGRA', 'R R POLYPLAST', 'AIRSON', 'AMBIKA FOOTWEAR', 'GOKUL FOOTWEAR', 'NEXGEN FOOTWEAR',
-  'Kohinoor', 'UAM FOOTWEAR', 'BROCKKIE', 'Barun', 'VENUS', 'LEO', 'BRIZ FOOTWEAR',
+  'Kohinoor', 'UAM FOOTWEAR', 'BROCKKIE', 'BROCKKIE HAWAI@5%', 'Barun', 'VENUS', 'LEO', 'BRIZ FOOTWEAR',
   'Brij Footwear', 'Ruban F/w', 'SOLA', 'ZYF TEX', 'ORTHO', 'UXO', 'NX KIDS SANDEL', 'GLAMIUM',
-  'Avon International (WOODS)', 'KHADIM', '4WAY SPORT', 'Durolite'
+  'Avon International (WOODS)', 'KHADIM', '4WAY SPORT', 'Durolite', 'DUROLITE SCHOOL SHOES'
 ];
 
+// Tailored to Shree Footwear Srikakulam's live Tally inventory
 const brandTabs = [
-  // 1. All
   { id: 'All', label: 'All Products', icon: 'fa-solid fa-border-all', iconColor: 'text-[#c59b27]' },
-  // 2. New
   { id: 'NewArrivals', label: 'New', icon: 'fa-solid fa-wand-magic-sparkles', iconColor: 'text-amber-500' },
-  // 3. Paragon Gents (Superimposed pill-in-pill + "Gents" text extender)
-  { id: 'PARAGON GENTS', label: 'Paragon Gents', image: ParagonLogo, subLabel: 'Gents', superimposed: true },
-  // 4. Paragon Ladies (Superimposed pill-in-pill + "Ladies" text extender)
-  { id: 'PARAGON LADIES', label: 'Paragon Ladies', image: ParagonLogo, subLabel: 'Ladies', superimposed: true },
-  // 5. Kids (Small sizes: 16x20, 15x20, 21x26, 11x13, 9x11, 2x5, 4x5, etc. across all brands)
-  { id: 'Kids', label: 'Kids', icon: 'fa-solid fa-child-reaching', iconColor: 'text-amber-500' },
-  // 6. Paralite (End-to-end pill logo)
-  { id: 'PARALITE', label: 'Paralite', image: ParaliteLogo, fillLogo: true },
-  // 6. Solea
-  { id: 'Solea', label: 'Solea', image: SoleaLogo, fillLogo: true },
-  // 7. Eeken
-  { id: 'EEKEN', label: 'Eeken', image: EekenLogo, fillLogo: true },
-  // 8. Max
-  { id: 'Max', label: 'Max', image: MaxLogo, fillLogo: true },
-  // 9. Comfy
-  { id: 'Comfy', label: 'Comfy', image: ComfyLogo, fillLogo: true },
-  // 10. P-Toes
-  { id: 'P-TOES', label: 'P-Toes', image: PtoesLogo, fillLogo: true },
-  // 11. Tuffboot
-  { id: 'Tuffboot', label: 'Tuffboot', image: TuffbootLogo, fillLogo: true },
-  // 12. Gumboot
-  { id: 'Gumboot', label: 'Gumboot', image: GumbootLogo, fillLogo: true },
-  // 13. Action
-  { id: 'ACTION', label: 'Action', image: ActionLogo, fillLogo: true },
-  // 14. Cubix
-  { id: 'Cubix', label: 'Cubix', image: CubixLogo, fillLogo: true },
-  // 15. Florex
-  { id: 'Florex', label: 'Florex', image: FlorexLogo, fillLogo: true },
-  // 16. Ajanta
-  { id: 'AJANTA', label: 'Ajanta', image: AjantaLogo, fillLogo: true },
-  // 17. Reliance
-  { id: 'Reliance', label: 'Reliance', image: RelianceLogo, fillLogo: true },
-  // 18. Escoute
-  { id: 'Escoute', label: 'Escoute', image: EscouteLogo, fillLogo: true },
-  // 19. School Shoes
-  { id: 'School', label: 'School', image: SchoolLogo, fillLogo: true },
-  // 20. Stimulus
-  { id: 'Stimulus', label: 'Stimulus', image: StimulusLogo, fillLogo: true },
-  // 21. Walkaholic
-  { id: 'Walkaholic', label: 'Walkaholic', image: WalkaholicLogo, fillLogo: true },
-  // 22. Fender
-  { id: 'Fender', label: 'Fender', image: FenderLogo, fillLogo: true },
-  // 23. Meriva
-  { id: 'Meriva', label: 'Meriva', image: MerivaLogo, fillLogo: true },
-  // 24. Vertex
   { id: 'Vertex', label: 'Vertex', image: VertexLogo, fillLogo: true },
-  // 25. Teuz
-  { id: 'TEUZ', label: 'Teuz', image: TeuzLogo, fillLogo: true },
-  // 26. Paris
-  { id: 'PARIS', label: 'Paris', image: ParisLogo, fillLogo: true },
-  // 27. Brockkie
+  { id: 'PARALITE', label: 'Paralite', image: ParaliteLogo, fillLogo: true },
+  { id: 'Solea', label: 'Solea', image: SoleaLogo, fillLogo: true },
+  { id: 'AJANTA', label: 'Ajanta', image: AjantaLogo, fillLogo: true },
+  { id: 'HAMPER', label: 'Hamper', icon: 'fa-solid fa-shoe-prints', iconColor: 'text-indigo-600' },
+  { id: 'Stimulus', label: 'Stimulus', image: StimulusLogo, fillLogo: true },
+  { id: 'Hawai', label: 'Hawai', icon: 'fa-solid fa-sun', iconColor: 'text-sky-500' },
+  { id: 'K-STAR', label: 'K-Star', icon: 'fa-solid fa-star', iconColor: 'text-amber-500' },
+  { id: 'P-TOES', label: 'P-Toes', image: PtoesLogo, fillLogo: true },
   { id: 'BROCKKIE', label: 'Brockkie', image: BrockkieLogo, fillLogo: true },
-  // 28. Xpania
-  { id: 'XPANIA', label: 'Xpania', image: XpaniaLogo, fillLogo: true },
-  // 29. Tara
-  { id: 'TARA', label: 'Tara', image: TaraLogo, fillLogo: true },
-  // 30. Box Packing
-  { id: 'BoxPacking', label: 'Box Packing', icon: 'fa-solid fa-box', iconColor: 'text-blue-500' },
-  // 31. Loose Packing
-  { id: 'LoosePacking', label: 'Loose Packing', icon: 'fa-solid fa-bag-shopping', iconColor: 'text-purple-500' },
-  // 32. 40% Off
-  { id: 'ParagonDiscount', label: '40% Off', icon: 'fa-solid fa-tags', iconColor: 'text-red-500' },
+  { id: 'Walkaholic', label: 'Walkaholic', image: WalkaholicLogo, fillLogo: true },
+  { id: 'School', label: 'School', image: SchoolLogo, fillLogo: true },
+  { id: 'EEKEN', label: 'Eeken', image: EekenLogo, fillLogo: true },
+  { id: 'Max', label: 'Max', image: MaxLogo, fillLogo: true },
+  { id: 'PARAGON', label: 'Paragon', image: ParagonLogo, fillLogo: true },
+  { id: 'Kids', label: 'Kids', icon: 'fa-solid fa-child-reaching', iconColor: 'text-amber-500' },
+  { id: 'ATHROX', label: 'Athrox', icon: 'fa-solid fa-bolt', iconColor: 'text-rose-500' },
+  { id: 'SUNNY01', label: 'Sunny & Toss', icon: 'fa-solid fa-fire', iconColor: 'text-orange-500' },
+  { id: 'PU MINI', label: 'PU Mini', icon: 'fa-solid fa-socks', iconColor: 'text-pink-500' },
+  { id: 'VKG RIDE', label: 'VKG Ride', icon: 'fa-solid fa-motorcycle', iconColor: 'text-emerald-600' },
+  { id: 'Fender', label: 'Fencer', image: FenderLogo, fillLogo: true },
+  { id: 'ACTION', label: 'Action', image: ActionLogo, fillLogo: true },
+  { id: 'LoosePacking', label: 'Loose Mall', icon: 'fa-solid fa-bag-shopping', iconColor: 'text-purple-500' },
+  { id: 'Polish', label: 'Polish & Care', icon: 'fa-solid fa-spray-can-sparkles', iconColor: 'text-slate-600' },
 ];
+
+const totalActiveBrands = computed(() => {
+  if (!stockData.value) return 0;
+  return stockData.value.filter(g => g.groupName !== '_META_DATA_' && g.groupName !== 'Old No Stock' && (g.products?.length || 0) > 0).length;
+});
+
+const totalActiveStyles = computed(() => {
+  if (!stockData.value) return 0;
+  return stockData.value
+    .filter(g => g.groupName !== '_META_DATA_' && g.groupName !== 'Old No Stock')
+    .reduce((sum, g) => sum + (g.products?.length || 0), 0);
+});
 
 const getCatalogSpecs = (product) => {
   if (!product) return { article: '', size: '', mrp: '', color: null, sole: '' };
@@ -2149,75 +2125,57 @@ const getActiveTabProducts = () => {
   } else if (tab === 'LoosePacking') {
     products = getBrandProducts(looseGroupNames);
   } else if (tab === 'ParagonCore') {
-    products = getBrandProducts(['PARAGON GENTS', 'PARAGON LADIES', 'PARALITE', 'P-TOES', 'Hawai Chappal']);
+    products = getBrandProducts(['Vertex & Slickers @ 05%', 'Paralite @ 05%', 'Solea @ 05%', 'P-Toes @ 05%', 'Hawai @ 05%', 'Paragon @ 05%', 'PARAGON GENTS', 'PARAGON LADIES', 'PARALITE', 'P-TOES', 'Hawai Chappal']);
+  } else if (tab === 'PARAGON') {
+    products = getBrandProducts(['Paragon @ 05%', 'PARAGON', 'Aaram @ 05%', 'RESTO@5%']);
   } else if (tab === 'PARAGON GENTS') {
-    products = getBrandProducts(['PARAGON GENTS', 'PARAGON GENTS 40%']);
+    products = getBrandProducts(['Vertex & Slickers @ 05%', 'Paragon @ 05%', 'PARAGON GENTS', 'PARAGON GENTS 40%']);
   } else if (tab === 'PARAGON LADIES') {
-    products = getBrandProducts(['PARAGON LADIES']);
+    products = getBrandProducts(['Solea @ 05%', 'PARAGON LADIES']);
   } else if (tab === 'Kids') {
     products = getAllKidsProducts();
   } else if (tab === 'PARALITE') {
-    products = getBrandProducts(['PARALITE', 'PARALITE OLD', 'P-TOES PARALITE']);
+    products = getBrandProducts(['Paralite @ 05%', 'PARALITE', 'PARALITE OLD', 'P-TOES PARALITE']);
   } else if (tab === 'Solea') {
-    // Solea products live under PARAGON LADIES group
-    products = getBrandProducts(['PARAGON LADIES', 'SOLEA DISC 40% OFFER']);
+    products = getBrandProducts(['Solea @ 05%', 'Solea & Meriva , Mascara', 'SOLEA DISC 40% OFFER']);
   } else if (tab === 'P-TOES') {
-    products = getBrandProducts(['P-TOES', 'P-TOES PARALITE']);
-  } else if (tab === 'Comfy') {
-    // Comfy is a sub-brand within PARAGON GENTS
-    const all = getBrandProducts(['PARAGON GENTS']);
-    products = all.filter(p => /comfy/i.test(p.productName));
-  } else if (tab === 'Tuffboot') {
-    // Tuffboot products within Safety group
-    const all = getBrandProducts(['Safety']);
-    products = all.filter(p => /tuff\s*boot|tuffboot/i.test(p.productName));
-  } else if (tab === 'Gumboot') {
-    // Gumboot products within Safety group
-    const all = getBrandProducts(['Safety']);
-    products = all.filter(p => /gum\s*boot|gumboot|pvc.*boot/i.test(p.productName));
+    products = getBrandProducts(['P-Toes @ 05%', 'P-TOES', 'P-TOES PARALITE']);
+  } else if (tab === 'Hawai') {
+    products = getBrandProducts(['Hawai @ 05%', 'STYLE HAWAI@5%', 'AISON HAWAI@12%', 'Hawai Chappal']);
+  } else if (tab === 'HAMPER') {
+    products = getBrandProducts(['HAMPER @5%']);
+  } else if (tab === 'K-STAR') {
+    products = getBrandProducts(['K-STAR@ 05%']);
+  } else if (tab === 'BROCKKIE') {
+    products = getBrandProducts(['BROCKKIE HAWAI@5%', 'BROCKKIE']);
+  } else if (tab === 'ATHROX') {
+    products = getBrandProducts(['ATHROX']);
+  } else if (tab === 'SUNNY01') {
+    products = getBrandProducts(['SUNNY01 & TOSS @12%']);
+  } else if (tab === 'PU MINI') {
+    products = getBrandProducts(['PU MINI@12%']);
+  } else if (tab === 'VKG RIDE') {
+    products = getBrandProducts(['VKG RIDE']);
+  } else if (tab === 'Polish') {
+    products = getBrandProducts(['Polissh & Brush @ 18 %', 'Polish Liquid @18%']);
   } else if (tab === 'Stimulus') {
-    products = getBrandProducts(['Stimulus']);
+    products = getBrandProducts(['Stimulus @ 12%', 'Stimulus']);
   } else if (tab === 'Fender') {
-    products = getBrandProducts(['Fencer']);
-  } else if (tab === 'Meriva') {
-    // Meriva products live under PARAGON LADIES
-    const all = getBrandProducts(['PARAGON LADIES']);
-    products = all.filter(p => /meriva/i.test(p.productName));
+    products = getBrandProducts(['FENCER@12%', 'Fencer', 'Fender']);
   } else if (tab === 'Vertex') {
-    // Vertex products live under PARAGON GENTS
-    const all = getBrandProducts(['PARAGON GENTS']);
-    products = all.filter(p => /vertex/i.test(p.productName));
+    products = getBrandProducts(['Vertex & Slickers @ 05%', 'VERTEX, SLICKERS & FENDER']);
   } else if (tab === 'Max' || tab === 'MAX') {
-    // Paragon Max products: dedicated 'Max' group + Max products in PARAGON GENTS & PARAGON
-    const isMaxProduct = (name) => /\b(max|prg\s*max|pg\s*max|pargon\s*max)\b/i.test(name) || /paragon\s*max/i.test(name);
-    const maxGroup = getBrandProducts(['Max']);
-    const pgMax = getBrandProducts(['PARAGON GENTS', 'PARAGON']).filter(p => isMaxProduct(p.productName));
-    const seen = new Set();
-    products = [];
-    for (const p of [...maxGroup, ...pgMax]) {
-      if (!seen.has(p.productName)) {
-        seen.add(p.productName);
-        products.push(p);
-      }
-    }
+    products = getBrandProducts(['PARAGON MAX @ 05%', 'Max']);
   } else if (tab === 'ACTION') {
-    products = getBrandProducts(['ACTION']);
+    products = getBrandProducts(['ACTION@5%', 'ACTION']);
   } else if (tab === 'EEKEN') {
-    products = getBrandProducts(['EEKEN']);
+    products = getBrandProducts(['Eeeken @ 05%', 'EEKEN', 'Eeken']);
   } else if (tab === 'AJANTA') {
-    products = getBrandProducts(['AJANTA', 'AJANTA FOOTWEAR']);
-  } else if (tab === 'Cubix') {
-    products = getBrandProducts(['CUBIX', 'CUBIX 2']);
-  } else if (tab === 'Florex') {
-    products = getBrandProducts(['Florex (Swastik)']);
-  } else if (tab === 'Reliance') {
-    products = getBrandProducts(['RELIANCE FOOTWEAR']);
+    products = getBrandProducts(['AJANTA SHOES @ 5%', 'AJANTA', 'AJANTA FOOTWEAR']);
   } else if (tab === 'School') {
-    products = getBrandProducts(['School', 'SCHOOL SHOE DUROLITE']);
+    products = getBrandProducts(['School Shoes @ 05%', 'DUROLITE SCHOOL SHOES', 'School', 'SCHOOL SHOE DUROLITE']);
   } else if (tab === 'Walkaholic') {
-    products = getBrandProducts(['Walkaholic']);
-  } else if (tab === 'XPANIA' || tab === 'Xpania') {
-    products = getBrandProducts(['Xpania']);
+    products = getBrandProducts(['Walkahoic@ 05%', 'Walkaholic']);
   } else {
     products = getBrandProducts([tab]);
   }
@@ -2248,17 +2206,27 @@ const getActiveTabProducts = () => {
 const filteredTabProducts = computed(() => getActiveTabProducts());
 
 const PARAGON_GROUPS = new Set([
+  'Hawai @ 05%',
   'Hawai Chappal',
+  'PARAGON MAX @ 05%',
   'Max',
+  'Paragon @ 05%',
   'PARAGON',
   'Paragon Blot',
   'PARAGON COMFY',
   'PARAGON GENTS',
   'PARAGON GENTS 40%',
+  'Solea @ 05%',
   'PARAGON LADIES',
+  'Paralite @ 05%',
   'PARALITE',
   'PARALITE OLD',
+  'P-Toes @ 05%',
   'P-TOES',
+  'Vertex & Slickers @ 05%',
+  'Stimulus @ 12%',
+  'Walkahoic@ 05%',
+  'School Shoes @ 05%',
   'SOLEA DISC 40% OFFER'
 ]);
 
@@ -2589,11 +2557,21 @@ const paragonCards = [
 ];
 
 const bigBrandCards = [
-  { id: 'Cubix', label: 'Cubix', groupNames: ['CUBIX', 'CUBIX 2'], logo: CubixLogo },
-  { id: 'Florex', label: 'Florex', groupNames: ['Florex (Swastik)'], logo: FlorexLogo },
-  { id: 'ACTION', label: 'Action', groupNames: ['ACTION'], logo: ActionLogo },
-  { id: 'Reliance', label: 'Reliance', groupNames: ['RELIANCE FOOTWEAR'], logo: RelianceLogo },
-  { id: 'EEKEN', label: 'Eeken', groupNames: ['EEKEN'], logo: EekenLogo },
+  { id: 'Vertex', label: 'Vertex & Slickers', groupNames: ['Vertex & Slickers @ 05%'], logo: VertexLogo },
+  { id: 'PARALITE', label: 'Paralite', groupNames: ['Paralite @ 05%'], logo: ParaliteLogo },
+  { id: 'Solea', label: 'Solea', groupNames: ['Solea @ 05%'], logo: SoleaLogo },
+  { id: 'AJANTA', label: 'Ajanta Shoes', groupNames: ['AJANTA SHOES @ 5%'], logo: AjantaLogo },
+  { id: 'HAMPER', label: 'Hamper', groupNames: ['HAMPER @5%'], icon: 'fa-solid fa-shoe-prints', iconColor: 'text-indigo-600' },
+  { id: 'Stimulus', label: 'Stimulus', groupNames: ['Stimulus @ 12%'], logo: StimulusLogo },
+  { id: 'K-STAR', label: 'K-Star', groupNames: ['K-STAR@ 05%'], icon: 'fa-solid fa-star', iconColor: 'text-amber-500' },
+  { id: 'P-TOES', label: 'P-Toes', groupNames: ['P-Toes @ 05%'], logo: PtoesLogo },
+  { id: 'BROCKKIE', label: 'Brockkie Hawai', groupNames: ['BROCKKIE HAWAI@5%'], logo: BrockkieLogo },
+  { id: 'Walkaholic', label: 'Walkaholic', groupNames: ['Walkahoic@ 05%'], logo: WalkaholicLogo },
+  { id: 'School', label: 'School Shoes', groupNames: ['School Shoes @ 05%', 'DUROLITE SCHOOL SHOES'], logo: SchoolLogo },
+  { id: 'EEKEN', label: 'Eeken', groupNames: ['Eeeken @ 05%'], logo: EekenLogo },
+  { id: 'Max', label: 'Paragon Max', groupNames: ['PARAGON MAX @ 05%'], logo: MaxLogo },
+  { id: 'PARAGON', label: 'Paragon', groupNames: ['Paragon @ 05%'], logo: ParagonLogo },
+  { id: 'ACTION', label: 'Action', groupNames: ['ACTION@5%'], logo: ActionLogo },
 ];
 
 const midBrandCards = [

@@ -112,16 +112,48 @@
     ],
     "brands": [
         {
+            "name": "Vertex & Slickers",
+            "logo": "/sf/assets/logos/vertex-logo.png"
+        },
+        {
+            "name": "Paralite",
+            "logo": "/sf/assets/logos/paralite-logo.png"
+        },
+        {
+            "name": "Solea",
+            "logo": "/sf/assets/logos/solea-logo.png"
+        },
+        {
+            "name": "Ajanta",
+            "logo": "/sf/assets/logos/ajanta-transparent-logo.png"
+        },
+        {
+            "name": "Stimulus",
+            "logo": "/sf/assets/logos/stimulus-logo.png"
+        },
+        {
+            "name": "P-Toes",
+            "logo": "/sf/assets/logos/ptoes-pill-logo.png"
+        },
+        {
+            "name": "Brockkie",
+            "logo": "/sf/assets/logos/brockkie-logo.png"
+        },
+        {
+            "name": "Walkaholic",
+            "logo": "/sf/assets/logos/walkaholic-logo.png"
+        },
+        {
+            "name": "Eeken",
+            "logo": "/sf/assets/logos/eeken-logo.png"
+        },
+        {
             "name": "Paragon",
-            "logo": "https://placehold.co/400x400/blue/white?text=Paragon"
+            "logo": "/sf/assets/logos/paragon-transparent-logo.png"
         },
         {
-            "name": "Reliance",
-            "logo": "https://placehold.co/400x400/red/white?text=Reliance"
-        },
-        {
-            "name": "Cubix",
-            "logo": "https://placehold.co/400x400/green/white?text=Cubix"
+            "name": "Action",
+            "logo": "/sf/assets/logos/action-pill-logo.png"
         }
     ],
     "brandGroups": {
