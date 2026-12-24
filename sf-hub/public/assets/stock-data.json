@@ -708,9 +708,8 @@
       {
         "productName": "AJ CEG 1002 Gents 06*10 RED Mrp 135 /-",
         "quantity": 30,
-        "imageUrl": "https://cdn.jsdelivr.net/gh/shree-footwear/sf-photos@main/photos/AJANTA_1002_BLU.jpg",
-        "secondaryImageUrl": "https://res.cloudinary.com/emxrzem0/image/upload/v1798124412/e-sf/products/AJANTA_1002_BLU.jpg",
-        "imageUploadedAt": "2026-12-24T15:01:03.339Z",
+        "imageUrl": null,
+        "secondaryImageUrl": null,
         "firstSeenAt": "2026-10-11T07:47:44.568Z",
         "lastPurchasedAt": "2026-10-11T07:47:44.568Z",
         "inSampleRoom": false,
@@ -966,8 +965,8 @@
       {
         "productName": "AJ CG 21028M/9 Gents BLU 07*08 MRP 300 /-",
         "quantity": 12,
-        "imageUrl": "https://cdn.jsdelivr.net/gh/shree-footwear/sf-photos@main/photos/AJANTA_21028M_BRN.jpg",
-        "secondaryImageUrl": "https://res.cloudinary.com/emxrzem0/image/upload/v1798124414/e-sf/products/AJANTA_21028M_BRN.jpg",
+        "imageUrl": null,
+        "secondaryImageUrl": null,
         "firstSeenAt": "2026-12-24T12:52:39.994Z",
         "lastPurchasedAt": "2026-12-24T12:52:39.994Z",
         "productHistory": [
@@ -976,8 +975,7 @@
             "type": "initial",
             "qty": 12
           }
-        ],
-        "imageUploadedAt": "2026-12-24T15:01:03.339Z"
+        ]
       },
       {
         "productName": "AJ CG 21051/73 Gents 05*09 Mrp 319 /-",
@@ -3098,8 +3096,8 @@
       {
         "productName": "CB 21521 Ladies 05*09 MAR. Mrp 318 /-",
         "quantity": 36,
-        "imageUrl": "https://cdn.jsdelivr.net/gh/shree-footwear/sf-photos@main/photos/BROCKKIE_21521_BLK.jpg",
-        "secondaryImageUrl": "https://res.cloudinary.com/emxrzem0/image/upload/v1798124415/e-sf/products/BROCKKIE_21521_BLK.jpg",
+        "imageUrl": null,
+        "secondaryImageUrl": null,
         "firstSeenAt": "2026-12-24T12:52:39.994Z",
         "lastPurchasedAt": "2026-12-24T12:52:39.994Z",
         "productHistory": [
@@ -3108,8 +3106,7 @@
             "type": "initial",
             "qty": 36
           }
-        ],
-        "imageUploadedAt": "2026-12-24T15:01:03.339Z"
+        ]
       },
       {
         "productName": "CB 21535 Girls 01*04 LAV. Mrp 290 /-",
@@ -3130,8 +3127,8 @@
       {
         "productName": "CB 21562 Ladiea 06*09 CREAM Mrp 339 /-",
         "quantity": 6,
-        "imageUrl": "https://cdn.jsdelivr.net/gh/shree-footwear/sf-photos@main/photos/BROCKKIE_21562_BLK.jpg",
-        "secondaryImageUrl": "https://res.cloudinary.com/emxrzem0/image/upload/v1798124424/e-sf/products/BROCKKIE_21562_BLK.jpg",
+        "imageUrl": null,
+        "secondaryImageUrl": null,
         "firstSeenAt": "2026-12-24T12:52:39.994Z",
         "lastPurchasedAt": "2026-12-24T12:52:39.994Z",
         "productHistory": [
@@ -3140,8 +3137,7 @@
             "type": "initial",
             "qty": 6
           }
-        ],
-        "imageUploadedAt": "2026-12-24T15:01:03.339Z"
+        ]
       },
       {
         "productName": "CB 21576 Ladies 05*09 BISCUIT Mrp 329 /-",
@@ -3351,8 +3347,8 @@
       {
         "productName": "CB 38800 Gents 06*10 GRN Mrp 399 /-",
         "quantity": 30,
-        "imageUrl": "https://cdn.jsdelivr.net/gh/shree-footwear/sf-photos@main/photos/BROCKKIE_38800_BLK.jpg",
-        "secondaryImageUrl": "https://res.cloudinary.com/emxrzem0/image/upload/v1798124430/e-sf/products/BROCKKIE_38800_BLK.jpg",
+        "imageUrl": null,
+        "secondaryImageUrl": null,
         "firstSeenAt": "2026-12-24T12:52:39.994Z",
         "lastPurchasedAt": "2026-12-24T12:52:39.994Z",
         "productHistory": [
@@ -3361,8 +3357,7 @@
             "type": "initial",
             "qty": 30
           }
-        ],
-        "imageUploadedAt": "2026-12-24T15:01:03.339Z"
+        ]
       },
       {
         "productName": "CB 50111 Ladies 06*09 BLK Mrp 399 /-",
@@ -3413,8 +3408,8 @@
       {
         "productName": "CB 60601 GIRLS 01*04 GREY Mrp 279 /-",
         "quantity": 50,
-        "imageUrl": "https://cdn.jsdelivr.net/gh/shree-footwear/sf-photos@main/photos/BROCKKIE_60601_BLK.jpg",
-        "secondaryImageUrl": "https://res.cloudinary.com/emxrzem0/image/upload/v1798124419/e-sf/products/BROCKKIE_60601_BLK.jpg",
+        "imageUrl": null,
+        "secondaryImageUrl": null,
         "firstSeenAt": "2026-12-24T12:52:39.994Z",
         "lastPurchasedAt": "2026-12-24T12:52:39.994Z",
         "productHistory": [
@@ -3423,8 +3418,7 @@
             "type": "initial",
             "qty": 50
           }
-        ],
-        "imageUploadedAt": "2026-12-24T15:01:03.339Z"
+        ]
       },
       {
         "productName": "CB 60604 Ladies 05*09 COFFEE Mrp 329 /-",
@@ -3539,8 +3533,8 @@
       {
         "productName": "CB 74532 Ladies 05*09 LAV. Mrp 349 /-",
         "quantity": 40,
-        "imageUrl": "https://cdn.jsdelivr.net/gh/shree-footwear/sf-photos@main/photos/BROCKKIE_74532_BLK.jpg",
-        "secondaryImageUrl": "https://res.cloudinary.com/emxrzem0/image/upload/v1798124418/e-sf/products/BROCKKIE_74532_BLK.jpg",
+        "imageUrl": null,
+        "secondaryImageUrl": null,
         "firstSeenAt": "2026-12-24T12:52:39.994Z",
         "lastPurchasedAt": "2026-12-24T12:52:39.994Z",
         "productHistory": [
@@ -3549,8 +3543,7 @@
             "type": "initial",
             "qty": 40
           }
-        ],
-        "imageUploadedAt": "2026-12-24T15:01:03.339Z"
+        ]
       },
       {
         "productName": "CB 74559 Ladies 05*09 BEIGE Mrp 349 /-",
@@ -5152,9 +5145,8 @@
       {
         "productName": "Eeken 2149 Gents 07*10 KKI Mrp 305 /-",
         "quantity": 18,
-        "imageUrl": "https://cdn.jsdelivr.net/gh/shree-footwear/sf-photos@main/photos/EEKEN_2149_GENTS_BLK.jpg",
-        "secondaryImageUrl": "https://res.cloudinary.com/emxrzem0/image/upload/v1798119757/e-sf/products/EEKEN_2149_GENTS_BLK.jpg",
-        "imageUploadedAt": "2026-12-24T13:45:58.804Z",
+        "imageUrl": null,
+        "secondaryImageUrl": null,
         "firstSeenAt": "2026-10-11T07:47:44.568Z",
         "lastPurchasedAt": "2026-10-11T07:47:44.568Z",
         "inSampleRoom": false,
@@ -5375,9 +5367,8 @@
       {
         "productName": "Eeken 2141 Gents 07*10 BLK Mrp 350 /-",
         "quantity": 0,
-        "imageUrl": "https://cdn.jsdelivr.net/gh/shree-footwear/sf-photos@main/photos/EEKEN_2141_GENTS_BRT.jpg",
-        "secondaryImageUrl": "https://res.cloudinary.com/emxrzem0/image/upload/v1798119760/e-sf/products/EEKEN_2141_GENTS_BRT.jpg",
-        "imageUploadedAt": "2026-12-24T13:45:58.804Z",
+        "imageUrl": null,
+        "secondaryImageUrl": null,
         "firstSeenAt": null,
         "lastPurchasedAt": null,
         "inSampleRoom": false,
@@ -5393,9 +5384,8 @@
       {
         "productName": "Eeken 4038 Gents 07*10 OLV Mrp 660 /-",
         "quantity": 0,
-        "imageUrl": "https://cdn.jsdelivr.net/gh/shree-footwear/sf-photos@main/photos/EEKEN_4038_BLK.jpg",
-        "secondaryImageUrl": "https://res.cloudinary.com/emxrzem0/image/upload/v1798119758/e-sf/products/EEKEN_4038_BLK.jpg",
-        "imageUploadedAt": "2026-12-24T13:45:58.804Z",
+        "imageUrl": null,
+        "secondaryImageUrl": null,
         "firstSeenAt": null,
         "lastPurchasedAt": null,
         "inSampleRoom": false,
@@ -15495,9 +15485,8 @@
       {
         "productName": "Paralite 1477 Gents 06*10 FGN Mrp 220 /-",
         "quantity": 4,
-        "imageUrl": "https://cdn.jsdelivr.net/gh/shree-footwear/sf-photos@main/photos/PARAGON_1477_BLU.jpg",
-        "secondaryImageUrl": "https://res.cloudinary.com/emxrzem0/image/upload/v1798119779/e-sf/products/PARAGON_1477_BLU.jpg",
-        "imageUploadedAt": "2026-12-24T13:45:58.804Z",
+        "imageUrl": null,
+        "secondaryImageUrl": null,
         "firstSeenAt": "2026-10-11T07:47:44.568Z",
         "lastPurchasedAt": null,
         "inSampleRoom": false,
@@ -15513,9 +15502,8 @@
       {
         "productName": "Paralite 1477 Gents 06*10 FGN Mrp 229.50 /-",
         "quantity": -6,
-        "imageUrl": "https://cdn.jsdelivr.net/gh/shree-footwear/sf-photos@main/photos/PARAGON_1477_BLU.jpg",
-        "secondaryImageUrl": "https://res.cloudinary.com/emxrzem0/image/upload/v1798119779/e-sf/products/PARAGON_1477_BLU.jpg",
-        "imageUploadedAt": "2026-12-24T13:45:58.804Z",
+        "imageUrl": null,
+        "secondaryImageUrl": null,
         "firstSeenAt": "2026-10-11T07:47:44.568Z",
         "lastPurchasedAt": "2026-10-11T07:47:44.568Z",
         "inSampleRoom": false,
@@ -15536,8 +15524,8 @@
       {
         "productName": "Paralite 1477 Gents 06*10 FGN Mrp 239.50 /-",
         "quantity": 6,
-        "imageUrl": "https://cdn.jsdelivr.net/gh/shree-footwear/sf-photos@main/photos/PARAGON_1477_BLU.jpg",
-        "secondaryImageUrl": "https://res.cloudinary.com/emxrzem0/image/upload/v1798119779/e-sf/products/PARAGON_1477_BLU.jpg",
+        "imageUrl": null,
+        "secondaryImageUrl": null,
         "firstSeenAt": "2026-12-24T12:52:39.994Z",
         "lastPurchasedAt": "2026-12-24T12:52:39.994Z",
         "productHistory": [
@@ -15546,8 +15534,7 @@
             "type": "initial",
             "qty": 6
           }
-        ],
-        "imageUploadedAt": "2026-12-24T13:45:58.804Z"
+        ]
       },
       {
         "productName": "Paralite 1477 Gents 06*10 Mrp 229 /-",
@@ -16183,8 +16170,8 @@
       {
         "productName": "Paralite 16048 Gents 06*10 MIG Mrp 319.50 /-",
         "quantity": 12,
-        "imageUrl": "https://cdn.jsdelivr.net/gh/shree-footwear/sf-photos@main/photos/Core-16048-BLK.png",
-        "secondaryImageUrl": "https://res.cloudinary.com/emxrzem0/image/upload/v1798119758/e-sf/products/Core-16048-BLK.png",
+        "imageUrl": "https://res.cloudinary.com/emxrzem0/image/upload/v1798118511/e-sf/Core-16048-MIG.png",
+        "secondaryImageUrl": "https://res.cloudinary.com/emxrzem0/image/upload/v1798118511/e-sf/Core-16048-MIG.png",
         "imageUploadedAt": "2026-12-24T13:45:58.804Z",
         "firstSeenAt": "2026-10-11T07:47:44.568Z",
         "lastPurchasedAt": "2026-10-11T07:47:44.568Z",
@@ -16265,8 +16252,8 @@
       {
         "productName": "Paralite 16049 Gents 06*10 RYB Mrp 319.50 /-",
         "quantity": 30,
-        "imageUrl": "https://cdn.jsdelivr.net/gh/shree-footwear/sf-photos@main/photos/Core-16049-BLK.png",
-        "secondaryImageUrl": "https://res.cloudinary.com/emxrzem0/image/upload/v1798119761/e-sf/products/Core-16049-BLK.png",
+        "imageUrl": "https://res.cloudinary.com/emxrzem0/image/upload/v1798118513/e-sf/Core-16049-RYB.png",
+        "secondaryImageUrl": "https://res.cloudinary.com/emxrzem0/image/upload/v1798118513/e-sf/Core-16049-RYB.png",
         "firstSeenAt": "2026-12-24T12:52:39.994Z",
         "lastPurchasedAt": "2026-12-24T12:52:39.994Z",
         "productHistory": [
@@ -16275,15 +16262,13 @@
             "type": "initial",
             "qty": 30
           }
-        ],
-        "imageUploadedAt": "2026-12-24T13:45:58.804Z"
+        ]
       },
       {
         "productName": "Paralite 16049 Gents 06*10 RYB Mrp 335 /-",
         "quantity": 33,
-        "imageUrl": "https://cdn.jsdelivr.net/gh/shree-footwear/sf-photos@main/photos/Core-16049-BLK.png",
-        "secondaryImageUrl": "https://res.cloudinary.com/emxrzem0/image/upload/v1798119761/e-sf/products/Core-16049-BLK.png",
-        "imageUploadedAt": "2026-12-24T13:45:58.804Z",
+        "imageUrl": "https://res.cloudinary.com/emxrzem0/image/upload/v1798118513/e-sf/Core-16049-RYB.png",
+        "secondaryImageUrl": "https://res.cloudinary.com/emxrzem0/image/upload/v1798118513/e-sf/Core-16049-RYB.png",
         "firstSeenAt": "2026-10-11T07:47:44.568Z",
         "lastPurchasedAt": null,
         "inSampleRoom": false,
@@ -17219,8 +17204,8 @@
       {
         "productName": "P-Toes 16048 Boys 02*05 MIG Mrp 295 /-",
         "quantity": 12,
-        "imageUrl": "https://cdn.jsdelivr.net/gh/shree-footwear/sf-photos@main/photos/P_TOES_16048_2X5_BLK.jpg",
-        "secondaryImageUrl": "https://res.cloudinary.com/emxrzem0/image/upload/v1798119786/e-sf/products/P_TOES_16048_2X5_BLK.jpg",
+        "imageUrl": "https://res.cloudinary.com/emxrzem0/image/upload/v1798118511/e-sf/Core-16048-MIG.png",
+        "secondaryImageUrl": "https://res.cloudinary.com/emxrzem0/image/upload/v1798118511/e-sf/Core-16048-MIG.png",
         "imageUploadedAt": "2026-12-24T13:45:58.804Z",
         "firstSeenAt": "2026-10-11T07:47:44.568Z",
         "lastPurchasedAt": null,
@@ -17237,8 +17222,8 @@
       {
         "productName": "P-Toes 16049 Boys 02*05 BLK Mrp 304 /-",
         "quantity": 66,
-        "imageUrl": "https://cdn.jsdelivr.net/gh/shree-footwear/sf-photos@main/photos/PG_4_PARALITE_16049_ROYAL_BLUE_photo_580_04-01-2025_11-30-06.jpg",
-        "secondaryImageUrl": "https://res.cloudinary.com/emxrzem0/image/upload/v1798119786/e-sf/products/PG_4_PARALITE_16049_ROYAL_BLUE_photo_580_04-01-2025_11-30-06.jpg",
+        "imageUrl": "https://res.cloudinary.com/emxrzem0/image/upload/v1798118511/e-sf/Core-16049-BLK.png",
+        "secondaryImageUrl": "https://res.cloudinary.com/emxrzem0/image/upload/v1798118511/e-sf/Core-16049-BLK.png",
         "firstSeenAt": "2026-12-24T12:52:39.994Z",
         "lastPurchasedAt": "2026-12-24T12:52:39.994Z",
         "productHistory": [
@@ -21908,8 +21893,8 @@
       {
         "productName": "Vertex 650006 Gents 06*10 BNR Mrp 274 /-",
         "quantity": 36,
-        "imageUrl": "https://cdn.jsdelivr.net/gh/shree-footwear/sf-photos@main/photos/VERTEX_650006_6X10_BLU.jpg",
-        "secondaryImageUrl": "https://res.cloudinary.com/emxrzem0/image/upload/v1798119796/e-sf/products/VERTEX_650006_6X10_BLU.jpg",
+        "imageUrl": null,
+        "secondaryImageUrl": null,
         "firstSeenAt": "2026-12-24T12:52:39.994Z",
         "lastPurchasedAt": "2026-12-24T12:52:39.994Z",
         "productHistory": [
@@ -21918,15 +21903,13 @@
             "type": "initial",
             "qty": 36
           }
-        ],
-        "imageUploadedAt": "2026-12-24T13:45:58.804Z"
+        ]
       },
       {
         "productName": "Vertex 650006 Gents 06*10 BRT Mrp 259 /-",
         "quantity": 48,
-        "imageUrl": "https://cdn.jsdelivr.net/gh/shree-footwear/sf-photos@main/photos/VERTEX_650006_6X10_BLU.jpg",
-        "secondaryImageUrl": "https://res.cloudinary.com/emxrzem0/image/upload/v1798119796/e-sf/products/VERTEX_650006_6X10_BLU.jpg",
-        "imageUploadedAt": "2026-12-24T13:45:58.804Z",
+        "imageUrl": null,
+        "secondaryImageUrl": null,
         "firstSeenAt": "2026-10-11T07:47:44.568Z",
         "lastPurchasedAt": "2026-12-24T12:52:39.994Z",
         "inSampleRoom": false,
@@ -21947,9 +21930,8 @@
       {
         "productName": "Vertex 650006 Gents 06*10 Mrp 269 /-",
         "quantity": -23,
-        "imageUrl": "https://cdn.jsdelivr.net/gh/shree-footwear/sf-photos@main/photos/VERTEX_650006_6X10_BLU.jpg",
-        "secondaryImageUrl": "https://res.cloudinary.com/emxrzem0/image/upload/v1798119796/e-sf/products/VERTEX_650006_6X10_BLU.jpg",
-        "imageUploadedAt": "2026-12-24T13:45:58.804Z",
+        "imageUrl": null,
+        "secondaryImageUrl": null,
         "firstSeenAt": null,
         "lastPurchasedAt": null,
         "inSampleRoom": false,
@@ -21965,9 +21947,8 @@
       {
         "productName": "Vertex 650006 Gents 06*10 SAG Mrp 255 /-",
         "quantity": 12,
-        "imageUrl": "https://cdn.jsdelivr.net/gh/shree-footwear/sf-photos@main/photos/VERTEX_650006_6X10_BLU.jpg",
-        "secondaryImageUrl": "https://res.cloudinary.com/emxrzem0/image/upload/v1798119796/e-sf/products/VERTEX_650006_6X10_BLU.jpg",
-        "imageUploadedAt": "2026-12-24T13:45:58.804Z",
+        "imageUrl": null,
+        "secondaryImageUrl": null,
         "firstSeenAt": "2026-04-07T08:08:50.998Z",
         "lastPurchasedAt": "2026-10-11T07:47:44.568Z",
         "inSampleRoom": false,
@@ -22042,9 +22023,8 @@
       {
         "productName": "Vertex 650006 Gents 08*10 BRT Mrp 259 /-",
         "quantity": 72,
-        "imageUrl": "https://cdn.jsdelivr.net/gh/shree-footwear/sf-photos@main/photos/VERTEX_650006_6X10_BLU.jpg",
-        "secondaryImageUrl": "https://res.cloudinary.com/emxrzem0/image/upload/v1798119796/e-sf/products/VERTEX_650006_6X10_BLU.jpg",
-        "imageUploadedAt": "2026-12-24T13:45:58.804Z",
+        "imageUrl": null,
+        "secondaryImageUrl": null,
         "firstSeenAt": "2026-10-11T07:47:44.568Z",
         "lastPurchasedAt": "2026-12-24T12:52:39.994Z",
         "inSampleRoom": false,
@@ -22065,9 +22045,8 @@
       {
         "productName": "Vertex 650006 Gents 08*10 JBL Mrp 255 /-",
         "quantity": 30,
-        "imageUrl": "https://cdn.jsdelivr.net/gh/shree-footwear/sf-photos@main/photos/VERTEX_650006_6X10_BLU.jpg",
-        "secondaryImageUrl": "https://res.cloudinary.com/emxrzem0/image/upload/v1798119796/e-sf/products/VERTEX_650006_6X10_BLU.jpg",
-        "imageUploadedAt": "2026-12-24T13:45:58.804Z",
+        "imageUrl": null,
+        "secondaryImageUrl": null,
         "firstSeenAt": "2026-10-11T07:47:44.568Z",
         "lastPurchasedAt": "2026-10-11T07:47:44.568Z",
         "inSampleRoom": false,
@@ -22485,8 +22464,8 @@
       {
         "productName": "Vertex 650064 Gents 06*10 MSD Mrp 270 /-",
         "quantity": 24,
-        "imageUrl": "https://cdn.jsdelivr.net/gh/shree-footwear/sf-photos@main/photos/VERTEX_650064_GENTS_6X9_BNR.jpg",
-        "secondaryImageUrl": "https://res.cloudinary.com/emxrzem0/image/upload/v1798119803/e-sf/products/VERTEX_650064_GENTS_6X9_BNR.jpg",
+        "imageUrl": null,
+        "secondaryImageUrl": null,
         "firstSeenAt": "2026-12-24T12:52:39.994Z",
         "lastPurchasedAt": "2026-12-24T12:52:39.994Z",
         "productHistory": [
@@ -22495,8 +22474,7 @@
             "type": "initial",
             "qty": 24
           }
-        ],
-        "imageUploadedAt": "2026-12-24T13:45:58.804Z"
+        ]
       },
       {
         "productName": "Vertex 650080 Gents 08*10 BRN Mrp 330 /-",
@@ -23450,9 +23428,8 @@
       {
         "productName": "Vertex 6670 Gents 06*10 BRN Mrp 325 /-",
         "quantity": 24,
-        "imageUrl": "https://cdn.jsdelivr.net/gh/shree-footwear/sf-photos@main/photos/PG_VERTEX_6670_TAN_photo_99_14-08-2024_12-58-15.jpg",
-        "secondaryImageUrl": "https://res.cloudinary.com/emxrzem0/image/upload/v1798119806/e-sf/products/PG_VERTEX_6670_TAN_photo_99_14-08-2024_12-58-15.jpg",
-        "imageUploadedAt": "2026-12-24T13:45:58.804Z",
+        "imageUrl": null,
+        "secondaryImageUrl": null,
         "firstSeenAt": "2026-04-07T08:08:50.998Z",
         "lastPurchasedAt": null,
         "inSampleRoom": false,
@@ -23697,8 +23674,8 @@
       {
         "productName": "Vertex 6689 Gents 06*10 TAN Mrp 305 /-",
         "quantity": 12,
-        "imageUrl": "https://cdn.jsdelivr.net/gh/shree-footwear/sf-photos@main/photos/PARAGON_6689_BRN.jpg",
-        "secondaryImageUrl": "https://res.cloudinary.com/emxrzem0/image/upload/v1798124426/e-sf/products/PARAGON_6689_BRN.jpg",
+        "imageUrl": null,
+        "secondaryImageUrl": null,
         "firstSeenAt": "2026-12-24T12:52:39.994Z",
         "lastPurchasedAt": "2026-12-24T12:52:39.994Z",
         "productHistory": [
@@ -23707,14 +23684,13 @@
             "type": "initial",
             "qty": 12
           }
-        ],
-        "imageUploadedAt": "2026-12-24T15:01:03.339Z"
+        ]
       },
       {
         "productName": "Vertex 6689 Gents 06*10 TAN Mrp 325 /-",
         "quantity": 24,
-        "imageUrl": "https://cdn.jsdelivr.net/gh/shree-footwear/sf-photos@main/photos/PARAGON_6689_BRN.jpg",
-        "secondaryImageUrl": "https://res.cloudinary.com/emxrzem0/image/upload/v1798124426/e-sf/products/PARAGON_6689_BRN.jpg",
+        "imageUrl": null,
+        "secondaryImageUrl": null,
         "firstSeenAt": "2026-12-24T12:52:39.994Z",
         "lastPurchasedAt": "2026-12-24T12:52:39.994Z",
         "productHistory": [
@@ -23723,8 +23699,7 @@
             "type": "initial",
             "qty": 24
           }
-        ],
-        "imageUploadedAt": "2026-12-24T15:01:03.339Z"
+        ]
       },
       {
         "productName": "Vertex 6708 06*10 Mrp 249 /-",
@@ -25118,9 +25093,8 @@
       {
         "productName": "Vertex 650006 Gents 06*10 BNR Mrp 255 /-",
         "quantity": 0,
-        "imageUrl": "https://cdn.jsdelivr.net/gh/shree-footwear/sf-photos@main/photos/VERTEX_650006_6X10_BLU.jpg",
-        "secondaryImageUrl": "https://res.cloudinary.com/emxrzem0/image/upload/v1798119796/e-sf/products/VERTEX_650006_6X10_BLU.jpg",
-        "imageUploadedAt": "2026-12-24T13:45:58.804Z",
+        "imageUrl": null,
+        "secondaryImageUrl": null,
         "firstSeenAt": null,
         "lastPurchasedAt": null,
         "inSampleRoom": false,
@@ -25154,9 +25128,8 @@
       {
         "productName": "Vertex 650006 Gents 06*10 BRT Mrp 255 /-",
         "quantity": 0,
-        "imageUrl": "https://cdn.jsdelivr.net/gh/shree-footwear/sf-photos@main/photos/VERTEX_650006_6X10_BLU.jpg",
-        "secondaryImageUrl": "https://res.cloudinary.com/emxrzem0/image/upload/v1798119796/e-sf/products/VERTEX_650006_6X10_BLU.jpg",
-        "imageUploadedAt": "2026-12-24T13:45:58.804Z",
+        "imageUrl": null,
+        "secondaryImageUrl": null,
         "firstSeenAt": null,
         "lastPurchasedAt": null,
         "inSampleRoom": false,
@@ -25262,9 +25235,8 @@
       {
         "productName": "Vertex 650059 Gents 06*10 JBL Mrp 300 /-",
         "quantity": 0,
-        "imageUrl": "https://cdn.jsdelivr.net/gh/shree-footwear/sf-photos@main/photos/VERTEX_650059_GENTS_6X10_BBG.jpg",
-        "secondaryImageUrl": "https://res.cloudinary.com/emxrzem0/image/upload/v1798119803/e-sf/products/VERTEX_650059_GENTS_6X10_BBG.jpg",
-        "imageUploadedAt": "2026-12-24T13:45:58.804Z",
+        "imageUrl": null,
+        "secondaryImageUrl": null,
         "firstSeenAt": "2026-10-11T07:47:44.568Z",
         "lastPurchasedAt": null,
         "inSampleRoom": false,
