@@ -7,15 +7,15 @@
     <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-100/80 px-2.5 sm:px-6 pb-2 transition-all w-full max-w-full overflow-hidden" style="padding-top: max(0.625rem, env(safe-area-inset-top, 0.625rem));">
       <!-- Top Branding & Action Buttons Row -->
       <div class="flex items-center justify-between gap-2 w-full">
-        <!-- Left: e-SF Brand Logo -->
+        <!-- Left: e-SF Horizontal Wordmark Logo -->
         <div 
           class="flex items-center select-none cursor-pointer group py-0.5 shrink-0" 
           @click="selectTab('All')"
           title="e-SF • Shree Footwear"
         >
           <img 
-            :src="`${baseUrl}assets/logo.png`" 
-            alt="SF Logo" 
+            :src="`${baseUrl}assets/logos/e-sf-new-logo.png`" 
+            alt="e-SF Logo" 
             class="h-8 sm:h-10 w-auto max-w-[140px] sm:max-w-[170px] object-contain group-hover:scale-105 transition-transform duration-200" 
           />
         </div>

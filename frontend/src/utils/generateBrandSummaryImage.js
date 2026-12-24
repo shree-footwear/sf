@@ -268,8 +268,8 @@ export async function generateBrandSummaryImage({
 
   // 3. TOP: BRAND LOGO
   const sbeLogoCandidates = [
-    `${prefix}assets/logo.png?v=${Date.now()}`,
     `${prefix}assets/logos/e-sf-new-logo.png?v=${Date.now()}`,
+    `${prefix}assets/logo.png?v=${Date.now()}`,
     `${prefix}e-sf-new-logo.png?v=${Date.now()}`,
     `${prefix}pwa-512x512.png`
   ];

@@ -57,26 +57,18 @@ export function useAnalyzerData() {
     return latest;
   });
 
-  // ─── Strictly Allowed Line Debtors Groups (From Line List + Srikakulam Local) ──
+  // ─── Strictly Allowed Line Debtors Groups (Shree Footwear Srikakulam) ──
   const ALLOWED_LINE_GROUPS_SET = new Set([
-    'BALIMELA,CHITROKUNDA,MALKANGIRI',
-    'Bissam Cuttack',
-    'DURGI-KD-THERUBALI-JK LINE',
-    'GUDARI & GUNUPUR',
-    'Gunupur Line',
-    'Jeypur',
-    'Jk Line',
-    'KALYAN SINGHPUR LINE',
-    'Kashipur Line',
-    'KORAPUT LINE',
-    'Kotpeta Line',
-    'MUNIGUDA & B.CTC LINE',
-    'Parlakhimundi Line',
-    'PARVATHIPURAM',
-    'PHULBAANI LINE',
-    'SRIKAKULAM LOCAL',
-    'Srikakulam Line',
-    'TIKIRI & KASIPUR LINE'
+    'SKLM LOCAL LINE',
+    'SKLM- Parvatipuram Line',
+    'SKLM-PLKD-BATILI',
+    'SKLM-RJM-RANNASTHALAM',
+    'SKLM-TKL-PSA-SMPT-ICCHAPURAM',
+    'SKLM-VIZANAGARAM',
+    'SKML-PKD LINE',
+    'NON RANNING LINE',
+    'Old Balance',
+    'Sundry Debtors'
   ].map(g => g.toLowerCase().trim()));
 
   const isAllowedLineGroup = (gName) => {

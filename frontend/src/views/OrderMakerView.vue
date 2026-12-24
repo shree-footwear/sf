@@ -495,21 +495,22 @@ const photoOnlyMode = ref(true);
 const activeFilter = ref('all');
 
 const categoryList = [
-  { id: 'general', label: 'All', icon: '✨', sampleImg: 'https://res.cloudinary.com/dg365ewal/image/upload/v1773125726/CUSHION_NEW.jpg', brands: [] },
-  { id: 'hawai', label: 'Hawai', icon: '🩴', sampleImg: 'https://res.cloudinary.com/dg365ewal/image/upload/v1773125726/CUSHION_NEW.jpg', brands: ['Hawai Chappal', 'CUSHION'] },
-  { id: 'paragon_gents', label: 'Paragon Gents', icon: '👞', sampleImg: 'https://res.cloudinary.com/dg365ewal/image/upload/v1770909765/1251_BKR.jpg', brands: ['Max', 'PARAGON GENTS', 'Escoute'] },
-  { id: 'paragon_ladies', label: 'Paragon Ladies', icon: '👠', sampleImg: 'https://res.cloudinary.com/dg365ewal/image/upload/v1770548064/16048_MIG.jpg', brands: ['PARAGON LADIES'] },
-  { id: 'paralite', label: 'Paralite', icon: '🔶', sampleImg: 'https://res.cloudinary.com/dg365ewal/image/upload/v1770919216/16048_BLK.jpg', brands: ['PARALITE'] },
-  { id: 'eeken', label: 'Eeken', icon: '🏃', sampleImg: '', brands: ['EEKEN'] },
-  { id: 'cubix', label: 'Cubix', icon: '👟', sampleImg: '', brands: ['CUBIX', 'CUBIX 2'] },
-  { id: 'florex', label: 'Florex', icon: '🌸', sampleImg: '', brands: ['Florex (Swastik)'] },
-  { id: 'action', label: 'Action', icon: '⚡', sampleImg: '', brands: ['ACTION'] },
-  { id: 'reliance', label: 'Reliance', icon: '🔷', sampleImg: '', brands: ['RELIANCE FOOTWEAR'] },
-  { id: 'ajanta', label: 'Ajanta', icon: '👡', sampleImg: '', brands: ['AJANTA'] },
-  { id: 'box_packing', label: 'Box Packing', icon: '📥', sampleImg: '', brands: [...BRAND_LISTS.generalBoxPacking] },
-  { id: 'loose_packing', label: 'Loose Packing', icon: '📦', sampleImg: '', brands: [...BRAND_LISTS.generalLoosePacking] },
-  { id: 'ptos', label: 'P-Toes', icon: '🟠', sampleImg: '', brands: ['P-TOES'] },
-  { id: 'socks', label: 'Socks', icon: '🧦', sampleImg: '', brands: ['Barun', 'Pareek Soucks', 'LEO'] }
+  { id: 'general', label: 'All', icon: '✨', sampleImg: 'https://res.cloudinary.com/emxrzem0/image/upload/v1798118513/e-sf/Core-cushion.png', brands: [] },
+  { id: 'vertex', label: 'Vertex', icon: '👞', sampleImg: 'https://res.cloudinary.com/emxrzem0/image/upload/v1798118511/e-sf/Core-1251-BKR.png', brands: ['Vertex & Slickers @ 05%'] },
+  { id: 'paralite', label: 'Paralite', icon: '🔶', sampleImg: 'https://res.cloudinary.com/emxrzem0/image/upload/v1798118511/e-sf/Core-16048-BLK.png', brands: ['Paralite @ 05%'] },
+  { id: 'solea', label: 'Solea', icon: '👠', sampleImg: 'https://res.cloudinary.com/emxrzem0/image/upload/v1798118508/e-sf/Core-1170.png', brands: ['Solea @ 05%'] },
+  { id: 'ajanta', label: 'Ajanta', icon: '👡', sampleImg: '', brands: ['AJANTA SHOES @ 5%'] },
+  { id: 'hamper', label: 'Hamper', icon: '👟', sampleImg: '', brands: ['HAMPER @5%'] },
+  { id: 'stimulus', label: 'Stimulus', icon: '⚡', sampleImg: '', brands: ['Stimulus @ 12%'] },
+  { id: 'hawai', label: 'Hawai', icon: '🩴', sampleImg: 'https://res.cloudinary.com/emxrzem0/image/upload/v1798118513/e-sf/Core-cushion.png', brands: ['Hawai @ 05%', 'STYLE HAWAI@5%', 'AISON HAWAI@12%'] },
+  { id: 'kstar', label: 'K-Star', icon: '⭐', sampleImg: '', brands: ['K-STAR@ 05%'] },
+  { id: 'ptos', label: 'P-Toes', icon: '🟠', sampleImg: '', brands: ['P-Toes @ 05%'] },
+  { id: 'brockkie', label: 'Brockkie', icon: '🥿', sampleImg: '', brands: ['BROCKKIE HAWAI@5%'] },
+  { id: 'eeken', label: 'Eeken', icon: '🏃', sampleImg: '', brands: ['Eeeken @ 05%'] },
+  { id: 'max', label: 'Max', icon: '🔥', sampleImg: '', brands: ['PARAGON MAX @ 05%'] },
+  { id: 'action', label: 'Action', icon: '⚡', sampleImg: '', brands: ['ACTION@5%'] },
+  { id: 'school', label: 'School', icon: '🎒', sampleImg: '', brands: ['School Shoes @ 05%', 'DUROLITE SCHOOL SHOES'] },
+  { id: 'loose_packing', label: 'Loose Mall', icon: '📦', sampleImg: '', brands: ['DELHI LOOSE MALL', 'Local Mall 05%'] }
 ];
 
 const activeCategoryId = ref('general');
@@ -522,8 +523,8 @@ const COMPULSORY_CORE_ITEMS = [
   {
     matchKey: 'cushion',
     productName: 'CUSHION HAWAI (ALL SIZES)',
-    groupName: 'Hawai Chappal',
-    imageUrl: 'https://res.cloudinary.com/dg365ewal/image/upload/v1773125726/CUSHION_NEW.jpg',
+    groupName: 'Hawai @ 05%',
+    imageUrl: 'https://res.cloudinary.com/emxrzem0/image/upload/v1798118513/e-sf/Core-cushion.png',
     rate: 133,
     suggestedSizes: ['6 to 9 (6x9)', '4 to 5 (4x5)', '5 to 10 (5x10)', '1 to 3 (1x3)', '9 to 13 (9x13)'],
     isCompulsory: true
@@ -531,8 +532,8 @@ const COMPULSORY_CORE_ITEMS = [
   {
     matchKey: '1251',
     productName: 'PARALITE 1251 GENTS BKR',
-    groupName: 'PARALITE',
-    imageUrl: 'https://res.cloudinary.com/dg365ewal/image/upload/v1770909765/1251_BKR.jpg',
+    groupName: 'Paralite @ 05%',
+    imageUrl: 'https://res.cloudinary.com/emxrzem0/image/upload/v1798118511/e-sf/Core-1251-BKR.png',
     rate: 245,
     suggestedSizes: ['6 to 10 (6x10)', '7 to 10 (7x10)', '6 to 9 (6x9)'],
     isCompulsory: true
@@ -540,8 +541,8 @@ const COMPULSORY_CORE_ITEMS = [
   {
     matchKey: '16048_blk',
     productName: 'PARALITE 16048 GENTS BLACK',
-    groupName: 'PARALITE',
-    imageUrl: 'https://res.cloudinary.com/dg365ewal/image/upload/v1770919216/16048_BLK.jpg',
+    groupName: 'Paralite @ 05%',
+    imageUrl: 'https://res.cloudinary.com/emxrzem0/image/upload/v1798118511/e-sf/Core-16048-BLK.png',
     rate: 299.5,
     suggestedSizes: ['6 to 9 (6x9)', '6 to 10 (6x10)', '7 to 10 (7x10)', '2 to 5 (2x5)'],
     isCompulsory: true
@@ -549,8 +550,8 @@ const COMPULSORY_CORE_ITEMS = [
   {
     matchKey: '16048_mig',
     productName: 'PARALITE 16048 GENTS GREEN (MIG)',
-    groupName: 'PARALITE',
-    imageUrl: 'https://res.cloudinary.com/dg365ewal/image/upload/v1770548064/16048_MIG.jpg',
+    groupName: 'Paralite @ 05%',
+    imageUrl: 'https://res.cloudinary.com/emxrzem0/image/upload/v1798118511/e-sf/Core-16048-MIG.png',
     rate: 335,
     suggestedSizes: ['6 to 10 (6x10)', '6 to 9 (6x9)', '7 to 10 (7x10)', '2 to 5 (2x5)'],
     isCompulsory: true
@@ -558,8 +559,8 @@ const COMPULSORY_CORE_ITEMS = [
   {
     matchKey: '16048_blu',
     productName: 'PARALITE 16048 GENTS BLUE',
-    groupName: 'PARALITE',
-    imageUrl: 'https://res.cloudinary.com/dg365ewal/image/upload/v1770919216/16048_BLK.jpg',
+    groupName: 'Paralite @ 05%',
+    imageUrl: 'https://res.cloudinary.com/emxrzem0/image/upload/v1798118511/e-sf/Core-16048-BLK.png',
     rate: 335,
     suggestedSizes: ['6 to 9 (6x9)', '6 to 10 (6x10)', '7 to 10 (7x10)', '2 to 5 (2x5)'],
     isCompulsory: true
@@ -567,8 +568,8 @@ const COMPULSORY_CORE_ITEMS = [
   {
     matchKey: '16049',
     productName: 'PARALITE 16049 GENTS',
-    groupName: 'PARALITE',
-    imageUrl: 'https://res.cloudinary.com/dg365ewal/image/upload/v1770919172/16049_BLK.jpg',
+    groupName: 'Paralite @ 05%',
+    imageUrl: 'https://res.cloudinary.com/emxrzem0/image/upload/v1798118511/e-sf/Core-16049-BLK.png',
     rate: 299.5,
     suggestedSizes: ['6 to 9 (6x9)', '6 to 10 (6x10)', '2 to 5 (2x5)'],
     isCompulsory: true

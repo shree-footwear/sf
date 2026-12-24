@@ -1026,7 +1026,7 @@ export function useStockData(isLocal) {
         const clouds = [
             {
                 name: 'Primary',
-                cloudName: import.meta.env.VITE_CLOUDINARY_CLOUD_NAME || 'dg365ewal',
+                cloudName: import.meta.env.VITE_CLOUDINARY_CLOUD_NAME || 'emxrzem0',
                 uploadPreset: import.meta.env.VITE_CLOUDINARY_UPLOAD_PRESET || 'sf-stock',
                 folder: import.meta.env.VITE_CLOUDINARY_FOLDER || ''
             },

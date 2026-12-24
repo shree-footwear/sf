@@ -162,33 +162,24 @@ import axios from 'axios';
 const STORAGE_KEY = 'sf_latest_stock';
 
 const GROUPS = [
-  { folder: 'Cubix', brands: ['CUBIX', 'CUBIX 2'], onlyWithPhotos: true, minQty: 6, icon: '👟' },
-  { folder: 'Florex', brands: ['Florex (Swastik)'], onlyWithPhotos: true, minQty: 6, icon: '🌸' },
-  { folder: 'Action', brands: ['ACTION'], onlyWithPhotos: true, minQty: 6, icon: '⚡' },
-  { folder: 'Paragon Gents', brands: ['PARAGON GENTS'], onlyWithPhotos: true, minQty: 8, icon: '👞' },
-  { folder: 'Eeken', brands: ['EEKEN'], onlyWithPhotos: true, minQty: 4, icon: '🏃' },
-  { folder: 'Meriva and Paragon Ladies', brands: ['Meriva', 'PARAGON LADIES'], onlyWithPhotos: true, minQty: 4, icon: '👠' },
-  {
-    folder: 'Loose General Packing',
-    brands: ['ASHU', 'PANKAJ PLASTIC', 'TARA', 'J.K Plastic', 'Magnet', 'Maruti Plastics',
-      'AAGAM POLYMER', 'A G ENTERPRISES', 'NAV DURGA ENTERPRISES', 'NEXUS', 'R K TRADERS',
-      'SRG Enterprises', 'Vardhman Plastics', 'YASH FOOTWEAR', 'KRishna Agency', 'SHYAM',
-      'AVTAR V V POLYMERS', 'ATHARV PLASTIC'],
-    onlyWithPhotos: true, minQty: 4, icon: '📦'
-  },
-  {
-    folder: 'Box Packing',
-    brands: ['ADDA', 'ADDOXY', 'AIRFAX', 'Hitway', 'Paris', 'TEUZ', 'VAISHNO PLASTIC',
-      'AGRA', 'R R POLYPLAST', 'AIRSON', 'AMBIKA FOOTWEAR', 'GOKUL FOOTWEAR',
-      'NEXGEN FOOTWEAR', 'KOHINOOR', 'UAM FOOTWEAR', 'BROCKKIE'],
-    onlyWithPhotos: true, minQty: 4, icon: '📥'
-  },
-  { folder: 'Solea Disc 40 Percent Offer', brands: ['SOLEA DISC 40% OFFER'], onlyWithPhotos: true, minQty: 0, icon: '🏷️' },
-  { folder: 'Reliance Footwear', brands: ['RELIANCE FOOTWEAR'], onlyWithPhotos: true, minQty: 4, icon: '🔷' },
-  { folder: 'Paralite', brands: ['PARALITE'], onlyWithPhotos: true, minQty: 8, icon: '🔶' },
-  { folder: 'P-Toes Paralite', brands: ['P-TOES PARALITE'], onlyWithPhotos: true, minQty: 8, icon: '🟠' },
-  { folder: 'Socks', brands: ['BArun', 'PAreek Soucks', 'LEo'], onlyWithPhotos: true, minQty: 0, icon: '🧦' },
-  { folder: 'School Shoe Durolite', brands: ['SCHOOL SHOE DUROLITE'], onlyWithPhotos: true, minQty: 0, icon: '🎒' },
+  { folder: 'Vertex & Slickers', brands: ['Vertex & Slickers @ 05%'], onlyWithPhotos: true, minQty: 4, icon: '👞' },
+  { folder: 'Paralite', brands: ['Paralite @ 05%'], onlyWithPhotos: true, minQty: 4, icon: '🔶' },
+  { folder: 'Solea', brands: ['Solea @ 05%'], onlyWithPhotos: true, minQty: 4, icon: '👠' },
+  { folder: 'Ajanta Shoes', brands: ['AJANTA SHOES @ 5%'], onlyWithPhotos: true, minQty: 4, icon: '👡' },
+  { folder: 'Hamper', brands: ['HAMPER @5%'], onlyWithPhotos: true, minQty: 4, icon: '👟' },
+  { folder: 'Stimulus', brands: ['Stimulus @ 12%'], onlyWithPhotos: true, minQty: 4, icon: '⚡' },
+  { folder: 'Hawai', brands: ['Hawai @ 05%', 'STYLE HAWAI@5%', 'AISON HAWAI@12%'], onlyWithPhotos: true, minQty: 4, icon: '☀️' },
+  { folder: 'K-Star', brands: ['K-STAR@ 05%'], onlyWithPhotos: true, minQty: 4, icon: '⭐' },
+  { folder: 'P-Toes', brands: ['P-Toes @ 05%'], onlyWithPhotos: true, minQty: 4, icon: '🟠' },
+  { folder: 'Brockkie Hawai', brands: ['BROCKKIE HAWAI@5%'], onlyWithPhotos: true, minQty: 4, icon: '🥿' },
+  { folder: 'Walkaholic', brands: ['Walkahoic@ 05%'], onlyWithPhotos: true, minQty: 4, icon: '🚶' },
+  { folder: 'School Shoes', brands: ['School Shoes @ 05%', 'DUROLITE SCHOOL SHOES'], onlyWithPhotos: true, minQty: 2, icon: '🎒' },
+  { folder: 'Eeken', brands: ['Eeeken @ 05%'], onlyWithPhotos: true, minQty: 2, icon: '🏃' },
+  { folder: 'Paragon Max', brands: ['PARAGON MAX @ 05%'], onlyWithPhotos: true, minQty: 2, icon: '🔥' },
+  { folder: 'Paragon', brands: ['Paragon @ 05%', 'Aaram @ 05%', 'RESTO@5%'], onlyWithPhotos: true, minQty: 2, icon: '👞' },
+  { folder: 'Action', brands: ['ACTION@5%'], onlyWithPhotos: true, minQty: 2, icon: '⚡' },
+  { folder: 'Box Packing', brands: ['ATHROX', 'SUNNY01 & TOSS @12%', 'PU MINI@12%', 'VKG RIDE', 'FENCER@12%'], onlyWithPhotos: true, minQty: 2, icon: '📥' },
+  { folder: 'Loose Mall', brands: ['DELHI LOOSE MALL', 'Local Mall 05%'], onlyWithPhotos: true, minQty: 2, icon: '📦' },
 ];
 
 export default {

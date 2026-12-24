@@ -24,9 +24,9 @@
             class="flex items-center gap-1.5 justify-center w-full pointer-events-auto cursor-pointer select-none"
           >
             <img 
-              :src="`${baseUrl}assets/logo.png`" 
-              alt="SF Logo" 
-              class="h-7 sm:h-8 w-auto max-w-[130px] object-contain drop-shadow-xs" 
+              :src="`${baseUrl}assets/logos/e-sf-new-logo.png`" 
+              alt="e-SF Logo" 
+              class="h-7 sm:h-8 w-auto max-w-[140px] object-contain drop-shadow-xs" 
             />
           </div>
           <span v-if="lastSyncFormatted" class="text-[10px] text-slate-500 font-bold tracking-tight mt-0.5 whitespace-nowrap">
