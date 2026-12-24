@@ -10,6 +10,15 @@ on:
       - '!**/ledger-data.json'
       - '!**/*.md'
   workflow_dispatch:
+    inputs:
+      status:
+        description: 'Play Store release status'
+        required: false
+        default: 'completed'
+        type: choice
+        options:
+          - completed
+          - draft
 
 concurrency:
   group: google-play-deploy-sf
@@ -24,6 +33,19 @@ jobs:
     steps:
       - name: Checkout code
         uses: actions/checkout@v4
+
+      - name: Validate required secrets
+        env:
+          HAS_KEYSTORE: ${{ secrets.ANDROID_KEYSTORE_BASE64 != '' }}
+          HAS_SERVICE_ACCOUNT: ${{ secrets.SERVICE_ACCOUNT_JSON != '' }}
+        run: |
+          MISSING=""
+          if [ "$HAS_KEYSTORE" != "true" ]; then MISSING="$MISSING ANDROID_KEYSTORE_BASE64"; fi
+          if [ "$HAS_SERVICE_ACCOUNT" != "true" ]; then MISSING="$MISSING SERVICE_ACCOUNT_JSON"; fi
+          if [ -n "$MISSING" ]; then
+            echo "::error::Missing required GitHub Actions secret(s):$MISSING. Add them under Settings -> Secrets and variables -> Actions."
+            exit 1
+          fi
 
       - name: Set up Node.js
         uses: actions/setup-node@v4
@@ -47,13 +69,16 @@ jobs:
           npx cap sync android
 
       - name: Decode Keystore
+        env:
+          ANDROID_KEYSTORE_BASE64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
         run: |
           mkdir -p frontend/android/app
-          echo "${{ secrets.ANDROID_KEYSTORE_BASE64 }}" | tr -d '\r\n' | sed 's/-----BEGIN CERTIFICATE-----//g' | sed 's/-----END CERTIFICATE-----//g' | base64 --decode > frontend/android/app/release-key.keystore
+          printf '%s' "$ANDROID_KEYSTORE_BASE64" | tr -d '\r\n' | sed 's/-----BEGIN CERTIFICATE-----//g' | sed 's/-----END CERTIFICATE-----//g' | base64 --decode > frontend/android/app/release-key.keystore
 
       - name: Calculate Version Code
         id: version_code
-        run: echo "code=$(( ${{ github.run_number }} + 100000 ))" >> $GITHUB_OUTPUT
+        # Offset above 100013 / 110014 previously uploaded from sahilsync07/sf
+        run: echo "code=$(( ${{ github.run_number }} + 120000 ))" >> "$GITHUB_OUTPUT"
 
       - name: Bump Version Code
         uses: chkfung/android-version-actions@v1.2.3
@@ -65,11 +90,34 @@ jobs:
         working-directory: frontend/android
         run: chmod +x ./gradlew && ./gradlew bundleRelease
 
-      - name: Upload to Play Store
+      - name: Upload signed AAB artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: e-sf-release-aab
+          path: frontend/android/app/build/outputs/bundle/release/app-release.aab
+          if-no-files-found: error
+
+      - name: Upload to Play Store (Internal)
+        id: upload_internal
+        continue-on-error: true
         uses: r0adkll/upload-google-play@v1.1.3
         with:
           serviceAccountJsonPlainText: ${{ secrets.SERVICE_ACCOUNT_JSON }}
           packageName: com.sf.stock.app
           releaseFiles: frontend/android/app/build/outputs/bundle/release/app-release.aab
           track: internal
-          status: completed
+          status: ${{ inputs.status || 'completed' }}
+
+      - name: Wait before retry (Internal)
+        if: steps.upload_internal.outcome == 'failure'
+        run: sleep 30
+
+      - name: Re-attempt Upload to Play Store (Internal)
+        if: steps.upload_internal.outcome == 'failure'
+        uses: r0adkll/upload-google-play@v1.1.3
+        with:
+          serviceAccountJsonPlainText: ${{ secrets.SERVICE_ACCOUNT_JSON }}
+          packageName: com.sf.stock.app
+          releaseFiles: frontend/android/app/build/outputs/bundle/release/app-release.aab
+          track: internal
+          status: ${{ inputs.status || 'completed' }}

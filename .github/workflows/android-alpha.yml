@@ -1,15 +1,21 @@
 name: Build and Release Android App (Alpha)
 
 on:
-  push:
+  workflow_run:
+    workflows: ["Build and Release Android App (Internal)"]
+    types: [completed]
     branches: [main]
-    paths:
-      - 'frontend/**'
-      - '.github/workflows/android-alpha.yml'
-      - '!**/stock-data.json'
-      - '!**/ledger-data.json'
-      - '!**/*.md'
   workflow_dispatch:
+    inputs:
+      status:
+        description: 'Play Store release status (auto tries completed, falls back to draft for draft apps)'
+        required: false
+        default: 'auto'
+        type: choice
+        options:
+          - auto
+          - draft
+          - completed
 
 concurrency:
   group: google-play-deploy-sf
@@ -18,12 +24,26 @@ concurrency:
 jobs:
   build-android:
     runs-on: ubuntu-latest
+    if: ${{ github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success' }}
     permissions:
       contents: write
 
     steps:
       - name: Checkout code
         uses: actions/checkout@v4
+
+      - name: Validate required secrets
+        env:
+          HAS_KEYSTORE: ${{ secrets.ANDROID_KEYSTORE_BASE64 != '' }}
+          HAS_SERVICE_ACCOUNT: ${{ secrets.SERVICE_ACCOUNT_JSON != '' }}
+        run: |
+          MISSING=""
+          if [ "$HAS_KEYSTORE" != "true" ]; then MISSING="$MISSING ANDROID_KEYSTORE_BASE64"; fi
+          if [ "$HAS_SERVICE_ACCOUNT" != "true" ]; then MISSING="$MISSING SERVICE_ACCOUNT_JSON"; fi
+          if [ -n "$MISSING" ]; then
+            echo "::error::Missing required GitHub Actions secret(s):$MISSING. Add them under Settings -> Secrets and variables -> Actions."
+            exit 1
+          fi
 
       - name: Set up Node.js
         uses: actions/setup-node@v4
@@ -47,13 +67,16 @@ jobs:
           npx cap sync android
 
       - name: Decode Keystore
+        env:
+          ANDROID_KEYSTORE_BASE64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
         run: |
           mkdir -p frontend/android/app
-          echo "${{ secrets.ANDROID_KEYSTORE_BASE64 }}" | tr -d '\r\n' | sed 's/-----BEGIN CERTIFICATE-----//g' | sed 's/-----END CERTIFICATE-----//g' | base64 --decode > frontend/android/app/release-key.keystore
+          printf '%s' "$ANDROID_KEYSTORE_BASE64" | tr -d '\r\n' | sed 's/-----BEGIN CERTIFICATE-----//g' | sed 's/-----END CERTIFICATE-----//g' | base64 --decode > frontend/android/app/release-key.keystore
 
       - name: Calculate Version Code
         id: version_code
-        run: echo "code=$(( ${{ github.run_number }} + 110000 ))" >> $GITHUB_OUTPUT
+        # Offset above Internal (120000+) and prior uploads from sahilsync07/sf (110014)
+        run: echo "code=$(( ${{ github.run_number }} + 130000 ))" >> "$GITHUB_OUTPUT"
 
       - name: Bump Version Code
         uses: chkfung/android-version-actions@v1.2.3
@@ -65,7 +88,16 @@ jobs:
         working-directory: frontend/android
         run: chmod +x ./gradlew && ./gradlew bundleRelease
 
-      - name: Upload to Play Store (Alpha)
+      - name: Cooldown buffer to avoid Play Store track collision
+        if: ${{ github.event_name == 'workflow_run' }}
+        run: |
+          echo "Waiting 45s cooldown buffer to ensure previous Google Play edit session is fully closed..."
+          sleep 45
+
+      - name: Upload to Play Store (Alpha - completed)
+        id: upload_alpha_completed
+        if: ${{ (inputs.status || 'auto') != 'draft' }}
+        continue-on-error: true
         uses: r0adkll/upload-google-play@v1.1.3
         with:
           serviceAccountJsonPlainText: ${{ secrets.SERVICE_ACCOUNT_JSON }}
@@ -73,3 +105,31 @@ jobs:
           releaseFiles: frontend/android/app/build/outputs/bundle/release/app-release.aab
           track: alpha
           status: completed
+
+      - name: Wait before Alpha retry/fallback
+        if: ${{ (inputs.status || 'auto') == 'completed' && steps.upload_alpha_completed.outcome == 'failure' || (inputs.status || 'auto') == 'auto' && steps.upload_alpha_completed.outcome == 'failure' }}
+        run: sleep 25
+
+      - name: Retry Upload to Play Store (Alpha - completed)
+        if: ${{ (inputs.status || 'auto') == 'completed' && steps.upload_alpha_completed.outcome == 'failure' }}
+        uses: r0adkll/upload-google-play@v1.1.3
+        with:
+          serviceAccountJsonPlainText: ${{ secrets.SERVICE_ACCOUNT_JSON }}
+          packageName: com.sf.stock.app
+          releaseFiles: frontend/android/app/build/outputs/bundle/release/app-release.aab
+          track: alpha
+          status: completed
+
+      - name: Warn about draft fallback (Alpha)
+        if: ${{ (inputs.status || 'auto') == 'auto' && steps.upload_alpha_completed.outcome == 'failure' }}
+        run: echo "::warning::Alpha upload with status 'completed' failed (likely because com.sf.stock.app is still in Draft state in Play Console). Retrying with status 'draft'."
+
+      - name: Upload to Play Store (Alpha - draft)
+        if: ${{ (inputs.status || 'auto') == 'draft' || ((inputs.status || 'auto') == 'auto' && steps.upload_alpha_completed.outcome == 'failure') }}
+        uses: r0adkll/upload-google-play@v1.1.3
+        with:
+          serviceAccountJsonPlainText: ${{ secrets.SERVICE_ACCOUNT_JSON }}
+          packageName: com.sf.stock.app
+          releaseFiles: frontend/android/app/build/outputs/bundle/release/app-release.aab
+          track: alpha
+          status: draft

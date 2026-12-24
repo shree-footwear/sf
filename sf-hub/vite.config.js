@@ -31,7 +31,7 @@ const fallbackToFrontend = () => {
         const frontendPath = path.resolve(__dirname, '../frontend/src', relativeToSrc);
         
         for (const ext of extensions) {
-          if (fs.existsSync(frontendPath + ext)) {
+          if (fs.existsSync(frontendPath + ext) && fs.statSync(frontendPath + ext).isFile()) {
             return frontendPath + ext; // Share from frontend
           }
         }
@@ -53,6 +53,8 @@ export default defineConfig({
       'vue': path.resolve(__dirname, 'node_modules/vue'),
       'pinia': path.resolve(__dirname, 'node_modules/pinia'),
       'vue-router': path.resolve(__dirname, 'node_modules/vue-router'),
+      'vue3-toastify/dist/index.css': path.resolve(__dirname, '../frontend/src/composables/empty.css'),
+      'vue3-toastify': path.resolve(__dirname, '../frontend/src/composables/useToast.js'),
     }
   },
   build: {
