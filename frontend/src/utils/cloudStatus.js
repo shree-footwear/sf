@@ -1,7 +1,7 @@
 import { ref } from 'vue';
 
-// Cloudinary cloud name (only dieqsg5tr is active; dg365ewal is retired/over-quota)
-export const secondaryCloud = import.meta.env.VITE_CLOUDINARY_SECONDARY_CLOUD_NAME || 'dieqsg5tr';
+// Cloudinary cloud name (only emxrzem0 is active; dg365ewal is retired/over-quota)
+export const secondaryCloud = import.meta.env.VITE_CLOUDINARY_SECONDARY_CLOUD_NAME || 'emxrzem0';
 
 // Reactive health status of the remaining Cloudinary account
 export const isSecondaryCloudDown = ref(false);
@@ -19,7 +19,7 @@ export function markCloudFailed(urlOrCloud) {
 
 /**
  * Returns the best working image URL for a product.
- * Skips any dieqsg5tr URLs if that cloud is marked down.
+ * Skips any emxrzem0 URLs if that cloud is marked down.
  * dg365ewal URLs are always rejected (account retired).
  * @param {Object} product - Product object with imageUrl and/or secondaryImageUrl
  * @returns {string|null} Active image URL or null

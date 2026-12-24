@@ -2,8 +2,8 @@ import { LocalNotifications } from '@capacitor/local-notifications';
 import { Capacitor } from '@capacitor/core';
 import { isNewArrival } from './formatters.js';
 
-const STORAGE_KEY_SEEN = 'sbe_seen_new_arrivals';
-const STORAGE_KEY_LAST_ALERT = 'sbe_last_new_arrival_alert_time';
+const STORAGE_KEY_SEEN = 'sf_seen_new_arrivals';
+const STORAGE_KEY_LAST_ALERT = 'sf_last_new_arrival_alert_time';
 const ALERT_NOTIFICATION_ID = 1001;
 const OLD_SYNC_NOTIFICATION_ID = 1;
 
@@ -219,7 +219,7 @@ export async function checkAndNotifyNewArrivals(catalog, router = null) {
     }
 }
 
-const STORAGE_KEY_SEEN_BROADCASTS = 'sbe_seen_broadcast_notifications';
+const STORAGE_KEY_SEEN_BROADCASTS = 'sf_seen_broadcast_notifications';
 const REMOTE_NOTIFICATIONS_URL = 'https://raw.githubusercontent.com/shree-footwear/sf/refs/heads/main/frontend/public/assets/notifications.json';
 
 /**

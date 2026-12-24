@@ -193,12 +193,12 @@ export const generateLedgerPDF = (ledger, options = {}) => {
   const drawPage1Header = () => {
     doc.setFont(primaryFont, 'bold');
     doc.setFontSize(12);
-    doc.text('M/S.SRI BRUNDABANA ENTERPRISES - (25-26)', pageWidth / 2, 40, { align: 'center' });
+    doc.text('M/S. SHREE FOOTWEAR - (26-27)', pageWidth / 2, 40, { align: 'center' });
     
     doc.setFont(primaryFont, 'normal');
     doc.setFontSize(10);
-    doc.text('NEW COLONY,KAPILAS ROAD', pageWidth / 2, 55, { align: 'center' });
-    doc.text('RAYAGADA-765001', pageWidth / 2, 70, { align: 'center' });
+    doc.text('SRIKAKULAM - 532201, ANDHRA PRADESH', pageWidth / 2, 55, { align: 'center' });
+    doc.text('SRIKAKULAM - 532201', pageWidth / 2, 70, { align: 'center' });
     doc.text('TIN/CST NO-21051606485', pageWidth / 2, 85, { align: 'center' });
     
     doc.setDrawColor(0);
@@ -221,7 +221,7 @@ export const generateLedgerPDF = (ledger, options = {}) => {
   const drawContinuedHeader = (data) => {
     doc.setFont(primaryFont, 'bold');
     doc.setFontSize(9);
-    doc.text('M/S.SRI BRUNDABANA ENTERPRISES - (25-26)', 40, 40);
+    doc.text('M/S. SHREE FOOTWEAR - (26-27)', 40, 40);
     doc.setFont(primaryFont, 'normal');
     let titleStr = `${(ledger.ledgerName || 'LEDGER').toUpperCase()}   Ledger Account     : ${dateRangeStr}`;
     doc.text(titleStr, 40, 52);
@@ -369,18 +369,18 @@ export const generateLedgerPDF = (ledger, options = {}) => {
 
   const agingData = computeLedgerAgingAndBills(ledger, effectiveOpeningBalance, latestDateObj);
   const partyName = (ledger.ledgerName || 'Valued Partner').toUpperCase();
-  const groupName = ledger.groupName || 'Rayagada Local';
+  const groupName = ledger.groupName || 'Srikakulam Local';
 
   // 5.1 Company Header
   doc.setFont(primaryFont, 'bold');
   doc.setFontSize(13);
   doc.setTextColor(15, 23, 42); // #0f172a
-  doc.text('M/S. SRI BRUNDABANA ENTERPRISES', pageWidth / 2, 38, { align: 'center' });
+  doc.text('M/S. SHREE FOOTWEAR', pageWidth / 2, 38, { align: 'center' });
 
   doc.setFont(primaryFont, 'normal');
   doc.setFontSize(8);
   doc.setTextColor(71, 85, 105); // #475569
-  doc.text('NEW COLONY, KAPILAS ROAD, RAYAGADA-765001 (ODISHA) • WHOLESALE FOOTWEAR DISTRIBUTORS', pageWidth / 2, 50, { align: 'center' });
+  doc.text('SRIKAKULAM - 532201 (ANDHRA PRADESH) • WHOLESALE FOOTWEAR DISTRIBUTORS', pageWidth / 2, 50, { align: 'center' });
 
   // 5.2 Customer-Centric Title Banner (No aggressive/audit words)
   doc.setFillColor(30, 41, 59); // #1e293b
@@ -528,12 +528,12 @@ export const generateLedgerPDF = (ledger, options = {}) => {
   doc.setFont(primaryFont, 'bold');
   doc.setFontSize(7.5);
   doc.setTextColor(180, 83, 9); // Amber-700
-  doc.text('A NOTE OF APPRECIATION & PROSPERITY • SRI BRUNDABANA ENTERPRISES', marginX + 8, noteY + 12);
+  doc.text('A NOTE OF APPRECIATION & PROSPERITY • SHREE FOOTWEAR', marginX + 8, noteY + 12);
 
   doc.setFont(primaryFont, 'normal');
   doc.setFontSize(6.8);
   doc.setTextColor(51, 65, 85);
-  const noteMsg = 'Dear Valued Business Partner, We sincerely appreciate and cherish our enduring partnership with you. At Sri Brundabana Enterprises, Rayagada, your retail prosperity and business growth are at the core of our business. We constantly strive to provide you with the freshest footwear collections at the lowest wholesale prices.\n\nTimely settlement of outstanding invoices ensures smooth credit cycles, immediate dispatches, and priority allocation of high-demand articles. We wish you and your enterprise boundless success, soaring sales, and continued prosperity ahead!';
+  const noteMsg = 'Dear Valued Business Partner, We sincerely appreciate and cherish our enduring partnership with you. At Shree Footwear, Srikakulam, your retail prosperity and business growth are at the core of our business. We constantly strive to provide you with the freshest footwear collections at the lowest wholesale prices.\n\nTimely settlement of outstanding invoices ensures smooth credit cycles, immediate dispatches, and priority allocation of high-demand articles. We wish you and your enterprise boundless success, soaring sales, and continued prosperity ahead!';
   doc.text(doc.splitTextToSize(noteMsg, contentW - 16), marginX + 8, noteY + 23);
 
   // 5.8 Authorised Signatory Footer (Stacked cleanly with zero collision)
@@ -546,10 +546,10 @@ export const generateLedgerPDF = (ledger, options = {}) => {
   doc.setFont(primaryFont, 'bold');
   doc.setFontSize(8);
   doc.setTextColor(15, 23, 42);
-  doc.text('For M/S. SRI BRUNDABANA ENTERPRISES', pageWidth - marginX, footerY, { align: 'right' });
+  doc.text('For M/S. SHREE FOOTWEAR', pageWidth - marginX, footerY, { align: 'right' });
   doc.setFont(primaryFont, 'normal');
   doc.setFontSize(7);
-  doc.text('Authorised Signatory / Accounts Desk • Rayagada, Odisha', pageWidth - marginX, footerY + 10, { align: 'right' });
+  doc.text('Authorised Signatory / Accounts Desk • Srikakulam, Andhra Pradesh', pageWidth - marginX, footerY + 10, { align: 'right' });
 
   // 6. Page Numbers & Continuation Markers
   const pageCount = doc.internal.getNumberOfPages();

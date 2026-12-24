@@ -198,7 +198,7 @@ async function loadImgAsync(src, timeoutMs = 2500) {
 
 /**
  * Generates minimalistic, royal, sexy White-Gold Cover Image for One Touch sharing
- * Shows Date in big letters with Day, Brand Logo, and SBE Play Store Logo on white gold accent.
+ * Shows Date in big letters with Day, Brand Logo, and SF Play Store Logo on white gold accent.
  *
  * @param {Object} params
  * @param {string} params.groupLabel - Label for group, e.g. "Paragon", "Cubix", "Action"
@@ -231,8 +231,8 @@ export async function generateBrandSummaryImage({
     }
   } catch (_) {}
 
-  const FONT_SBE_TITLE = 'bold 26px "Clash Display", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif';
-  const FONT_SBE_CITY = 'bold 17px "Clash Display", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif';
+  const FONT_SF_TITLE = 'bold 26px "Clash Display", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif';
+  const FONT_SF_CITY = 'bold 17px "Clash Display", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif';
   const FONT_DAY = 'bold 52px "Clash Display", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif';
   const FONT_DATE_NUM = 'bold 160px "Clash Display", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif';
   const FONT_MONTH_YEAR = 'bold 52px "Clash Display", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif';
@@ -269,8 +269,8 @@ export async function generateBrandSummaryImage({
   // 3. TOP: BRAND LOGO
   const sbeLogoCandidates = [
     `${prefix}assets/logo.png?v=${Date.now()}`,
-    `${prefix}assets/logos/e-sbe-new-logo.png?v=${Date.now()}`,
-    `${prefix}e-sbe-new-logo.png?v=${Date.now()}`,
+    `${prefix}assets/logos/e-sf-new-logo.png?v=${Date.now()}`,
+    `${prefix}e-sf-new-logo.png?v=${Date.now()}`,
     `${prefix}pwa-512x512.png`
   ];
   let sbeImg = null;
@@ -283,7 +283,7 @@ export async function generateBrandSummaryImage({
     const sbeRatio = sbeImg.width / sbeImg.height;
     let cardW, cardH, radius;
     if (sbeRatio > 2.0) {
-      // Wide horizontal wordmark logo (newly cropped e-SBE: 512x133)
+      // Wide horizontal wordmark logo (newly cropped e-SF: 512x133)
       cardW = 340;
       cardH = 118;
       radius = 24;
@@ -306,7 +306,7 @@ export async function generateBrandSummaryImage({
     ctx.lineWidth = 0.8;
     drawRoundRect(ctx, cardX + 3, cardY + 3, cardW - 6, cardH - 6, radius - 3, false, true);
 
-    // Draw SBE logo centered inside card preserving aspect ratio
+    // Draw SF logo centered inside card preserving aspect ratio
     const imgPad = 16;
     const maxImgW = cardW - imgPad * 2;
     const maxImgH = cardH - imgPad * 2;
@@ -326,16 +326,16 @@ export async function generateBrandSummaryImage({
     ctx.restore();
   }
 
-  // SBE Title (enlarged font, shifted down)
+  // SF Title (enlarged font, shifted down)
   ctx.fillStyle = '#B8860B';
-  ctx.font = FONT_SBE_TITLE;
+  ctx.font = FONT_SF_TITLE;
   ctx.textAlign = 'center';
-  ctx.fillText('SRI BRUNDABANA ENTERPRISES', WIDTH / 2, 465);
+  ctx.fillText('SHREE FOOTWEAR', WIDTH / 2, 465);
 
-  // Rayagada on next line
+  // Srikakulam on next line
   ctx.fillStyle = '#D4AF37';
-  ctx.font = FONT_SBE_CITY;
-  ctx.fillText('—  RAYAGADA  —', WIDTH / 2, 502);
+  ctx.font = FONT_SF_CITY;
+  ctx.fillText('—  SRIKAKULAM  —', WIDTH / 2, 502);
 
   // Elegant Thin Gold Divider
   ctx.strokeStyle = '#D4AF37';

@@ -43,7 +43,7 @@ const hasError = ref(false);
 const objectUrl = ref(null);
 const triedUrls = ref(new Set());
 
-const CACHE_NAME = 'sbe-images-v1';
+const CACHE_NAME = 'sf-images-v1';
 
 const getInitialUrl = () => {
   return props.src || props.fallbackSrc || null;

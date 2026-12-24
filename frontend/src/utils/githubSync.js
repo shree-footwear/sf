@@ -15,7 +15,7 @@ export function utf8ToBase64(str) {
 export const getGitHubToken = () => {
   return (
     localStorage.getItem('sf_github_token') ||
-    localStorage.getItem('sbe_github_token') ||
+    localStorage.getItem('sf_github_token') ||
     import.meta.env.VITE_GITHUB_TOKEN ||
     getDefaultGitHubToken() ||
     DEFAULT_GITHUB_TOKEN ||
@@ -127,7 +127,7 @@ export async function commitFileToGitHub(
 
 /**
  * Universal dual-sync helper:
- * Tries local backend endpoint if available; otherwise commits directly to GitHub repository (dual frontend/sbe-hub paths).
+ * Tries local backend endpoint if available; otherwise commits directly to GitHub repository (dual frontend/sf-hub paths).
  */
 export async function syncDataDualPath({
   backendEndpoint,

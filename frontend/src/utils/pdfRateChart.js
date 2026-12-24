@@ -89,12 +89,12 @@ export const generateRateChartPDF = async (brandName, products) => {
         doc.setFont("helvetica", "bold");
         doc.setFontSize(16);
         doc.setTextColor(0, 0, 0);
-        doc.text("SRI BRUNDABANA ENTERPRISES", pw / 2, 14, { align: "center" });
+        doc.text("SHREE FOOTWEAR", pw / 2, 14, { align: "center" });
 
         doc.setFontSize(8);
         doc.setFont("helvetica", "normal");
         doc.setTextColor(80);
-        doc.text("RAYAGADA \u2022 ODISHA", pw / 2, 18, { align: "center" });
+        doc.text("SRIKAKULAM \u2022 ANDHRA PRADESH", pw / 2, 18, { align: "center" });
 
         doc.setFontSize(12);
         doc.setTextColor(0, 0, 0);

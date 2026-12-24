@@ -21,7 +21,7 @@
               </span>
             </div>
             <p class="text-[11px] text-slate-500 font-medium">
-              Push alerts to all customers and salesmen with the SBE app
+              Push alerts to all customers and salesmen with the SF app
             </p>
           </div>
         </div>
@@ -127,7 +127,7 @@
               </div>
               <div class="min-w-0 flex-1">
                 <div class="flex items-center justify-between text-[10px] text-slate-400 mb-0.5">
-                  <span class="font-bold tracking-wider uppercase text-amber-400">SBE • now</span>
+                  <span class="font-bold tracking-wider uppercase text-amber-400">SF • now</span>
                   <i class="fa-solid fa-bell text-[9px]"></i>
                 </div>
                 <h4 class="text-xs font-black text-white leading-tight truncate">
@@ -360,7 +360,7 @@ const handleSendBroadcast = async () => {
       backendEndpoint: '/api/updateNotifications',
       backendPayload: { notifications: updatedList, commitMessage },
       githubFilePathFrontend: 'frontend/public/assets/notifications.json',
-      githubFilePathHub: 'sbe-hub/public/assets/notifications.json',
+      githubFilePathHub: 'sf-hub/public/assets/notifications.json',
       contentJsonString: jsonString,
       commitMessage,
     });
@@ -390,7 +390,7 @@ const deleteNotification = async (id) => {
       backendEndpoint: '/api/updateNotifications',
       backendPayload: { notifications: updatedList, commitMessage },
       githubFilePathFrontend: 'frontend/public/assets/notifications.json',
-      githubFilePathHub: 'sbe-hub/public/assets/notifications.json',
+      githubFilePathHub: 'sf-hub/public/assets/notifications.json',
       contentJsonString: jsonString,
       commitMessage,
     });

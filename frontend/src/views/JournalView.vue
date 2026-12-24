@@ -25,7 +25,7 @@
       <iframe
         :src="journalUrl"
         class="journal-iframe"
-        title="SBE Engineering & Operations Journal"
+        title="SF Engineering & Operations Journal"
         frameborder="0"
       ></iframe>
     </div>

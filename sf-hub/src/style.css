@@ -212,7 +212,7 @@ html {
 }
 
 /* ==========================================================
-   ANDROID EDGE-TO-EDGE SAFE AREA OVERRIDES (SBE Hub)
+   ANDROID EDGE-TO-EDGE SAFE AREA OVERRIDES (SF Hub)
    Replaces the original app's 54px navbar gap with the Android status bar safe area
    ========================================================== */
 .platform-android .pt-\[54px\],

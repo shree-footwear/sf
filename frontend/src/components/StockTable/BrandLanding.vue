@@ -2,7 +2,7 @@
   <div class="brand-landing pb-28 sm:pb-32 text-slate-900 font-sans w-full max-w-full overflow-x-hidden">
     
     <!-- ══════════════════════════════════════════════════════════
-         1. TOP BAR: Brand Title ("SBE Rayagada") & Action Buttons
+         1. TOP BAR: Brand Title ("SF Srikakulam") & Action Buttons
          ══════════════════════════════════════════════════════════ -->
     <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-100/80 px-2.5 sm:px-6 pb-2 transition-all w-full max-w-full overflow-hidden" style="padding-top: max(0.625rem, env(safe-area-inset-top, 0.625rem));">
       <!-- Top Branding & Action Buttons Row -->
@@ -2295,28 +2295,28 @@ function isBoys(p, g) {
 }
 
 const paragonCoreDefinitions = [
-  { id: '1136_gents', name: 'Paragon 1136 Gents', category: 'PU Daily Slippers', img: 'https://res.cloudinary.com/dieqsg5tr/image/upload/v1790143986/e-sbe/Core-1136.png', fallbackSrc: `${baseUrl}assets/core/Core-1136.png`, match: (p, g) => /\b1136\b/.test(p.productName) && !isBoys(p, g) },
-  { id: '1136_boys', name: 'P-Toes 1136 Boys', category: 'Boys Footwear', img: 'https://res.cloudinary.com/dieqsg5tr/image/upload/v1790143986/e-sbe/Core-1136.png', fallbackSrc: `${baseUrl}assets/core/Core-1136.png`, match: (p, g) => /\b1136\b/.test(p.productName) && isBoys(p, g) },
-  { id: '1170', name: 'Paragon 1170 Ladies', category: 'Ladies PU Slippers', img: 'https://res.cloudinary.com/dieqsg5tr/image/upload/v1790143986/e-sbe/Core-1170.png', fallbackSrc: `${baseUrl}assets/core/Core-1170.png`, match: (p, g) => /\b1170\b/.test(p.productName) },
-  { id: '1180_gents', name: 'Paralite 1180 Gents', category: 'Men PU Comfort', img: 'https://res.cloudinary.com/dieqsg5tr/image/upload/v1790143986/e-sbe/Core-1180.png', fallbackSrc: `${baseUrl}assets/core/Core-1180.png`, match: (p, g) => /\b1180\b/.test(p.productName) && !isBoys(p, g) },
-  { id: '1180_boys', name: 'P-Toes 1180 Boys', category: 'Boys & Junior Footwear', img: 'https://res.cloudinary.com/dieqsg5tr/image/upload/v1790143986/e-sbe/Core-1180.png', fallbackSrc: `${baseUrl}assets/core/Core-1180.png`, match: (p, g) => /\b1180\b/.test(p.productName) && isBoys(p, g) },
-  { id: '1181', name: 'Paralite 1181 Gents', category: 'Men PU Comfort', img: 'https://res.cloudinary.com/dieqsg5tr/image/upload/v1790143988/e-sbe/Core-1181.png', fallbackSrc: `${baseUrl}assets/core/Core-1181.png`, match: (p, g) => /\b1181\b/.test(p.productName) },
-  { id: '1190_gents', name: 'Paralite 1190 Gents', category: 'Lightweight Daily Slipper', img: 'https://res.cloudinary.com/dieqsg5tr/image/upload/v1790143988/e-sbe/Core-1190.png', fallbackSrc: `${baseUrl}assets/core/Core-1190.png`, match: (p, g) => /\b1190\b/.test(p.productName) && !isBoys(p, g) },
-  { id: '1190_boys', name: 'P-Toes 1190 Boys', category: 'Boys & Junior Footwear', img: 'https://res.cloudinary.com/dieqsg5tr/image/upload/v1790143988/e-sbe/Core-1190.png', fallbackSrc: `${baseUrl}assets/core/Core-1190.png`, match: (p, g) => /\b1190\b/.test(p.productName) && isBoys(p, g) },
-  { id: '1210_gents', name: 'Paragon 1210 Gents', category: 'Everyday Comfort PU', img: 'https://res.cloudinary.com/dieqsg5tr/image/upload/v1790143989/e-sbe/Core-1210.png', fallbackSrc: `${baseUrl}assets/core/Core-1210.png`, match: (p, g) => /\b1210\b/.test(p.productName) && !isBoys(p, g) },
-  { id: '1210_boys', name: 'P-Toes 1210 Boys', category: 'Boys & Junior Footwear', img: 'https://res.cloudinary.com/dieqsg5tr/image/upload/v1790143989/e-sbe/Core-1210.png', fallbackSrc: `${baseUrl}assets/core/Core-1210.png`, match: (p, g) => /\b1210\b/.test(p.productName) && isBoys(p, g) },
-  { id: '1215', name: 'Paragon 1215 Ladies', category: 'Women Daily PU Comfort', img: 'https://res.cloudinary.com/dieqsg5tr/image/upload/v1790143989/e-sbe/Core-1215.png', fallbackSrc: `${baseUrl}assets/core/Core-1215.png`, match: (p, g) => /\b1215\b/.test(p.productName) },
-  { id: '1220', name: 'Paragon 1220 Ladies', category: 'Women Daily PU Comfort', img: 'https://res.cloudinary.com/dieqsg5tr/image/upload/v1790143990/e-sbe/Core-1220.png', fallbackSrc: `${baseUrl}assets/core/Core-1220.png`, match: (p, g) => /\b1220\b/.test(p.productName) },
-  { id: '1250_bkr', name: 'Paragon 1250 BKR', category: 'Men Classic Black-Red', img: 'https://res.cloudinary.com/dieqsg5tr/image/upload/v1790143989/e-sbe/Core-1250-BKR.png', fallbackSrc: `${baseUrl}assets/core/Core-1250-BKR.png`, match: (p, g) => /\b1250\b/.test(p.productName) && (!p.productName.toUpperCase().includes('TQN')) },
-  { id: '1250_tqn', name: 'Paragon 1250 TQN', category: 'Men Turquoise-Navy', img: 'https://res.cloudinary.com/dieqsg5tr/image/upload/v1790143991/e-sbe/Core-1250-TQN.png', fallbackSrc: `${baseUrl}assets/core/Core-1250-TQN.png`, match: (p, g) => /\b1250\b/.test(p.productName) && p.productName.toUpperCase().includes('TQN') },
-  { id: '1251_bkr', name: 'Paragon 1251 BKR', category: 'Men Classic Black-Red', img: 'https://res.cloudinary.com/dieqsg5tr/image/upload/v1790143991/e-sbe/Core-1251-BKR.png', fallbackSrc: `${baseUrl}assets/core/Core-1251-BKR.png`, match: (p, g) => /\b1251\b/.test(p.productName) },
-  { id: '16048_blk', name: 'Paralite 16048 BLK', category: 'Men Light PU Black', img: 'https://res.cloudinary.com/dieqsg5tr/image/upload/v1790143992/e-sbe/Core-16048-BLK.png', fallbackSrc: `${baseUrl}assets/core/Core-16048-BLK.png`, match: (p, g) => /\b16048\b/.test(p.productName) && !isBoys(p, g) && (!p.productName.toUpperCase().includes('MIG')) },
-  { id: '16048_mig', name: 'Paralite 16048 MIG', category: 'Men Light PU Mint-Grey', img: 'https://res.cloudinary.com/dieqsg5tr/image/upload/v1790143992/e-sbe/Core-16048-MIG.png', fallbackSrc: `${baseUrl}assets/core/Core-16048-MIG.png`, match: (p, g) => /\b16048\b/.test(p.productName) && !isBoys(p, g) && p.productName.toUpperCase().includes('MIG') },
-  { id: '16048_boys', name: 'P-Toes 16048 Boys', category: 'Boys Footwear', img: 'https://res.cloudinary.com/dieqsg5tr/image/upload/v1790143992/e-sbe/Core-16048-BLK.png', fallbackSrc: `${baseUrl}assets/core/Core-16048-BLK.png`, match: (p, g) => /\b16048\b/.test(p.productName) && isBoys(p, g) },
-  { id: '16049_blk', name: 'Paralite 16049 BLK', category: 'Men Light PU Black', img: 'https://res.cloudinary.com/dieqsg5tr/image/upload/v1790143993/e-sbe/Core-16049-BLK.png', fallbackSrc: `${baseUrl}assets/core/Core-16049-BLK.png`, match: (p, g) => /\b16049\b/.test(p.productName) && !isBoys(p, g) && (!p.productName.toUpperCase().includes('RYB')) },
-  { id: '16049_ryb', name: 'Paralite 16049 RYB', category: 'Men Light PU Royal Blue', img: 'https://res.cloudinary.com/dieqsg5tr/image/upload/v1790143993/e-sbe/Core-16049-RYB.png', fallbackSrc: `${baseUrl}assets/core/Core-16049-RYB.png`, match: (p, g) => /\b16049\b/.test(p.productName) && !isBoys(p, g) && p.productName.toUpperCase().includes('RYB') },
-  { id: '16049_boys', name: 'P-Toes 16049 Boys', category: 'Boys Footwear', img: 'https://res.cloudinary.com/dieqsg5tr/image/upload/v1790143993/e-sbe/Core-16049-BLK.png', fallbackSrc: `${baseUrl}assets/core/Core-16049-BLK.png`, match: (p, g) => /\b16049\b/.test(p.productName) && isBoys(p, g) },
-  { id: 'cushion', name: 'Paragon Cushion Hawai', category: 'Classic Daily Hawai', img: 'https://res.cloudinary.com/dieqsg5tr/image/upload/v1790143994/e-sbe/Core-cushion.png', fallbackSrc: `${baseUrl}assets/core/Core-cushion.png`, match: (p, g) => /cushion/i.test(p.productName) && !/1136|1210/.test(p.productName) }
+  { id: '1136_gents', name: 'Paragon 1136 Gents', category: 'PU Daily Slippers', img: 'https://res.cloudinary.com/emxrzem0/image/upload/v1798118508/e-sf/Core-1136.png', fallbackSrc: `${baseUrl}assets/core/Core-1136.png`, match: (p, g) => /\b1136\b/.test(p.productName) && !isBoys(p, g) },
+  { id: '1136_boys', name: 'P-Toes 1136 Boys', category: 'Boys Footwear', img: 'https://res.cloudinary.com/emxrzem0/image/upload/v1798118508/e-sf/Core-1136.png', fallbackSrc: `${baseUrl}assets/core/Core-1136.png`, match: (p, g) => /\b1136\b/.test(p.productName) && isBoys(p, g) },
+  { id: '1170', name: 'Paragon 1170 Ladies', category: 'Ladies PU Slippers', img: 'https://res.cloudinary.com/emxrzem0/image/upload/v1798118508/e-sf/Core-1170.png', fallbackSrc: `${baseUrl}assets/core/Core-1170.png`, match: (p, g) => /\b1170\b/.test(p.productName) },
+  { id: '1180_gents', name: 'Paralite 1180 Gents', category: 'Men PU Comfort', img: 'https://res.cloudinary.com/emxrzem0/image/upload/v1798118508/e-sf/Core-1180.png', fallbackSrc: `${baseUrl}assets/core/Core-1180.png`, match: (p, g) => /\b1180\b/.test(p.productName) && !isBoys(p, g) },
+  { id: '1180_boys', name: 'P-Toes 1180 Boys', category: 'Boys & Junior Footwear', img: 'https://res.cloudinary.com/emxrzem0/image/upload/v1798118508/e-sf/Core-1180.png', fallbackSrc: `${baseUrl}assets/core/Core-1180.png`, match: (p, g) => /\b1180\b/.test(p.productName) && isBoys(p, g) },
+  { id: '1181', name: 'Paralite 1181 Gents', category: 'Men PU Comfort', img: 'https://res.cloudinary.com/emxrzem0/image/upload/v1798118508/e-sf/Core-1181.png', fallbackSrc: `${baseUrl}assets/core/Core-1181.png`, match: (p, g) => /\b1181\b/.test(p.productName) },
+  { id: '1190_gents', name: 'Paralite 1190 Gents', category: 'Lightweight Daily Slipper', img: 'https://res.cloudinary.com/emxrzem0/image/upload/v1798118509/e-sf/Core-1190.png', fallbackSrc: `${baseUrl}assets/core/Core-1190.png`, match: (p, g) => /\b1190\b/.test(p.productName) && !isBoys(p, g) },
+  { id: '1190_boys', name: 'P-Toes 1190 Boys', category: 'Boys & Junior Footwear', img: 'https://res.cloudinary.com/emxrzem0/image/upload/v1798118509/e-sf/Core-1190.png', fallbackSrc: `${baseUrl}assets/core/Core-1190.png`, match: (p, g) => /\b1190\b/.test(p.productName) && isBoys(p, g) },
+  { id: '1210_gents', name: 'Paragon 1210 Gents', category: 'Everyday Comfort PU', img: 'https://res.cloudinary.com/emxrzem0/image/upload/v1798118509/e-sf/Core-1210.png', fallbackSrc: `${baseUrl}assets/core/Core-1210.png`, match: (p, g) => /\b1210\b/.test(p.productName) && !isBoys(p, g) },
+  { id: '1210_boys', name: 'P-Toes 1210 Boys', category: 'Boys & Junior Footwear', img: 'https://res.cloudinary.com/emxrzem0/image/upload/v1798118509/e-sf/Core-1210.png', fallbackSrc: `${baseUrl}assets/core/Core-1210.png`, match: (p, g) => /\b1210\b/.test(p.productName) && isBoys(p, g) },
+  { id: '1215', name: 'Paragon 1215 Ladies', category: 'Women Daily PU Comfort', img: 'https://res.cloudinary.com/emxrzem0/image/upload/v1798118509/e-sf/Core-1215.png', fallbackSrc: `${baseUrl}assets/core/Core-1215.png`, match: (p, g) => /\b1215\b/.test(p.productName) },
+  { id: '1220', name: 'Paragon 1220 Ladies', category: 'Women Daily PU Comfort', img: 'https://res.cloudinary.com/emxrzem0/image/upload/v1798118510/e-sf/Core-1220.png', fallbackSrc: `${baseUrl}assets/core/Core-1220.png`, match: (p, g) => /\b1220\b/.test(p.productName) },
+  { id: '1250_bkr', name: 'Paragon 1250 BKR', category: 'Men Classic Black-Red', img: 'https://res.cloudinary.com/emxrzem0/image/upload/v1798118509/e-sf/Core-1250-BKR.png', fallbackSrc: `${baseUrl}assets/core/Core-1250-BKR.png`, match: (p, g) => /\b1250\b/.test(p.productName) && (!p.productName.toUpperCase().includes('TQN')) },
+  { id: '1250_tqn', name: 'Paragon 1250 TQN', category: 'Men Turquoise-Navy', img: 'https://res.cloudinary.com/emxrzem0/image/upload/v1798118511/e-sf/Core-1250-TQN.png', fallbackSrc: `${baseUrl}assets/core/Core-1250-TQN.png`, match: (p, g) => /\b1250\b/.test(p.productName) && p.productName.toUpperCase().includes('TQN') },
+  { id: '1251_bkr', name: 'Paragon 1251 BKR', category: 'Men Classic Black-Red', img: 'https://res.cloudinary.com/emxrzem0/image/upload/v1798118511/e-sf/Core-1251-BKR.png', fallbackSrc: `${baseUrl}assets/core/Core-1251-BKR.png`, match: (p, g) => /\b1251\b/.test(p.productName) },
+  { id: '16048_blk', name: 'Paralite 16048 BLK', category: 'Men Light PU Black', img: 'https://res.cloudinary.com/emxrzem0/image/upload/v1798118511/e-sf/Core-16048-BLK.png', fallbackSrc: `${baseUrl}assets/core/Core-16048-BLK.png`, match: (p, g) => /\b16048\b/.test(p.productName) && !isBoys(p, g) && (!p.productName.toUpperCase().includes('MIG')) },
+  { id: '16048_mig', name: 'Paralite 16048 MIG', category: 'Men Light PU Mint-Grey', img: 'https://res.cloudinary.com/emxrzem0/image/upload/v1798118511/e-sf/Core-16048-MIG.png', fallbackSrc: `${baseUrl}assets/core/Core-16048-MIG.png`, match: (p, g) => /\b16048\b/.test(p.productName) && !isBoys(p, g) && p.productName.toUpperCase().includes('MIG') },
+  { id: '16048_boys', name: 'P-Toes 16048 Boys', category: 'Boys Footwear', img: 'https://res.cloudinary.com/emxrzem0/image/upload/v1798118511/e-sf/Core-16048-BLK.png', fallbackSrc: `${baseUrl}assets/core/Core-16048-BLK.png`, match: (p, g) => /\b16048\b/.test(p.productName) && isBoys(p, g) },
+  { id: '16049_blk', name: 'Paralite 16049 BLK', category: 'Men Light PU Black', img: 'https://res.cloudinary.com/emxrzem0/image/upload/v1798118511/e-sf/Core-16049-BLK.png', fallbackSrc: `${baseUrl}assets/core/Core-16049-BLK.png`, match: (p, g) => /\b16049\b/.test(p.productName) && !isBoys(p, g) && (!p.productName.toUpperCase().includes('RYB')) },
+  { id: '16049_ryb', name: 'Paralite 16049 RYB', category: 'Men Light PU Royal Blue', img: 'https://res.cloudinary.com/emxrzem0/image/upload/v1798118513/e-sf/Core-16049-RYB.png', fallbackSrc: `${baseUrl}assets/core/Core-16049-RYB.png`, match: (p, g) => /\b16049\b/.test(p.productName) && !isBoys(p, g) && p.productName.toUpperCase().includes('RYB') },
+  { id: '16049_boys', name: 'P-Toes 16049 Boys', category: 'Boys Footwear', img: 'https://res.cloudinary.com/emxrzem0/image/upload/v1798118511/e-sf/Core-16049-BLK.png', fallbackSrc: `${baseUrl}assets/core/Core-16049-BLK.png`, match: (p, g) => /\b16049\b/.test(p.productName) && isBoys(p, g) },
+  { id: 'cushion', name: 'Paragon Cushion Hawai', category: 'Classic Daily Hawai', img: 'https://res.cloudinary.com/emxrzem0/image/upload/v1798118513/e-sf/Core-cushion.png', fallbackSrc: `${baseUrl}assets/core/Core-cushion.png`, match: (p, g) => /cushion/i.test(p.productName) && !/1136|1210/.test(p.productName) }
 ];
 
 function standardizeCoreSize(name) {
@@ -2519,55 +2519,55 @@ const getCount = (groupNames) => {
 
 const localCarousals = {
   'ParagonCore': [
-    'https://res.cloudinary.com/dieqsg5tr/image/upload/v1790143986/e-sbe/Core-1136.png',
-    'https://res.cloudinary.com/dieqsg5tr/image/upload/v1790143986/e-sbe/Core-1170.png',
-    'https://res.cloudinary.com/dieqsg5tr/image/upload/v1790143986/e-sbe/Core-1180.png',
-    'https://res.cloudinary.com/dieqsg5tr/image/upload/v1790143988/e-sbe/Core-1181.png',
-    'https://res.cloudinary.com/dieqsg5tr/image/upload/v1790143988/e-sbe/Core-1190.png',
-    'https://res.cloudinary.com/dieqsg5tr/image/upload/v1790143989/e-sbe/Core-1210.png',
-    'https://res.cloudinary.com/dieqsg5tr/image/upload/v1790143989/e-sbe/Core-1215.png',
-    'https://res.cloudinary.com/dieqsg5tr/image/upload/v1790143990/e-sbe/Core-1220.png',
-    'https://res.cloudinary.com/dieqsg5tr/image/upload/v1790143989/e-sbe/Core-1250-BKR.png',
-    'https://res.cloudinary.com/dieqsg5tr/image/upload/v1790143991/e-sbe/Core-1250-TQN.png',
-    'https://res.cloudinary.com/dieqsg5tr/image/upload/v1790143991/e-sbe/Core-1251-BKR.png',
-    'https://res.cloudinary.com/dieqsg5tr/image/upload/v1790143992/e-sbe/Core-16048-BLK.png',
-    'https://res.cloudinary.com/dieqsg5tr/image/upload/v1790143992/e-sbe/Core-16048-MIG.png',
-    'https://res.cloudinary.com/dieqsg5tr/image/upload/v1790143993/e-sbe/Core-16049-BLK.png',
-    'https://res.cloudinary.com/dieqsg5tr/image/upload/v1790143993/e-sbe/Core-16049-RYB.png',
-    'https://res.cloudinary.com/dieqsg5tr/image/upload/v1790143994/e-sbe/Core-cushion.png'
+    'https://res.cloudinary.com/emxrzem0/image/upload/v1798118508/e-sf/Core-1136.png',
+    'https://res.cloudinary.com/emxrzem0/image/upload/v1798118508/e-sf/Core-1170.png',
+    'https://res.cloudinary.com/emxrzem0/image/upload/v1798118508/e-sf/Core-1180.png',
+    'https://res.cloudinary.com/emxrzem0/image/upload/v1798118508/e-sf/Core-1181.png',
+    'https://res.cloudinary.com/emxrzem0/image/upload/v1798118509/e-sf/Core-1190.png',
+    'https://res.cloudinary.com/emxrzem0/image/upload/v1798118509/e-sf/Core-1210.png',
+    'https://res.cloudinary.com/emxrzem0/image/upload/v1798118509/e-sf/Core-1215.png',
+    'https://res.cloudinary.com/emxrzem0/image/upload/v1798118510/e-sf/Core-1220.png',
+    'https://res.cloudinary.com/emxrzem0/image/upload/v1798118509/e-sf/Core-1250-BKR.png',
+    'https://res.cloudinary.com/emxrzem0/image/upload/v1798118511/e-sf/Core-1250-TQN.png',
+    'https://res.cloudinary.com/emxrzem0/image/upload/v1798118511/e-sf/Core-1251-BKR.png',
+    'https://res.cloudinary.com/emxrzem0/image/upload/v1798118511/e-sf/Core-16048-BLK.png',
+    'https://res.cloudinary.com/emxrzem0/image/upload/v1798118511/e-sf/Core-16048-MIG.png',
+    'https://res.cloudinary.com/emxrzem0/image/upload/v1798118511/e-sf/Core-16049-BLK.png',
+    'https://res.cloudinary.com/emxrzem0/image/upload/v1798118513/e-sf/Core-16049-RYB.png',
+    'https://res.cloudinary.com/emxrzem0/image/upload/v1798118513/e-sf/Core-cushion.png'
   ],
   'EEKEN': [
-    'https://res.cloudinary.com/dieqsg5tr/image/upload/v1790143979/e-sbe/eeken-logo.png'
+    'https://res.cloudinary.com/emxrzem0/image/upload/v1798118507/e-sf/eeken-logo.png'
   ],
   'PARALITE': [
-    'https://res.cloudinary.com/dieqsg5tr/image/upload/v1790143990/e-sbe/Core-1220.png',
-    'https://res.cloudinary.com/dieqsg5tr/image/upload/v1790143989/e-sbe/Core-1250-BKR.png',
-    'https://res.cloudinary.com/dieqsg5tr/image/upload/v1790143992/e-sbe/Core-16048-BLK.png',
-    'https://res.cloudinary.com/dieqsg5tr/image/upload/v1790143981/e-sbe/paralite-logo.png'
+    'https://res.cloudinary.com/emxrzem0/image/upload/v1798118510/e-sf/Core-1220.png',
+    'https://res.cloudinary.com/emxrzem0/image/upload/v1798118509/e-sf/Core-1250-BKR.png',
+    'https://res.cloudinary.com/emxrzem0/image/upload/v1798118511/e-sf/Core-16048-BLK.png',
+    'https://res.cloudinary.com/emxrzem0/image/upload/v1798118507/e-sf/paralite-logo.png'
   ],
   'PARAGON GENTS': [
-    'https://res.cloudinary.com/dieqsg5tr/image/upload/v1790143986/e-sbe/Core-1136.png',
-    'https://res.cloudinary.com/dieqsg5tr/image/upload/v1790143989/e-sbe/Core-1210.png',
-    'https://res.cloudinary.com/dieqsg5tr/image/upload/v1790143979/e-sbe/paragon-original-logo.png'
+    'https://res.cloudinary.com/emxrzem0/image/upload/v1798118508/e-sf/Core-1136.png',
+    'https://res.cloudinary.com/emxrzem0/image/upload/v1798118509/e-sf/Core-1210.png',
+    'https://res.cloudinary.com/emxrzem0/image/upload/v1798118507/e-sf/paragon-original-logo.png'
   ],
   'PARAGON LADIES': [
-    'https://res.cloudinary.com/dieqsg5tr/image/upload/v1790143986/e-sbe/Core-1170.png',
-    'https://res.cloudinary.com/dieqsg5tr/image/upload/v1790143990/e-sbe/Core-1220.png',
-    'https://res.cloudinary.com/dieqsg5tr/image/upload/v1790143989/e-sbe/Core-1215.png'
+    'https://res.cloudinary.com/emxrzem0/image/upload/v1798118508/e-sf/Core-1170.png',
+    'https://res.cloudinary.com/emxrzem0/image/upload/v1798118510/e-sf/Core-1220.png',
+    'https://res.cloudinary.com/emxrzem0/image/upload/v1798118509/e-sf/Core-1215.png'
   ],
   'P-TOES PARALITE': [
-    'https://res.cloudinary.com/dieqsg5tr/image/upload/v1790143988/e-sbe/Core-1190.png',
-    'https://res.cloudinary.com/dieqsg5tr/image/upload/v1790143989/e-sbe/Core-1210.png',
-    'https://res.cloudinary.com/dieqsg5tr/image/upload/v1790143993/e-sbe/Core-16049-BLK.png'
+    'https://res.cloudinary.com/emxrzem0/image/upload/v1798118509/e-sf/Core-1190.png',
+    'https://res.cloudinary.com/emxrzem0/image/upload/v1798118509/e-sf/Core-1210.png',
+    'https://res.cloudinary.com/emxrzem0/image/upload/v1798118511/e-sf/Core-16049-BLK.png'
   ],
   'Safety': [],
-  'School': ['https://res.cloudinary.com/dieqsg5tr/image/upload/v1790143982/e-sbe/paragon-school-logo.png'],
+  'School': ['https://res.cloudinary.com/emxrzem0/image/upload/v1798118508/e-sf/paragon-school-logo.png'],
   'Walkaholic': [
-    'https://res.cloudinary.com/dieqsg5tr/image/upload/v1790143989/e-sbe/Core-1250-BKR.png',
-    'https://res.cloudinary.com/dieqsg5tr/image/upload/v1790143992/e-sbe/Core-16048-BLK.png'
+    'https://res.cloudinary.com/emxrzem0/image/upload/v1798118509/e-sf/Core-1250-BKR.png',
+    'https://res.cloudinary.com/emxrzem0/image/upload/v1798118511/e-sf/Core-16048-BLK.png'
   ],
-  'Max': ['https://res.cloudinary.com/dieqsg5tr/image/upload/v1790143982/e-sbe/max-logo.png'],
-  'Escoute': ['https://res.cloudinary.com/dieqsg5tr/image/upload/v1790143982/e-sbe/escoute-logo.png'],
+  'Max': ['https://res.cloudinary.com/emxrzem0/image/upload/v1798118507/e-sf/max-logo.png'],
+  'Escoute': ['https://res.cloudinary.com/emxrzem0/image/upload/v1798118507/e-sf/escoute-logo.png'],
   'LoosePacking': [],
   'BoxPacking': []
 };

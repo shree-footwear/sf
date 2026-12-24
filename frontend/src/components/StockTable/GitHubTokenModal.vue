@@ -133,7 +133,7 @@ const tokenInputRef = ref(null);
 
 watch(isTokenModalOpen, (isOpen) => {
   if (isOpen) {
-    const existing = localStorage.getItem('sbe_github_token') || '';
+    const existing = localStorage.getItem('sf_github_token') || '';
     tokenValue.value = existing;
     nextTick(() => {
       tokenInputRef.value?.focus();

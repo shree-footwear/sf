@@ -47,10 +47,10 @@ export function useGitHubTokenModal() {
     const handleSaveToken = async (token) => {
         if (!token || !token.trim()) return false;
         const cleanToken = token.trim();
-        localStorage.setItem('sbe_github_token', cleanToken);
+        localStorage.setItem('sf_github_token', cleanToken);
         if (isNative) {
             try {
-                await Preferences.set({ key: 'sbe_github_token', value: cleanToken });
+                await Preferences.set({ key: 'sf_github_token', value: cleanToken });
             } catch (e) {
                 console.warn('Could not persist token to Capacitor preferences:', e);
             }

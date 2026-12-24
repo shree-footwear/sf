@@ -1,6 +1,6 @@
 <template>
   <div class="relative inline-flex items-center gap-1.5" ref="badgeRef">
-    <!-- 1. SBE Hub Version Tag Pill (sbe-hub_xxx) -->
+    <!-- 1. SF Hub Version Tag Pill (sf-hub_xxx) -->
     <button
       type="button"
       @click.stop="toggleHub"

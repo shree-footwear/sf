@@ -26,7 +26,7 @@ const hashPassword = async (msg) => {
   return hashArray.map(b => b.toString(16).padStart(2, "0")).join("");
 };
 
-const getStorageKey = (zone) => `sbe_workzone_auth_${zone}`;
+const getStorageKey = (zone) => `sf_workzone_auth_${zone}`;
 
 const getStoredAuth = async (zone) => {
   if (isNative) {

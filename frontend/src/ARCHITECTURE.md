@@ -1,7 +1,7 @@
-# SBE Frontend Architecture
+# SF Frontend Architecture
 
 ## Overview
-The Stock Backend/Frontend (SBE) application has been refactored to use a unified, component-based architecture for both Web and Android (Capacitor) deployments.
+The Stock Backend/Frontend (SF) application has been refactored to use a unified, component-based architecture for both Web and Android (Capacitor) deployments.
 
 ## Directory Structure
 ```

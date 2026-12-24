@@ -139,7 +139,7 @@ const cloudName = import.meta.env.VITE_CLOUDINARY_CLOUD_NAME;
 
 // Config State
 const config = ref({});
-const companyName = ref('SBE');
+const companyName = ref('SF');
 
 // --- Use Composables ---
 // 1. Stock Data
@@ -584,27 +584,27 @@ const handlePopState = () => {
 // Config Loading with robust Offline Caching & Fallback
 const loadConfig = async () => {
     try {
-        const configFile = import.meta.env.VITE_CONFIG_FILE || 'sbe.json';
+        const configFile = import.meta.env.VITE_CONFIG_FILE || 'sf.json';
         const response = await fetch(`${import.meta.env.BASE_URL}config/${configFile}?t=${Date.now()}`);
         if (!response.ok) throw new Error(`HTTP ${response.status}`);
         config.value = await response.json();
-        companyName.value = config.value.companyName || 'SBE';
+        companyName.value = config.value.companyName || 'SF';
         try {
-            localStorage.setItem('sbe_config_cache', JSON.stringify(config.value));
+            localStorage.setItem('sf_config_cache', JSON.stringify(config.value));
         } catch (e) {}
     } catch (err) {
         // Offline Fallback 1: LocalStorage Cache
         try {
-            const cached = localStorage.getItem('sbe_config_cache');
+            const cached = localStorage.getItem('sf_config_cache');
             if (cached) {
                 config.value = JSON.parse(cached);
-                companyName.value = config.value.companyName || 'SBE';
+                companyName.value = config.value.companyName || 'SF';
                 return;
             }
         } catch (e) {}
         
         // Offline Fallback 2: Built-in default config
-        config.value = { companyName: 'SBE Rayagada', theme: 'blue' };
+        config.value = { companyName: 'SF Srikakulam', theme: 'blue' };
         companyName.value = config.value.companyName;
     }
 };
@@ -655,7 +655,7 @@ onMounted(async () => {
     }
 
     // Load Cart
-    const savedCart = localStorage.getItem('sbe_cart');
+    const savedCart = localStorage.getItem('sf_cart');
     if (savedCart) {
         try {
             const parsed = JSON.parse(savedCart);
@@ -685,7 +685,7 @@ onBeforeUnmount(() => {
 
 // Watchers
 watch(cart, (val) => {
-    localStorage.setItem('sbe_cart', JSON.stringify(val));
+    localStorage.setItem('sf_cart', JSON.stringify(val));
 }, { deep: true });
 
 // React to brand query param changes (e.g. sidebar clicks from App.vue)

@@ -5,10 +5,10 @@
     "subtitle": "India's Most Trusted Footwear",
     "tab": "PARAGON GENTS",
     "brand": "PARAGON",
-    "localPath": "c:\\Projects\\sbe\\frontend\\public\\assets\\banners\\01_paragon_main.webp",
+    "localPath": "c:\\Projects\\sf\\frontend\\public\\assets\\banners\\01_paragon_main.webp",
     "filename": "01_paragon_main.webp",
     "localUrl": "/assets/banners/01_paragon_main.webp",
-    "cloudinaryUrl": "https://res.cloudinary.com/dieqsg5tr/image/upload/v1790145352/e-sbe/banners/01_paragon_main.webp"
+    "cloudinaryUrl": "https://res.cloudinary.com/emxrzem0/image/upload/v1798118513/e-sf/banners/01_paragon_main.webp"
   },
   {
     "id": "solea",
@@ -16,10 +16,10 @@
     "subtitle": "Elegance & Comfort For Women",
     "tab": "PARAGON LADIES",
     "brand": "SOLEA",
-    "localPath": "c:\\Projects\\sbe\\frontend\\public\\assets\\banners\\02_solea_cover.webp",
+    "localPath": "c:\\Projects\\sf\\frontend\\public\\assets\\banners\\02_solea_cover.webp",
     "filename": "02_solea_cover.webp",
     "localUrl": "/assets/banners/02_solea_cover.webp",
-    "cloudinaryUrl": "https://res.cloudinary.com/dieqsg5tr/image/upload/v1790145353/e-sbe/banners/02_solea_cover.webp"
+    "cloudinaryUrl": "https://res.cloudinary.com/emxrzem0/image/upload/v1798118513/e-sf/banners/02_solea_cover.webp"
   },
   {
     "id": "vertex",
@@ -27,10 +27,10 @@
     "subtitle": "Premium PU Footwear for Men",
     "tab": "PARAGON GENTS",
     "brand": "VERTEX",
-    "localPath": "c:\\Projects\\sbe\\frontend\\public\\assets\\banners\\03_vertex_cover.webp",
+    "localPath": "c:\\Projects\\sf\\frontend\\public\\assets\\banners\\03_vertex_cover.webp",
     "filename": "03_vertex_cover.webp",
     "localUrl": "/assets/banners/03_vertex_cover.webp",
-    "cloudinaryUrl": "https://res.cloudinary.com/dieqsg5tr/image/upload/v1790145356/e-sbe/banners/03_vertex_cover.webp"
+    "cloudinaryUrl": "https://res.cloudinary.com/emxrzem0/image/upload/v1798118513/e-sf/banners/03_vertex_cover.webp"
   },
   {
     "id": "comfy",
@@ -38,10 +38,10 @@
     "subtitle": "Ultra Soft Daily Comfort",
     "tab": "PARAGON GENTS",
     "brand": "COMFY",
-    "localPath": "c:\\Projects\\sbe\\frontend\\public\\assets\\banners\\04_comfy_cover.webp",
+    "localPath": "c:\\Projects\\sf\\frontend\\public\\assets\\banners\\04_comfy_cover.webp",
     "filename": "04_comfy_cover.webp",
     "localUrl": "/assets/banners/04_comfy_cover.webp",
-    "cloudinaryUrl": "https://res.cloudinary.com/dieqsg5tr/image/upload/v1790145358/e-sbe/banners/04_comfy_cover.webp"
+    "cloudinaryUrl": "https://res.cloudinary.com/emxrzem0/image/upload/v1798118514/e-sf/banners/04_comfy_cover.webp"
   },
   {
     "id": "escoute",
@@ -49,10 +49,10 @@
     "subtitle": "Sophisticated Men's PU",
     "tab": "Escoute",
     "brand": "ESCOUTE",
-    "localPath": "c:\\Projects\\sbe\\frontend\\public\\assets\\banners\\05_escoute_cover.webp",
+    "localPath": "c:\\Projects\\sf\\frontend\\public\\assets\\banners\\05_escoute_cover.webp",
     "filename": "05_escoute_cover.webp",
     "localUrl": "/assets/banners/05_escoute_cover.webp",
-    "cloudinaryUrl": "https://res.cloudinary.com/dieqsg5tr/image/upload/v1790145360/e-sbe/banners/05_escoute_cover.webp"
+    "cloudinaryUrl": "https://res.cloudinary.com/emxrzem0/image/upload/v1798118514/e-sf/banners/05_escoute_cover.webp"
   },
   {
     "id": "paralite",
@@ -60,10 +60,10 @@
     "subtitle": "Lightweight Waterproof Daily Slippers",
     "tab": "PARALITE",
     "brand": "PARALITE",
-    "localPath": "c:\\Projects\\sbe\\frontend\\public\\assets\\banners\\06_paralite_cover.webp",
+    "localPath": "c:\\Projects\\sf\\frontend\\public\\assets\\banners\\06_paralite_cover.webp",
     "filename": "06_paralite_cover.webp",
     "localUrl": "/assets/banners/06_paralite_cover.webp",
-    "cloudinaryUrl": "https://res.cloudinary.com/dieqsg5tr/image/upload/v1790145362/e-sbe/banners/06_paralite_cover.webp"
+    "cloudinaryUrl": "https://res.cloudinary.com/emxrzem0/image/upload/v1798118514/e-sf/banners/06_paralite_cover.webp"
   },
   {
     "id": "meriva",
@@ -71,10 +71,10 @@
     "subtitle": "Stylish & Soft Women's Footwear",
     "tab": "PARAGON LADIES",
     "brand": "MERIVA",
-    "localPath": "c:\\Projects\\sbe\\frontend\\public\\assets\\banners\\07_meriva_cover.webp",
+    "localPath": "c:\\Projects\\sf\\frontend\\public\\assets\\banners\\07_meriva_cover.webp",
     "filename": "07_meriva_cover.webp",
     "localUrl": "/assets/banners/07_meriva_cover.webp",
-    "cloudinaryUrl": "https://res.cloudinary.com/dieqsg5tr/image/upload/v1790145364/e-sbe/banners/07_meriva_cover.webp"
+    "cloudinaryUrl": "https://res.cloudinary.com/emxrzem0/image/upload/v1798118514/e-sf/banners/07_meriva_cover.webp"
   },
   {
     "id": "paragon_max",
@@ -82,10 +82,10 @@
     "subtitle": "Durable Athletic & Daily Shoes",
     "tab": "Max",
     "brand": "MAX",
-    "localPath": "c:\\Projects\\sbe\\frontend\\public\\assets\\banners\\08_paragon_max_cover.webp",
+    "localPath": "c:\\Projects\\sf\\frontend\\public\\assets\\banners\\08_paragon_max_cover.webp",
     "filename": "08_paragon_max_cover.webp",
     "localUrl": "/assets/banners/08_paragon_max_cover.webp",
-    "cloudinaryUrl": "https://res.cloudinary.com/dieqsg5tr/image/upload/v1790145366/e-sbe/banners/08_paragon_max_cover.webp"
+    "cloudinaryUrl": "https://res.cloudinary.com/emxrzem0/image/upload/v1798118514/e-sf/banners/08_paragon_max_cover.webp"
   },
   {
     "id": "ptoes",
@@ -93,10 +93,10 @@
     "subtitle": "Smart Footwear For Kids",
     "tab": "P-TOES PARALITE",
     "brand": "P-TOES",
-    "localPath": "c:\\Projects\\sbe\\frontend\\public\\assets\\banners\\09_ptoes_cover.webp",
+    "localPath": "c:\\Projects\\sf\\frontend\\public\\assets\\banners\\09_ptoes_cover.webp",
     "filename": "09_ptoes_cover.webp",
     "localUrl": "/assets/banners/09_ptoes_cover.webp",
-    "cloudinaryUrl": "https://res.cloudinary.com/dieqsg5tr/image/upload/v1790145368/e-sbe/banners/09_ptoes_cover.webp"
+    "cloudinaryUrl": "https://res.cloudinary.com/emxrzem0/image/upload/v1798118515/e-sf/banners/09_ptoes_cover.webp"
   },
   {
     "id": "school_shoes",
@@ -104,10 +104,10 @@
     "subtitle": "Durolite All-Weather School Collection",
     "tab": "School",
     "brand": "SCHOOL",
-    "localPath": "c:\\Projects\\sbe\\frontend\\public\\assets\\banners\\10_school_shoes_cover.webp",
+    "localPath": "c:\\Projects\\sf\\frontend\\public\\assets\\banners\\10_school_shoes_cover.webp",
     "filename": "10_school_shoes_cover.webp",
     "localUrl": "/assets/banners/10_school_shoes_cover.webp",
-    "cloudinaryUrl": "https://res.cloudinary.com/dieqsg5tr/image/upload/v1790145370/e-sbe/banners/10_school_shoes_cover.webp"
+    "cloudinaryUrl": "https://res.cloudinary.com/emxrzem0/image/upload/v1798118515/e-sf/banners/10_school_shoes_cover.webp"
   },
   {
     "id": "tuffboot",
@@ -115,10 +115,10 @@
     "subtitle": "Heavy Duty Industrial & Safety Footwear",
     "tab": "Safety",
     "brand": "TUFFBOOT",
-    "localPath": "c:\\Projects\\sbe\\frontend\\public\\assets\\banners\\11_tuffboot_cover.webp",
+    "localPath": "c:\\Projects\\sf\\frontend\\public\\assets\\banners\\11_tuffboot_cover.webp",
     "filename": "11_tuffboot_cover.webp",
     "localUrl": "/assets/banners/11_tuffboot_cover.webp",
-    "cloudinaryUrl": "https://res.cloudinary.com/dieqsg5tr/image/upload/v1790145372/e-sbe/banners/11_tuffboot_cover.webp"
+    "cloudinaryUrl": "https://res.cloudinary.com/emxrzem0/image/upload/v1798118515/e-sf/banners/11_tuffboot_cover.webp"
   },
   {
     "id": "eeken_main",
@@ -126,10 +126,10 @@
     "subtitle": "Get Fluent In Fun #WeekendEveryday",
     "tab": "EEKEN",
     "brand": "EEKEN",
-    "localPath": "c:\\Projects\\sbe\\frontend\\public\\assets\\banners\\12_eeken_main.webp",
+    "localPath": "c:\\Projects\\sf\\frontend\\public\\assets\\banners\\12_eeken_main.webp",
     "filename": "12_eeken_main.webp",
     "localUrl": "/assets/banners/12_eeken_main.webp",
-    "cloudinaryUrl": "https://res.cloudinary.com/dieqsg5tr/image/upload/v1790145375/e-sbe/banners/12_eeken_main.webp"
+    "cloudinaryUrl": "https://res.cloudinary.com/emxrzem0/image/upload/v1798118515/e-sf/banners/12_eeken_main.webp"
   },
   {
     "id": "eeken_clogs",
@@ -137,10 +137,10 @@
     "subtitle": "Men's Collection - Max Comfort",
     "tab": "EEKEN",
     "brand": "EEKEN",
-    "localPath": "c:\\Projects\\sbe\\frontend\\public\\assets\\banners\\13_eeken_clogs.webp",
+    "localPath": "c:\\Projects\\sf\\frontend\\public\\assets\\banners\\13_eeken_clogs.webp",
     "filename": "13_eeken_clogs.webp",
     "localUrl": "/assets/banners/13_eeken_clogs.webp",
-    "cloudinaryUrl": "https://res.cloudinary.com/dieqsg5tr/image/upload/v1790145377/e-sbe/banners/13_eeken_clogs.webp"
+    "cloudinaryUrl": "https://res.cloudinary.com/emxrzem0/image/upload/v1798118515/e-sf/banners/13_eeken_clogs.webp"
   },
   {
     "id": "eeken_casuals",
@@ -148,10 +148,10 @@
     "subtitle": "Ultra-light Everyday Slides",
     "tab": "EEKEN",
     "brand": "EEKEN",
-    "localPath": "c:\\Projects\\sbe\\frontend\\public\\assets\\banners\\14_eeken_casuals.webp",
+    "localPath": "c:\\Projects\\sf\\frontend\\public\\assets\\banners\\14_eeken_casuals.webp",
     "filename": "14_eeken_casuals.webp",
     "localUrl": "/assets/banners/14_eeken_casuals.webp",
-    "cloudinaryUrl": "https://res.cloudinary.com/dieqsg5tr/image/upload/v1790145379/e-sbe/banners/14_eeken_casuals.webp"
+    "cloudinaryUrl": "https://res.cloudinary.com/emxrzem0/image/upload/v1798118516/e-sf/banners/14_eeken_casuals.webp"
   },
   {
     "id": "eeken_sandals",
@@ -159,9 +159,9 @@
     "subtitle": "Trendsetting Comfort #WeekendEveryday",
     "tab": "EEKEN",
     "brand": "EEKEN",
-    "localPath": "c:\\Projects\\sbe\\frontend\\public\\assets\\banners\\15_eeken_sandals.webp",
+    "localPath": "c:\\Projects\\sf\\frontend\\public\\assets\\banners\\15_eeken_sandals.webp",
     "filename": "15_eeken_sandals.webp",
     "localUrl": "/assets/banners/15_eeken_sandals.webp",
-    "cloudinaryUrl": "https://res.cloudinary.com/dieqsg5tr/image/upload/v1790145381/e-sbe/banners/15_eeken_sandals.webp"
+    "cloudinaryUrl": "https://res.cloudinary.com/emxrzem0/image/upload/v1798118516/e-sf/banners/15_eeken_sandals.webp"
   }
 ]

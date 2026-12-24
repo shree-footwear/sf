@@ -3,7 +3,7 @@ import { useLedgerData } from '@/composables/useLedgerData';
 
 /**
  * Composable for the Debtors Aging & Payment Recovery Analyzer.
- * Filtered strictly to Line Debtors (including Rayagada Local).
+ * Filtered strictly to Line Debtors (including Srikakulam Local).
  * Computes 0-30, 31-60, 61-90, 90-180, and 180+ days mutually exclusive aging buckets.
  */
 export function useAnalyzerData() {
@@ -57,7 +57,7 @@ export function useAnalyzerData() {
     return latest;
   });
 
-  // ─── Strictly Allowed Line Debtors Groups (From Line List + Rayagada Local) ──
+  // ─── Strictly Allowed Line Debtors Groups (From Line List + Srikakulam Local) ──
   const ALLOWED_LINE_GROUPS_SET = new Set([
     'BALIMELA,CHITROKUNDA,MALKANGIRI',
     'Bissam Cuttack',
@@ -74,7 +74,7 @@ export function useAnalyzerData() {
     'Parlakhimundi Line',
     'PARVATHIPURAM',
     'PHULBAANI LINE',
-    'RAYAGADA LOCAL',
+    'SRIKAKULAM LOCAL',
     'Srikakulam Line',
     'TIKIRI & KASIPUR LINE'
   ].map(g => g.toLowerCase().trim()));
@@ -219,7 +219,7 @@ export function useAnalyzerData() {
 
         const partyRecord = {
           ledgerName: ledger.ledgerName || 'Unknown Party',
-          groupName: group.groupName || 'Rayagada Local',
+          groupName: group.groupName || 'Srikakulam Local',
           closingBalance: closing,
           totalOutstanding,
           partyType: ledger.partyType || 'retailer',
@@ -486,7 +486,7 @@ export function useAnalyzerData() {
 
     if (hasBalance) {
       text += `*ACCOUNT STATEMENT & DUE SUMMARY*\n`;
-      text += `🏢 *Sri Brundabana Enterprises, Rayagada*\n`;
+      text += `🏢 *Shree Footwear, Srikakulam*\n`;
       text += `━━━━━━━━━━━━━━━━━━━━━\n\n`;
       text += `📊 *Total Outstanding Balance:* *${total}*\n\n`;
 
@@ -541,14 +541,14 @@ export function useAnalyzerData() {
       text += `Kindly review and arrange for the balance clearance.\n\n`;
     } else {
       text += `*ACCOUNT STATEMENT*\n`;
-      text += `🏢 *Sri Brundabana Enterprises, Rayagada*\n`;
+      text += `🏢 *Shree Footwear, Srikakulam*\n`;
       text += `━━━━━━━━━━━━━━━━━━━━━\n\n`;
       text += `📄 *Your latest statement of account is attached for your records and verification.*\n\n`;
     }
 
     text += `━━━━━━━━━━━━━━━━━━━━━\n`;
     text += `_With Regards,_\n`;
-    text += `*Sri Brundabana Enterprises, Rayagada*`;
+    text += `*Shree Footwear, Srikakulam*`;
 
     return text;
   };

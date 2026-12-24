@@ -21,13 +21,13 @@
             <div class="flex items-center gap-1.5 cursor-pointer">
               <i class="fa-solid fa-location-dot text-rose-600 text-sm"></i>
               <h1 class="text-xs sm:text-sm font-black text-slate-900 leading-tight truncate flex items-center gap-1">
-                <span>Sri Brundabana</span>
+                <span>Shree Footwear</span>
                 <i class="fa-solid fa-chevron-down text-[10px] text-slate-400"></i>
               </h1>
               <VersionBadge />
             </div>
             <p class="text-[10px] text-slate-400 font-semibold truncate leading-none mt-0.5">
-              Rayagada Wholesale Hub • {{ filteredCatalogProducts.length }} Articles
+              Srikakulam Wholesale Hub • {{ filteredCatalogProducts.length }} Articles
             </p>
           </div>
         </div>
@@ -770,7 +770,7 @@ const handleExportWhatsApp = async () => {
   const partyName = customerName.value.trim() || 'Valued Customer';
   const partyPhone = customerPhone.value.trim();
 
-  let message = `*Purchase Order — Sri Brundabana Enterprises*\n`;
+  let message = `*Purchase Order — Shree Footwear*\n`;
   message += `Customer: *${partyName}*${partyPhone ? ` (${partyPhone})` : ''}\n`;
   message += `Date: ${date}\n`;
   message += `------------------------------------\n\n`;
@@ -787,7 +787,7 @@ const handleExportWhatsApp = async () => {
 
   message += `------------------------------------\n`;
   message += `*Total Items:* ${totalOrderSets.value} Sets (${orderItems.value.length} Articles)\n\n`;
-  message += `✨ _Thank you for placing your order with Sri Brundabana Enterprises!_`;
+  message += `✨ _Thank you for placing your order with Shree Footwear!_`;
 
   try {
     if (navigator?.clipboard?.writeText) {

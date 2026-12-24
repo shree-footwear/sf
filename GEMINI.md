@@ -1,4 +1,4 @@
-# Fast Surgical Execution Protocol for AI Assistants (SBE Workspace)
+# Fast Surgical Execution Protocol for AI Assistants (SF Workspace)
 
 > [!IMPORTANT]
 > **READ BEFORE EXECUTING ANY TASK IN THIS REPOSITORY**  
@@ -33,10 +33,10 @@
 
 ## 2. Multi-Repo Parity Rule (Commandment 4)
 
-- The workspace has a secondary mirror at `C:\Projects\sriyasync_github\sbe`.
-- Every commit pushed to `c:\Projects\sbe` must be pulled into the mirror:
+- The workspace has a secondary mirror at `C:\Projects\all-companies\sf`.
+- Every commit pushed to `C:\Projects\all-companies\sf` must be pulled into the mirror:
   ```bash
-  git -C "C:\Projects\sriyasync_github\sbe" pull origin main
+  git -C "C:\Projects\all-companies\sf" pull origin main
   ```
 - Always ensure both repositories share the exact same HEAD commit.
 
@@ -48,14 +48,14 @@ Never search for files. Use this index:
 
 | Feature / UI Screen | Primary File | Description |
 | :--- | :--- | :--- |
-| **e-SBE Main Storefront Header** | `frontend/src/components/StockTable/BrandLanding.vue` | Top bar, logo, Clean/All/Upload toggle, brand tabs |
-| **e-SBE Mobile Header** | `frontend/src/components/Header.vue` | Mobile navigation, logo, cart button, sync trigger |
-| **e-SBE Core Stock Table** | `frontend/src/components/StockTable.vue` | Root catalog wrapper, image modals, order modals |
-| **e-SBE Cart Drawer** | `frontend/src/components/StockTable/CartSidebar.vue` | Slide-out cart, carton incrementer, WhatsApp send |
-| **e-SBE Hub Dashboard** | `frontend/src/views/HomeView.vue` | Main dashboard grid, Smart Sync button, KPI cards |
-| **e-SBE Hub Router** | `sbe-hub/src/router.js` | Hash-based routes for all Hub views |
-| **e-SBE Hub HTML Shell** | `sbe-hub/index.html` | Favicon (`/assets/logo.png`), page title (`SBE Hub`) |
-| **e-SBE Client HTML Shell** | `frontend/index.html` | Favicon (`pwa-192x192.png`), title (`e-SBE`) |
+| **e-SF Main Storefront Header** | `frontend/src/components/StockTable/BrandLanding.vue` | Top bar, logo, Clean/All/Upload toggle, brand tabs |
+| **e-SF Mobile Header** | `frontend/src/components/Header.vue` | Mobile navigation, logo, cart button, sync trigger |
+| **e-SF Core Stock Table** | `frontend/src/components/StockTable.vue` | Root catalog wrapper, image modals, order modals |
+| **e-SF Cart Drawer** | `frontend/src/components/StockTable/CartSidebar.vue` | Slide-out cart, carton incrementer, WhatsApp send |
+| **e-SF Hub Dashboard** | `frontend/src/views/HomeView.vue` | Main dashboard grid, Smart Sync button, KPI cards |
+| **e-SF Hub Router** | `sf-hub/src/router.js` | Hash-based routes for all Hub views |
+| **e-SF Hub HTML Shell** | `sf-hub/index.html` | Favicon (`/assets/logo.png`), page title (`SF Hub`) |
+| **e-SF Client HTML Shell** | `frontend/index.html` | Favicon (`pwa-192x192.png`), title (`e-SF`) |
 | **One-Touch WhatsApp Photo Gen** | `frontend/src/components/PdfGenerator.vue` | HTML5 Canvas photo compositor, black specs bar |
 | **Brand Summary First Page** | `frontend/src/utils/generateBrandSummaryImage.js` | White-gold royal cover page synthesis |
 | **Party Tagger View & Store** | `frontend/src/views/PartyTaggerView.vue`<br>`frontend/src/composables/usePartyTagger.js` | Wholesaler/Retailer, Bad Debt, Settled tags, Criticality |
@@ -64,19 +64,19 @@ Never search for files. Use this index:
 | **Aging Debtors Analyzer** | `frontend/src/views/AnalyzerView.vue`<br>`frontend/src/composables/useAnalyzerData.js` | 30/60/90+ day aging breakdown, risk calculations |
 | **Backend & Tally Sync Server** | `backend/src/server.js` | Express server, XML ODBC port 9000, metadata lock |
 | **Dual-Path Sync Utility** | `frontend/src/utils/githubSync.js` | Local backend first -> direct GitHub REST API fallback |
-| **Engineering Journal Webpage** | `frontend/public/journal/index.html`<br>`sbe-hub/public/journal/index.html` | Architectural ledger & AI guide |
+| **Engineering Journal Webpage** | `frontend/public/journal/index.html`<br>`sf-hub/public/journal/index.html` | Architectural ledger & AI guide |
 
 ---
 
 ## 4. Brand Asset Standards
 
-- **`e-SBE` (Client Catalog App):**
-  - Brand Logo: `frontend/public/assets/logos/e-sbe-new-logo.png` (512×133 horizontal gold/black wordmark).
+- **`e-SF` (Client Catalog App):**
+  - Brand Logo: `frontend/public/assets/logos/e-sf-new-logo.png` (512×133 horizontal gold/black wordmark).
   - Always render with unconstrained natural aspect ratio: `class="h-8 sm:h-10 w-auto max-w-[140px] object-contain"`. Never constrain to a square `w-8 h-8` box!
-  - App Icon: `frontend/public/assets/logos/e-sbe-square-logo.png` & `pwa-192x192.png`.
-- **`SBE Hub` (Operations App):**
-  - Brand Logo & Favicon: `sbe-hub/public/assets/logo.png` (the authentic blue sneaker icon on square gradient).
-  - Title: `SBE Hub`. Never replace with e-SBE wordmark!
+  - App Icon: `frontend/public/assets/logos/e-sf-square-logo.png` & `pwa-192x192.png`.
+- **`SF Hub` (Operations App):**
+  - Brand Logo & Favicon: `sf-hub/public/assets/logo.png` (the authentic blue sneaker icon on square gradient).
+  - Title: `SF Hub`. Never replace with e-SF wordmark!
 
 ---
 
@@ -93,7 +93,7 @@ User: "Change X in Y component"
   ↓
 4. Call run_command("git add <file> && git commit -m ... && git push origin main")
   ↓
-5. Call run_command("git -C C:\\Projects\\sriyasync_github\\sbe pull origin main")
+5. Call run_command("git -C C:\\Projects\\sahilsync07_github\\sf pull origin main")
   ↓
 6. Output 3-line concise summary to user. DONE!
 ```

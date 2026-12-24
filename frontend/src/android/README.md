@@ -1,6 +1,6 @@
 # Android App Version
 
-This directory contains the Android-specific version of the SBE Stock application. The code here has been optimized for mobile devices and includes features specific to the Android platform.
+This directory contains the Android-specific version of the SF Stock application. The code here has been optimized for mobile devices and includes features specific to the Android platform.
 
 ## Structure
 

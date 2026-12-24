@@ -1485,7 +1485,7 @@ import { isKidsProduct } from '../utils/kidsUtils.js';
 const baseUrl = (typeof import.meta !== 'undefined' && import.meta.env?.BASE_URL) ? import.meta.env.BASE_URL : '/';
 
 // Separator image: 'Old stock ends here / New stocks start'
-const OLD_STOCK_SEPARATOR_URL = 'https://res.cloudinary.com/dieqsg5tr/image/upload/v1790151882/e-sbe/Old_stock_ends_here_oc3rh7.png';
+const OLD_STOCK_SEPARATOR_URL = '';
 
 const ONE_TOUCH_GROUPS = [
   { label: 'New Arrival', isNewArrival: true, brands: [], icon: '✨', defaultMinQty: 1, newArrivalDays: 60 },
@@ -1650,11 +1650,11 @@ const oneTouchCurrentGroup = ref('');
 const oneTouchGroupIndex = ref(0);
 const oneTouchTotalGroups = ref(0);
 const oneTouchProgress = ref('');
-const oneTouchCache = ref(JSON.parse(localStorage.getItem('sbe_onetouch_cache') || '{}'));
+const oneTouchCache = ref(JSON.parse(localStorage.getItem('sf_onetouch_cache') || '{}'));
 watch(
   oneTouchCache,
   (newVal) => {
-    localStorage.setItem('sbe_onetouch_cache', JSON.stringify(newVal));
+    localStorage.setItem('sf_onetouch_cache', JSON.stringify(newVal));
   },
   { deep: true }
 );
@@ -1850,7 +1850,7 @@ const generatePdfBlob = async (targetBrands) => {
 
       doc.setTextColor(255, 255, 255);
       doc.setFontSize(90);
-      doc.text('SBE Rayagada', PAGE_W / 2, 200, { align: 'center' });
+      doc.text('SF Srikakulam', PAGE_W / 2, 200, { align: 'center' });
 
       // FOOTER
       doc.setTextColor(255, 255, 255);
@@ -2494,12 +2494,12 @@ const generateOneTouchPdfBlob = async (targetBrands, onlyWithPhotosFlag, minQtyV
       // Store Title
       doc.setFontSize(22);
       doc.setTextColor(255, 255, 255);
-      doc.text('SRI BRUNDABANA ENTERPRISES', leftX1, PAGE_H - 80, { angle: 90 });
+      doc.text('SHREE FOOTWEAR', leftX1, PAGE_H - 80, { angle: 90 });
 
       // Store City Subtitle
       doc.setFontSize(14);
       doc.setTextColor(148, 163, 184);
-      doc.text('RAYAGADA', leftX2, PAGE_H - 80, { angle: 90 });
+      doc.text('SRIKAKULAM', leftX2, PAGE_H - 80, { angle: 90 });
 
       // Brand Name at right end when tilted
       doc.setFontSize(20);
@@ -2882,7 +2882,7 @@ const prepareOneTouch = async () => {
 
         // Save and share as a single PDF file
         const today = new Date().toISOString().split('T')[0];
-        const pdfFileName = `SBE_${group.label.replace(/[^a-zA-Z0-9]/g, '_')}_${today}.pdf`;
+        const pdfFileName = `SF_${group.label.replace(/[^a-zA-Z0-9]/g, '_')}_${today}.pdf`;
 
         if (isNativeApp.value) {
           // Convert blob to base64 for Capacitor

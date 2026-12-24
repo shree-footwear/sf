@@ -3,7 +3,7 @@
  * Safely persists large image files client-side without hitting the 5MB localStorage quota limit.
  */
 
-const DB_NAME = 'sbe_staged_photos_db';
+const DB_NAME = 'sf_staged_photos_db';
 const STORE_NAME = 'staged_blobs';
 const DB_VERSION = 1;
 

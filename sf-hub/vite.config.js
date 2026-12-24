@@ -3,7 +3,7 @@ import vue from "@vitejs/plugin-vue";
 import path from "path";
 import fs from "fs";
 
-// Smart fallback plugin: if a file doesn't exist in sbe-hub/src, it pulls from frontend/src
+// Smart fallback plugin: if a file doesn't exist in sf-hub/src, it pulls from frontend/src
 const fallbackToFrontend = () => {
   return {
     name: 'fallback-to-frontend',
@@ -22,7 +22,7 @@ const fallbackToFrontend = () => {
         const extensions = ['', '.js', '.vue', '/index.js'];
         for (const ext of extensions) {
           if (fs.existsSync(resolvedPath + ext) && fs.statSync(resolvedPath + ext).isFile()) {
-            return resolvedPath + ext; // Exists in sbe-hub
+            return resolvedPath + ext; // Exists in sf-hub
           }
         }
         

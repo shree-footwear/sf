@@ -1,10 +1,10 @@
-# Google Play Store Publishing Walkthrough for SBE Stock
+# Google Play Store Publishing Walkthrough for SF Stock
 
 This guide provides a step-by-step walkthrough for publishing your `app-release.aab` file to the Google Play Store.
 
 ## Prerequisites
 - **Google Play Console Account**: You must have a developer account (one-time $25 fee). [Sign up here](https://play.google.com/console).
-- **Signed App Bundle**: The file we created at `c:\Projects\sbe\frontend\android\app\build\outputs\bundle\release\app-release.aab`.
+- **Signed App Bundle**: The file we created at `C:\Projects\all-companies\sf\frontend\android\app\build\outputs\bundle\release\app-release.aab`.
 
 ---
 
@@ -13,7 +13,7 @@ This guide provides a step-by-step walkthrough for publishing your `app-release.
 1.  **Log in** to your [Google Play Console](https://play.google.com/console).
 2.  Click **Create app** (top-right corner).
 3.  **Fill in App Details**:
-    *   **App Name**: `SBE Stock` (or your preferred name).
+    *   **App Name**: `SF Stock` (or your preferred name).
     *   **Default Language**: English (United States) [or your preference].
     *   **App or Game**: App.
     *   **Free or Paid**: Free.
@@ -81,7 +81,7 @@ You will see a "Dashboard" with a list of tasks under "Set up your app". You mus
 
 Go to **Store presence** > **Main store listing**.
 
-1.  **App Name**: `SBE Stock`
+1.  **App Name**: `SF Stock`
 2.  **Short Description**: (Max 80 chars) e.g., "Manage stock, view brands, and generate fast PDF catalogs."
 3.  **Full Description**: Detailed explanation of features (Brands, PDF Export, Image sharing, etc.).
 4.  **Graphics**:
@@ -98,7 +98,7 @@ Go to **Store presence** > **Main store listing**.
 2.  Click **Create new release** (top right).
 3.  **App Integrity**: click "Choose signing key" -> "Use Google-generated key". (This means Google manages the key for you, which is safer. The key we generated is the "Upload Key").
 4.  **App Bundles**:
-    *   Drag and drop the file: `c:\Projects\sbe\frontend\android\app\build\outputs\bundle\release\app-release.aab`.
+    *   Drag and drop the file: `C:\Projects\all-companies\sf\frontend\android\app\build\outputs\bundle\release\app-release.aab`.
     *   Wait for it to process. It should show specific details (Target SDK 36, Version 1).
 5.  **Release Name**: It will auto-fill (e.g., "1.0").
 6.  **Release Notes**: Enter a note for users, e.g., "Initial release with PDF Catalog generation and WhatsApp sharing."
@@ -114,7 +114,7 @@ Go to **Store presence** > **Main store listing**.
 ---
 
 ## Important File Locations (Keep Safely!)
-*   **Keystore**: `c:\Projects\sbe\frontend\android\app\release-key.keystore`
+*   **Keystore**: `C:\Projects\all-companies\sf\frontend\android\app\release-key.keystore`
 *   **Key Alias**: `sbe_alias`
 *   **Password**: `password` (as set during our build)
 

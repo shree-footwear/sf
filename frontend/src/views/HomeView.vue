@@ -2,7 +2,7 @@
   <div class="hub-shell">
     <!-- Main Content Area -->
     <main class="hub-main">
-      <!-- Fixed Header Zone (Top Bar + SBE Hub Title) -->
+      <!-- Fixed Header Zone (Top Bar + SF Hub Title) -->
       <div class="hub-header-wrap">
         <!-- Top Bar -->
         <header class="hub-topbar">
@@ -168,8 +168,8 @@ const handleSmartSync = async () => {
     isSyncing.value = true;
     const toastId = toast.loading('Refreshing catalog & ledgers from GitHub...', { autoClose: false });
     try {
-      localStorage.removeItem('sbe-stock-cache');
-      localStorage.removeItem('sbe_ledger_data_cache');
+      localStorage.removeItem('sf-stock-cache');
+      localStorage.removeItem('sf_ledger_data_cache');
       await loadStockData();
       await loadLedgerData(true);
       await fetchStockMetadataLastSync();

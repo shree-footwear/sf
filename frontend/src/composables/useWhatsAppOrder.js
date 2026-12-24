@@ -27,7 +27,7 @@ export function useWhatsAppOrder(cart, config) {
         }
 
         const date = new Date().toLocaleDateString('en-IN', { day: 'numeric', month: 'numeric', year: 'numeric' });
-        const companyName = config.value?.companyName || 'SBE';
+        const companyName = config.value?.companyName || 'SF';
 
         let message = `Order for ${companyName}\n`;
         message += `From: ${customerName.value} (${customerPhone.value})\n\n`;

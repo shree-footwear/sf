@@ -58,7 +58,7 @@ const showAdminModal = ref(false);
 
 // Load Config (Offline-First)
 const loadConfig = async () => {
-    const CACHE_KEY = 'sbe-config-cache';
+    const CACHE_KEY = 'sf-config-cache';
     try {
         const cached = localStorage.getItem(CACHE_KEY);
         if (cached) {
@@ -67,7 +67,7 @@ const loadConfig = async () => {
     } catch (e) {}
 
     try {
-        const configFile = import.meta.env.VITE_CONFIG_FILE || 'sbe.json';
+        const configFile = import.meta.env.VITE_CONFIG_FILE || 'sf.json';
         const response = await fetch(`${import.meta.env.BASE_URL}config/${configFile}?t=${new Date().getTime()}`);
         if (response.ok) {
             const conf = await response.json();
@@ -77,7 +77,7 @@ const loadConfig = async () => {
             } catch (e) {}
         }
     } catch (err) {
-        console.log('[SBE Hub] Using cached configuration (offline mode).');
+        console.log('[SF Hub] Using cached configuration (offline mode).');
     }
 };
 

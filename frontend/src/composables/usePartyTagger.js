@@ -3,7 +3,7 @@ import { toast } from 'vue3-toastify';
 import { useLedgerData } from './useLedgerData';
 import { syncDataDualPath } from '@/utils/githubSync';
 
-const STAGED_STORAGE_KEY = 'sbe_staged_party_tags';
+const STAGED_STORAGE_KEY = 'sf_staged_party_tags';
 const stagedParties = ref({});
 
 // Load persisted staged parties from localStorage
@@ -195,7 +195,7 @@ export function usePartyTagger() {
         backendEndpoint: '/api/ledger/updateBatchMeta',
         backendPayload: { updates: updatesMap, commitMessage },
         githubFilePathFrontend: 'frontend/public/assets/ledger-data.json',
-        githubFilePathHub: 'sbe-hub/public/assets/ledger-data.json',
+        githubFilePathHub: 'sf-hub/public/assets/ledger-data.json',
         contentJsonString: jsonString,
         commitMessage,
       });

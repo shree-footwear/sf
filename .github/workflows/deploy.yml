@@ -5,7 +5,7 @@ on:
     branches: [main]
     paths:
       - 'frontend/**'
-      - 'sbe-hub/**'
+      - 'sf-hub/**'
       - '.github/workflows/deploy.yml'
       - '!**/*.md'
   workflow_dispatch:

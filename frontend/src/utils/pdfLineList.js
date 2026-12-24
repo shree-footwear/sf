@@ -150,7 +150,7 @@ export const generateLineListPDF = (selectedLines, fromDate, toDate, ledgerData)
       doc.setFont("Roboto", "bold");
       doc.setFontSize(11);
       doc.setTextColor(0, 0, 0);
-      doc.text("Sri Brundabana Enterprises, Rayagada.", pw / 2, metaY, { align: "center" });
+      doc.text("Shree Footwear, Srikakulam.", pw / 2, metaY, { align: "center" });
 
       // Date – bold, right-aligned
       doc.setFont("Roboto", "bold");
@@ -299,7 +299,7 @@ export const generateLineListPDF = (selectedLines, fromDate, toDate, ledgerData)
           const pageH = doc.internal.pageSize.getHeight();
           doc.setFontSize(6.5);
           doc.setTextColor(140, 140, 140);
-          doc.text("Sri Brundabana Enterprises", mL, pageH - 14);
+          doc.text("Shree Footwear", mL, pageH - 14);
           doc.text("Page " + doc.internal.getNumberOfPages(), pw - mR, pageH - 14, { align: "right" });
         }
       });

@@ -14,7 +14,7 @@ import {
 } from '../utils/stagedPhotoStorage.js';
 import { checkAndNotifyNewArrivals } from '../utils/notifications.js';
 
-const SYNC_KEY = 'sbe_last_sync_timestamp';
+const SYNC_KEY = 'sf_last_sync_timestamp';
 const REMOTE_DATA_URL = 'https://raw.githubusercontent.com/shree-footwear/sf/refs/heads/main/frontend/public/assets/stock-data.json';
 
 /**
@@ -180,7 +180,7 @@ function enqueueSync(taskFn) {
 }
 
 const getGitHubToken = () => {
-    return localStorage.getItem('sbe_github_token') || 
+    return localStorage.getItem('sf_github_token') || 
            import.meta.env.VITE_GITHUB_TOKEN || 
            getDefaultGitHubToken() || 
            DEFAULT_GITHUB_TOKEN || 
@@ -265,7 +265,7 @@ async function commitFileToGitHub(filePath, updatedContentString, commitMessage,
 
 // Module-scoped reactive pending uploads queue (shared across all components)
 const pendingUploads = ref([]);
-const PENDING_UPLOADS_KEY = 'sbe_pending_uploads';
+const PENDING_UPLOADS_KEY = 'sf_pending_uploads';
 
 // In-memory cache for staged image Base64 data (avoids localStorage size limit)
 const stagedBase64Map = new Map();
@@ -308,7 +308,7 @@ export function useStockData(isLocal) {
     const uploading = ref({});
     const uploadErrors = ref({});
     const imageFiles = ref({});
-    const CACHE_KEY = 'sbe_stock_data_cache';
+    const CACHE_KEY = 'sf_stock_data_cache';
 
     const addPendingUpload = ({ productName, imageUrl, oldImageUrl, groupName, status = 'uploaded', base64Data = null, publicId = '' }) => {
         const norm = (productName || '').trim().toLowerCase();
@@ -735,11 +735,11 @@ export function useStockData(isLocal) {
                         return { success: false, reason: 'commit_failed' };
                     }
 
-                    // Mirror commit to sbe-hub
+                    // Mirror commit to sf-hub
                     try {
-                        await commitFileToGitHub('sbe-hub/public/assets/stock-data.json', jsonString, commitMessage, currentToken);
+                        await commitFileToGitHub('sf-hub/public/assets/stock-data.json', jsonString, commitMessage, currentToken);
                     } catch (hubErr) {
-                        console.warn('[Sync] SBE Hub mirror sync non-fatal warning:', hubErr.message);
+                        console.warn('[Sync] SF Hub mirror sync non-fatal warning:', hubErr.message);
                     }
 
                     return { success: true, via: 'github' };
@@ -750,7 +750,7 @@ export function useStockData(isLocal) {
                         if (freshToken) {
                             const resRetry = await commitFileToGitHub('frontend/public/assets/stock-data.json', jsonString, commitMessage, freshToken);
                             try {
-                                await commitFileToGitHub('sbe-hub/public/assets/stock-data.json', jsonString, commitMessage, freshToken);
+                                await commitFileToGitHub('sf-hub/public/assets/stock-data.json', jsonString, commitMessage, freshToken);
                             } catch (hubErr) {}
                             return { success: true, via: 'github' };
                         }
@@ -867,7 +867,7 @@ export function useStockData(isLocal) {
         });
         if (!refRes.ok) {
             const err = await refRes.json().catch(() => ({}));
-            const error = new Error(`Could not fetch main ref for sbe-photos: ${err.message || refRes.status}`);
+            const error = new Error(`Could not fetch main ref for sf-photos: ${err.message || refRes.status}`);
             error.status = refRes.status;
             throw error;
         }
@@ -883,7 +883,7 @@ export function useStockData(isLocal) {
         });
         if (!commitRes.ok) {
             const err = await commitRes.json().catch(() => ({}));
-            const error = new Error(`Could not fetch parent commit for sbe-photos: ${err.message || commitRes.status}`);
+            const error = new Error(`Could not fetch parent commit for sf-photos: ${err.message || commitRes.status}`);
             error.status = commitRes.status;
             throw error;
         }
@@ -905,7 +905,7 @@ export function useStockData(isLocal) {
         });
         if (!newTreeRes.ok) {
             const err = await newTreeRes.json().catch(() => ({}));
-            const error = new Error(`Could not create tree for sbe-photos: ${err.message || newTreeRes.status}`);
+            const error = new Error(`Could not create tree for sf-photos: ${err.message || newTreeRes.status}`);
             error.status = newTreeRes.status;
             throw error;
         }
@@ -927,7 +927,7 @@ export function useStockData(isLocal) {
         });
         if (!newCommitRes.ok) {
             const err = await newCommitRes.json().catch(() => ({}));
-            const error = new Error(`Could not create commit for sbe-photos: ${err.message || newCommitRes.status}`);
+            const error = new Error(`Could not create commit for sf-photos: ${err.message || newCommitRes.status}`);
             error.status = newCommitRes.status;
             throw error;
         }
@@ -948,12 +948,12 @@ export function useStockData(isLocal) {
         });
         if (!updateRefRes.ok) {
             const err = await updateRefRes.json().catch(() => ({}));
-            const error = new Error(`Could not update ref for sbe-photos: ${err.message || updateRefRes.status}`);
+            const error = new Error(`Could not update ref for sf-photos: ${err.message || updateRefRes.status}`);
             error.status = updateRefRes.status;
             throw error;
         }
 
-        console.log(`[Batch Photos CDN] ✓ Successfully committed ${uploadItems.length} photos to sbe-photos in 1 commit: ${newCommitData.sha}`);
+        console.log(`[Batch Photos CDN] ✓ Successfully committed ${uploadItems.length} photos to sf-photos in 1 commit: ${newCommitData.sha}`);
 
         const cdnMap = new Map();
         treeEntries.forEach(entry => {
@@ -1027,14 +1027,14 @@ export function useStockData(isLocal) {
             {
                 name: 'Primary',
                 cloudName: import.meta.env.VITE_CLOUDINARY_CLOUD_NAME || 'dg365ewal',
-                uploadPreset: import.meta.env.VITE_CLOUDINARY_UPLOAD_PRESET || 'sbe-stock',
+                uploadPreset: import.meta.env.VITE_CLOUDINARY_UPLOAD_PRESET || 'sf-stock',
                 folder: import.meta.env.VITE_CLOUDINARY_FOLDER || ''
             },
             {
                 name: 'Secondary',
-                cloudName: import.meta.env.VITE_CLOUDINARY_SECONDARY_CLOUD_NAME || 'dieqsg5tr',
-                uploadPreset: import.meta.env.VITE_CLOUDINARY_SECONDARY_UPLOAD_PRESET || 'e-sbe-pics',
-                folder: import.meta.env.VITE_CLOUDINARY_SECONDARY_FOLDER || 'e-sbe'
+                cloudName: import.meta.env.VITE_CLOUDINARY_SECONDARY_CLOUD_NAME || 'emxrzem0',
+                uploadPreset: import.meta.env.VITE_CLOUDINARY_SECONDARY_UPLOAD_PRESET || 'sf-stock',
+                folder: import.meta.env.VITE_CLOUDINARY_SECONDARY_FOLDER || 'e-sf'
             }
         ];
 
@@ -1135,7 +1135,7 @@ export function useStockData(isLocal) {
             addPendingUpload({
                 productName,
                 publicId,
-                base64Data, // held in session for batch push to sbe-photos
+                base64Data, // held in session for batch push to sf-photos
                 imageUrl: newImageUrl,
                 oldImageUrl,
                 groupName: typeof productOrName === 'object' ? productOrName?.groupName : '',
@@ -1313,9 +1313,9 @@ export function useStockData(isLocal) {
                 try {
                     await commitFileToGitHub('frontend/public/assets/stock-data.json', jsonString, commitMessage, currentToken);
                     try {
-                        await commitFileToGitHub('sbe-hub/public/assets/stock-data.json', jsonString, commitMessage, currentToken);
+                        await commitFileToGitHub('sf-hub/public/assets/stock-data.json', jsonString, commitMessage, currentToken);
                     } catch (hubErr) {
-                        console.warn('[Sync] SBE Hub mirror warning:', hubErr.message);
+                        console.warn('[Sync] SF Hub mirror warning:', hubErr.message);
                     }
                 } catch (commitErr) {
                     if (commitErr.status === 401 || commitErr.status === 403 || commitErr.message?.includes('401') || commitErr.message?.includes('Bad credentials')) {
@@ -1323,7 +1323,7 @@ export function useStockData(isLocal) {
                         if (freshToken) {
                             await commitFileToGitHub('frontend/public/assets/stock-data.json', jsonString, commitMessage, freshToken);
                             try {
-                                await commitFileToGitHub('sbe-hub/public/assets/stock-data.json', jsonString, commitMessage, freshToken);
+                                await commitFileToGitHub('sf-hub/public/assets/stock-data.json', jsonString, commitMessage, freshToken);
                             } catch (e) {}
                             return;
                         }
@@ -1394,13 +1394,13 @@ export function useStockData(isLocal) {
             let cdnMap = new Map();
             if (stagedPhotosToUpload.length > 0) {
                 try {
-                    console.log(`[Batch Photos CDN] Uploading ${stagedPhotosToUpload.length} photos in 1 commit to sbe-photos...`);
+                    console.log(`[Batch Photos CDN] Uploading ${stagedPhotosToUpload.length} photos in 1 commit to sf-photos...`);
                     const batchRes = await batchUploadToGitHubPhotosRepo(stagedPhotosToUpload, token);
                     if (batchRes && batchRes.cdnMap) {
                         cdnMap = batchRes.cdnMap;
                     }
                 } catch (batchErr) {
-                    console.warn('[Batch Photos CDN] Warning: Batch photo upload to sbe-photos failed, falling back to Cloudinary URLs:', batchErr.message);
+                    console.warn('[Batch Photos CDN] Warning: Batch photo upload to sf-photos failed, falling back to Cloudinary URLs:', batchErr.message);
                     if (batchErr.status === 401 || batchErr.status === 403 || batchErr.message?.includes('401') || batchErr.message?.includes('Bad credentials')) {
                         const freshToken = await promptForToken('expired');
                         if (freshToken) {
@@ -1478,14 +1478,14 @@ export function useStockData(isLocal) {
 
             const jsonString = JSON.stringify(fullCatalog, null, 2);
 
-            // 6. Commit to frontend and sbe-hub in one batch
+            // 6. Commit to frontend and sf-hub in one batch
             const executeCommit = async (currentToken) => {
                 try {
                     await commitFileToGitHub('frontend/public/assets/stock-data.json', jsonString, commitMessage, currentToken);
                     try {
-                        await commitFileToGitHub('sbe-hub/public/assets/stock-data.json', jsonString, commitMessage, currentToken);
+                        await commitFileToGitHub('sf-hub/public/assets/stock-data.json', jsonString, commitMessage, currentToken);
                     } catch (hubErr) {
-                        console.warn('[Sync] SBE Hub mirror warning:', hubErr.message);
+                        console.warn('[Sync] SF Hub mirror warning:', hubErr.message);
                     }
                     return { success: true };
                 } catch (commitErr) {
@@ -1494,7 +1494,7 @@ export function useStockData(isLocal) {
                         if (freshToken) {
                             await commitFileToGitHub('frontend/public/assets/stock-data.json', jsonString, commitMessage, freshToken);
                             try {
-                                await commitFileToGitHub('sbe-hub/public/assets/stock-data.json', jsonString, commitMessage, freshToken);
+                                await commitFileToGitHub('sf-hub/public/assets/stock-data.json', jsonString, commitMessage, freshToken);
                             } catch (e) {}
                             return { success: true };
                         }

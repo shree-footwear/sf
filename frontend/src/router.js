@@ -36,7 +36,7 @@ const routes = [
   { path: "/line-list", component: LineListView },
   { path: "/latest-stock", component: LatestStock },
   { path: "/home", component: HomeView },
-  { path: "/sbe-hub", redirect: "/home" },
+  { path: "/sf-hub", redirect: "/home" },
   { path: "/sf-hub", redirect: "/home" },
   { path: "/hub", redirect: "/home" },
   { path: "/journal", component: JournalView },

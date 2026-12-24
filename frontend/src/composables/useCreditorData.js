@@ -586,8 +586,8 @@ export function useCreditorData() {
     if (!party) return "";
 
     let text = `╭━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╮\n`;
-    text += `  🏢 *SRI BRUNDABANA ENTERPRISES*\n`;
-    text += `  📍 Rayagada, Odisha | SBE Hub\n`;
+    text += `  🏢 *SHREE FOOTWEAR*\n`;
+    text += `  📍 Srikakulam, Andhra Pradesh | SF Hub\n`;
     text += `╰━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╯\n\n`;
 
     if (party.isConsolidated) {
@@ -627,7 +627,7 @@ export function useCreditorData() {
     text += `📄 *Detailed 6-Month Ledger Statement & Pending Invoices are attached in the PDF for verification.*\n\n`;
     text += `━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n`;
     text += `_With Warm Regards,_\n`;
-    text += `*Sri Brundabana Enterprises, Rayagada*`;
+    text += `*Shree Footwear, Srikakulam*`;
 
     return text;
   };

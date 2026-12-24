@@ -28,11 +28,11 @@
           <h2>M/S. Sri Brundaban Enterprises</h2>
           <p>
             Sai Mandir Road, New Colony, Beside Bank of Baroda,<br>
-            Rayagada, Odisha, PIN: 765001
+            Srikakulam, Andhra Pradesh, PIN: 765001
           </p>
           <p class="gstin-line">
-            GSTIN: 21ADKPC5405A1ZI &nbsp;|&nbsp;
-            Cell: 9437094667, 9348343310
+            GSTIN: 37AEBPP0086L1Z9 &nbsp;|&nbsp;
+            Cell: , 
           </p>
         </div>
 
@@ -166,12 +166,11 @@
 
             <div class="bank-details relative group">
               <p class="bank-title">Bank Details</p>
-              <p class="bank-name">M/S Sri Brundabana Enterprises</p>
+              <p class="bank-name">M/S. SHREE FOOTWEAR</p>
               <div class="bank-info">
-                <p>SB Account no: <span>36878162058</span></p>
-                <p>IFSC code: <span>SBIN0003068</span></p>
-                <p>SBI ADB RAYAGADA BRANCH</p>
-                <p>UPI ID: <span>36878162058@sbi</span></p>
+                <p>A/c No: <span>50200074449772</span></p>
+                <p>IFSC code: <span>HDFC0004503</span></p>
+                <p>HDFC Bank (India), SRIKAKULAM Branch</p>
               </div>
               <button @click="copyBankDetails" class="absolute top-2 right-2 text-slate-400 hover:text-slate-600 transition-all active:scale-95 no-print" title="Copy Bank Details">
                 <i class="fa-regular fa-copy text-lg"></i>
@@ -231,7 +230,7 @@
             <div class="signature-box">
               <div class="signature-line">
                 Authorized Signatory<br>
-                (SBE)
+                (SF)
               </div>
             </div>
           </div>
@@ -553,7 +552,7 @@ function rupeesInWords(amount) {
 }
 
 const copyBankDetails = async () => {
-  const text = "M/S Sri Brundabana Enterprises\nSB Account no: 36878162058\nIFSC code: SBIN0003068\nSBI ADB RAYAGADA BRANCH\nUPI ID: 36878162058@sbi";
+  const text = "M/S. SHREE FOOTWEAR\nA/c No: 50200074449772\nIFSC code: HDFC0004503\nHDFC Bank (India), SRIKAKULAM Branch";
   try {
     await navigator.clipboard.writeText(text);
     alert('Bank details copied to clipboard!');
@@ -674,18 +673,17 @@ const handlePrint = () => {
             <div class="t-row">
                 <div class="t-col-left">
                     <div class="t-company">
-                        <span style="font-weight:bold; font-size:10pt;">M/S.SRI BRUNDABANA ENTERPRISES</span><br>
-                        NEW COLONY, KAPILAS ROAD<br>
-                        RAYAGADA-765001<br>
-                        GSTIN/UIN: <b>21ADKPC5405A1ZI</b><br>
-                        State Name : Odisha, Code : 21<br>
-                        Contact : 9437094667, 9348343310
+                        <span style="font-weight:bold; font-size:10pt;">M/S. SHREE FOOTWEAR</span><br>
+                        SRIKAKULAM - 532201<br>
+                        GSTIN/UIN: <b>37AEBPP0086L1Z9</b><br>
+                        State Name : Andhra Pradesh, Code : 37<br>
+                        
                     </div>
                     <div class="t-buyer">
                         Buyer (Bill to)<br>
                         <span style="font-weight:bold; font-size:9pt;">${pName}</span><br>
                         ${pPlace ? pPlace + '<br>' : ''}
-                        State Name : Odisha, Code : 21
+                        State Name : Andhra Pradesh, Code : 37
                     </div>
                 </div>
                 <div class="t-col-right">
@@ -734,19 +732,18 @@ const handlePrint = () => {
                 <div class="t-bank">
                     <span style="font-size:8pt; text-decoration:underline;">Company's Bank Details</span><br>
                     <table style="font-size:8pt; margin-top:2px; line-height:1.4;">
-                        <tr><td>Bank Name</td><td>: <b>SBI (ADB)</b></td></tr>
-                        <tr><td>A/c No.</td><td>: <b>36878162058</b></td></tr>
-                        <tr><td>Branch & IFSC</td><td>: <b>RAYAGADA & SBIN0003068</b></td></tr>
-                        <tr><td>UPI ID</td><td>: <b>36878162058@sbi</b></td></tr>
+                        <tr><td>Bank Name</td><td>: <b>HDFC Bank (India)</b></td></tr>
+                        <tr><td>A/c No.</td><td>: <b>50200074449772</b></td></tr>
+                        <tr><td>Branch & IFSC</td><td>: <b>SRIKAKULAM & HDFC0004503</b></td></tr>
                     </table>
                 </div>
                 <div class="t-sig">
-                    <div style="font-size:8pt;">for <b>M/S.SRI BRUNDABANA ENTERPRISES</b></div>
+                    <div style="font-size:8pt;">for <b>M/S. SHREE FOOTWEAR</b></div>
                     <div style="font-size:8pt; margin-top:30px;">Authorised Signatory</div>
                 </div>
             </div>
         </div>
-        <div class="t-footer-msg">SUBJECT TO RAYAGADA JURISDICTION<br>This is a Computer Generated Invoice</div>
+        <div class="t-footer-msg">SUBJECT TO SRIKAKULAM JURISDICTION<br>This is a Computer Generated Invoice</div>
     </div>`;
   };
 

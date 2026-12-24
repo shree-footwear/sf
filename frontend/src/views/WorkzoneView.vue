@@ -35,7 +35,7 @@
               <VersionBadge />
             </div>
             <p class="text-[11px] text-slate-400 font-semibold truncate mt-0.5">
-              Sri Brundabana Enterprises • Personal Workspace
+              Shree Footwear • Personal Workspace
             </p>
           </div>
         </div>

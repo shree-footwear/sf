@@ -3,7 +3,7 @@ import { toast } from 'vue3-toastify';
 import { useAppStore } from '@/stores/appStore';
 import { syncDataDualPath } from '@/utils/githubSync';
 
-const STORAGE_KEY = 'sbe_staged_sample_room';
+const STORAGE_KEY = 'sf_staged_sample_room';
 const stagedSampleRoom = ref({});
 
 try {
@@ -153,7 +153,7 @@ export function useSampleRoomTagger() {
         backendEndpoint: '/api/updateSampleRoom',
         backendPayload: { updates: updatesMap, commitMessage },
         githubFilePathFrontend: 'frontend/public/assets/stock-data.json',
-        githubFilePathHub: 'sbe-hub/public/assets/stock-data.json',
+        githubFilePathHub: 'sf-hub/public/assets/stock-data.json',
         contentJsonString: jsonString,
         commitMessage,
       });
@@ -161,7 +161,7 @@ export function useSampleRoomTagger() {
       // 4. Update in-memory
       appStore.setStockData(fullCatalog);
       try {
-        localStorage.setItem('sbe-stock-cache', JSON.stringify(fullCatalog));
+        localStorage.setItem('sf-stock-cache', JSON.stringify(fullCatalog));
       } catch (_) {}
 
       stagedSampleRoom.value = {};

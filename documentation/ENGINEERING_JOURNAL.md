@@ -1,15 +1,15 @@
-# Sri Brundabana Enterprises (SBE) — Master Engineering Journal & Architecture Ledger
+# Shree Footwear (SF) — Master Engineering Journal & Architecture Ledger
 
 > **Production Master Reference & AI Assistant Knowledge Base**  
-> Location: Rayagada, Odisha, India  
+> Location: Srikakulam, Andhra Pradesh, India  
 > Last Updated: October 08, 2026  
-> Authoritative System Ledger for `e-SBE` (Client Catalog) & `e-SBE Hub` (Operations)
+> Authoritative System Ledger for `e-SF` (Client Catalog) & `e-SF Hub` (Operations)
 
 ---
 
 ## 1. System Ecosystem Overview
 
-The SBE Footwear Wholesale software suite powers wholesale distribution, real-time inventory management, Tally accounting integration, automated marketing asset synthesis, and customer risk profiling.
+The SF Footwear Wholesale software suite powers wholesale distribution, real-time inventory management, Tally accounting integration, automated marketing asset synthesis, and customer risk profiling.
 
 ```
                            +---------------------------+
@@ -27,8 +27,8 @@ The SBE Footwear Wholesale software suite powers wholesale distribution, real-ti
                        |                                   |
                        v                                   v
         +-----------------------------+     +-----------------------------+
-        |  e-SBE Catalog & Mobile App |     |  e-SBE Hub Operations App   |
-        |  (frontend/ - com.sbe.app)  |     |  (sbe-hub/ - com.sbe.hub)   |
+        |  e-SF Catalog & Mobile App |     |  e-SF Hub Operations App   |
+        |  (frontend/ - com.sf.app)  |     |  (sf-hub/ - com.sf.hub)   |
         +-----------------------------+     +-----------------------------+
                        |                                   |
                        +-----------------+-----------------+
@@ -42,11 +42,11 @@ The SBE Footwear Wholesale software suite powers wholesale distribution, real-ti
 
 ---
 
-## 2. Dual Application Architecture: `e-SBE` vs `e-SBE Hub`
+## 2. Dual Application Architecture: `e-SF` vs `e-SF Hub`
 
 ### 2.1 The Two Applications
 
-1. **`e-SBE` (Primary Client & Mobile App):**
+1. **`e-SF` (Primary Client & Mobile App):**
    - **Root:** `frontend/`
    - **Audience:** Wholesale footwear buyers, counter customers, showroom visitors, and field sales agents.
    - **Focus:** Ultra-fast browsing, visual clarity, instant stock levels, WhatsApp photo sharing, and offline shopping carts.
@@ -56,8 +56,8 @@ The SBE Footwear Wholesale software suite powers wholesale distribution, real-ti
      - *Brand Landing Page:* Swiss luxury typography, superimposed pill-in-pill brand lockups (Paragon Gents/Ladies), authentic manufacturer vector badges.
      - *Offline Image Cache:* Delta caching via LocalStorage/SQLite and Cloudinary `w_400` WebP transformations.
 
-2. **`e-SBE Hub` (Operations & Financial Command Center):**
-   - **Root:** `sbe-hub/`
+2. **`e-SF Hub` (Operations & Financial Command Center):**
+   - **Root:** `sf-hub/`
    - **Audience:** Business owners, finance heads, accountants, and warehouse managers.
    - **Focus:** Financial health, party categorization, default risk scoring, physical sample audits, and system broadcasts.
    - **Key Features:**
@@ -68,18 +68,18 @@ The SBE Footwear Wholesale software suite powers wholesale distribution, real-ti
      - *Smart Dual-Mode Sync:* Live Tally ODBC/HTTP sync on PC; remote GitHub CDN refresh on mobile.
      - *Engineering Journal (`/journal`):* Interactive embedded knowledge base.
 
-### 2.2 The Shared Code Engine (`sbe-hub/vite.config.js`)
+### 2.2 The Shared Code Engine (`sf-hub/vite.config.js`)
 
-To prevent code duplication, `sbe-hub` uses a Vite pre-resolver plugin (`fallbackToFrontend()`):
+To prevent code duplication, `sf-hub` uses a Vite pre-resolver plugin (`fallbackToFrontend()`):
 ```javascript
-// sbe-hub/vite.config.js
+// sf-hub/vite.config.js
 if (source.startsWith('@/')) {
   resolvedPath = path.resolve(__dirname, 'src', source.slice(2));
 }
-// 1. Checks if file exists in sbe-hub/src/
+// 1. Checks if file exists in sf-hub/src/
 // 2. If not, transparently redirects to frontend/src/
 ```
-- **Rule of Thumb:** All common business logic (`useLedgerData`, `useStockData`, `useCart`, `usePartyTagger`, `useSampleRoomTagger`, `githubSync`, `notifications.js`) lives in `frontend/src/` and is inherited automatically by `sbe-hub`.
+- **Rule of Thumb:** All common business logic (`useLedgerData`, `useStockData`, `useCart`, `usePartyTagger`, `useSampleRoomTagger`, `githubSync`, `notifications.js`) lives in `frontend/src/` and is inherited automatically by `sf-hub`.
 
 ---
 
@@ -92,7 +92,7 @@ When Tally ERP 9 / Prime exports ledger balances to JSON, it has no knowledge of
 1. Before writing new Tally ledgers, the backend reads existing `ledger-data.json` into memory.
 2. It extracts all custom tags into a case-insensitive lookup map keyed by `ledgerName.toLowerCase().trim()`.
 3. Fresh accounting balances are merged with their preserved metadata tags.
-4. The file is written to disk simultaneously across both `frontend/public/assets/` and `sbe-hub/public/assets/`.
+4. The file is written to disk simultaneously across both `frontend/public/assets/` and `sf-hub/public/assets/`.
 5. Background Git automation (`gitCommitAndPush`) commits and pushes the updated data.
 
 ### 3.3 Client-Side Dual-Path Sync (`githubSync.js`)
@@ -112,7 +112,7 @@ If the backend is offline (e.g., manager working on mobile or from home):
    - Renders a pure black `#000000` banner at the bottom of each shared image.
    - Displays Date, Article Name, Size Run, Colorway, and Available Stock Qty in crisp JetBrains Mono.
 3. **Royal Minimalist Brand Summary Cover Page:**
-   - Synthesizes an off-white luxury card with geometric gold border, official manufacturer logo, HD e-SBE logo, and large calendar date/day lockup.
+   - Synthesizes an off-white luxury card with geometric gold border, official manufacturer logo, HD e-SF logo, and large calendar date/day lockup.
 
 ---
 
@@ -120,7 +120,7 @@ If the backend is offline (e.g., manager working on mobile or from home):
 
 1. **Storage Feed:** Appended to `assets/notifications.json` with payload `{ id, title, body, targetRoute, timestamp, priority }`.
 2. **Client Startup Polling (`checkAndNotifyBroadcasts` in `frontend/src/utils/notifications.js`):**
-   - Checks unseen notification IDs against `localStorage['sbe_seen_notification_ids']`.
+   - Checks unseen notification IDs against `localStorage['sf_seen_notification_ids']`.
    - Uses `@capacitor/local-notifications` to trigger native Android system status bar alerts.
    - Deep-links to target routes (`/workzone/new-arrivals`, `/rate-chart`, etc.) upon notification click.
 
@@ -130,13 +130,13 @@ If the backend is offline (e.g., manager working on mobile or from home):
 
 | Date / Milestone | Commits / PRs | Problems Encountered | Engineering Resolution |
 | :--- | :--- | :--- | :--- |
-| **2026-10-08** | Production Deploy | Engineering Journal route missing in SBE Hub & broken sync button; Need customer classification & risk scoring | Added `/journal` route to `sbe-hub`, rebuilt Journal as authoritative AI Master Guide; Built Party Tagger (`partyType`, `creditStatus`, `settlementStatus`); Added Sample Room staging, Notification Broadcaster, and Tally in-memory metadata lock. |
+| **2026-10-08** | Production Deploy | Engineering Journal route missing in SF Hub & broken sync button; Need customer classification & risk scoring | Added `/journal` route to `sf-hub`, rebuilt Journal as authoritative AI Master Guide; Built Party Tagger (`partyType`, `creditStatus`, `settlementStatus`); Added Sample Room staging, Notification Broadcaster, and Tally in-memory metadata lock. |
 | **2026-10-07** | `2241a4c`, `26660c9`, `705d1e4` | Tall portrait photos squashed in One Touch mode; Eeken 16104 showing wrong MRP 649 card | Fixed canvas letterboxing to preserve natural aspect ratio; Mapped Eeken 16104 to official HD dealer poster; Bulk uploaded photos across Fencer, Cubix, Magnet, Loose. |
 | **2026-10-06** | `413cbbf`, `ae72ba4`, `3379a43` | Clean View showing cards with broken images; Canvas memory lag on mobile | Filtered out broken cloud images in Clean View; Refactored One Touch to direct HTML5 Canvas rendering; Bulk uploaded 95+ Swastik & Vertex articles. |
-| **2026-10-05** | `b99b31d`, `575a27b`, `e271b47` | Routine photo uploads triggering unnecessary Google Play APK builds; Git flooded with single-photo commits | Implemented negative path patterns in GitHub Actions CI; Added session photo batch staging; Updated HD cropped e-SBE logo across assets. |
+| **2026-10-05** | `b99b31d`, `575a27b`, `e271b47` | Routine photo uploads triggering unnecessary Google Play APK builds; Git flooded with single-photo commits | Implemented negative path patterns in GitHub Actions CI; Added session photo batch staging; Updated HD cropped e-SF logo across assets. |
 | **2026-10-04** | `8d94031`, `d2837c7`, `4d465e4` | Need clean photo-only catalog for customers while keeping upload workflow for admin | Built Triple Toggle (Clean / All / Upload) with admin password protection; Added pure black bottom specs extension bar to WhatsApp share images. |
-| **2026-09-24 - 27** | `e4dafc5`, `078db35`, `d30e497` | SBE Hub needed as independent app without duplicating frontend code | Created standalone SBE Hub app with Vite `fallbackToFrontend()` shared plugin; Remade Line Debtors Analyzer with 30/60/90 days aging; Built Google Play release signing pipeline. |
-| **2026-09-20 - 23** | `0c61877`, `365633d`, `dieqsg5tr` | AI mockup SVG logos and swapped multi-variant color cards | Purged AI SVGs in favor of authentic vector logos; Designed luxury Swiss typography header; Fixed 62 colorway database records; Added secondary Cloudinary failover & Cloudflare edge proxy. |
+| **2026-09-24 - 27** | `e4dafc5`, `078db35`, `d30e497` | SF Hub needed as independent app without duplicating frontend code | Created standalone SF Hub app with Vite `fallbackToFrontend()` shared plugin; Remade Line Debtors Analyzer with 30/60/90 days aging; Built Google Play release signing pipeline. |
+| **2026-09-20 - 23** | `0c61877`, `365633d`, `emxrzem0` | AI mockup SVG logos and swapped multi-variant color cards | Purged AI SVGs in favor of authentic vector logos; Designed luxury Swiss typography header; Fixed 62 colorway database records; Added secondary Cloudinary failover & Cloudflare edge proxy. |
 
 ---
 

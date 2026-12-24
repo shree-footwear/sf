@@ -37,4 +37,4 @@ base64 -w 0 frontend/android/app/release-key.keystore > keystore_base64.txt
     3.  Upload the new release to the "Production" track on Play Store.
 
 ## Note on First Run
-Since you haven't uploaded the first version manually via the console yet (or just did), make sure the `packageName` in `android-release.yml` matches exactly (`com.sbe.stock.app`).
+Since you haven't uploaded the first version manually via the console yet (or just did), make sure the `packageName` in `android-release.yml` matches exactly (`com.sf.stock.app`).

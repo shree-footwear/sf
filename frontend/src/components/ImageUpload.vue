@@ -38,7 +38,7 @@ export default {
       uploading: false,
       uploadError: null,
       uploadedImageUrl: null,
-      cloudinary: new Cloudinary({ cloud: { cloudName: "dieqsg5tr" } }),
+      cloudinary: new Cloudinary({ cloud: { cloudName: "emxrzem0" } }),
     };
   },
   methods: {
@@ -52,9 +52,9 @@ export default {
       try {
         const formData = new FormData();
         formData.append("file", this.file);
-        formData.append("upload_preset", "sbe-stock");
+        formData.append("upload_preset", "sf-stock");
         const response = await fetch(
-          "https://api.cloudinary.com/v1_1/dieqsg5tr/image/upload",
+          "https://api.cloudinary.com/v1_1/emxrzem0/image/upload",
           {
             method: "POST",
             body: formData,

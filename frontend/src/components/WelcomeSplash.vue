@@ -5,11 +5,11 @@
       <p class="text-slate-400 text-sm font-medium uppercase tracking-widest">Welcome to</p>
       
       <h1 class="text-3xl sm:text-4xl md:text-5xl font-black text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-indigo-600 tracking-tight leading-tight px-4">
-        M/S Sri Brundabana Enterprises
+        M/S. SHREE FOOTWEAR
       </h1>
       
       <h2 class="text-xl sm:text-2xl font-bold text-slate-700">
-        Rayagada
+        Srikakulam
       </h2>
 
       <div class="pt-4">

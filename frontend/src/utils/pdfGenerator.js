@@ -31,13 +31,13 @@ export const generateOrderPDF = async (cart, customerDetails) => {
         doc.setFont("helvetica", "bold");
         doc.setFontSize(22);
         doc.setTextColor(0, 0, 0); // Pure Black
-        doc.text("SRI BRUNDABANA ENTERPRISES", pageWidth / 2, 20, { align: "center" });
+        doc.text("SHREE FOOTWEAR", pageWidth / 2, 20, { align: "center" });
 
         // Subtitle
         doc.setFontSize(10);
         doc.setFont("helvetica", "normal");
         doc.setTextColor(80); // Dark Gray
-        doc.text("RAYAGADA • ODISHA", pageWidth / 2, 27, { align: "center" });
+        doc.text("SRIKAKULAM • ANDHRA PRADESH", pageWidth / 2, 27, { align: "center" });
 
         // Purchase Order Badge (Outlined, not filled)
         doc.setDrawColor(0, 0, 0);

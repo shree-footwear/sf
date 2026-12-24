@@ -10,7 +10,7 @@ const isNative = Capacitor.isNativePlatform();
 let initialized = false;
 const isLoginModalOpen = ref(false);
 
-const STORAGE_KEY = 'sbe_admin_role';
+const STORAGE_KEY = 'sf_admin_role';
 
 const hashPassword = async (msg) => {
     const encoder = new TextEncoder();
@@ -59,9 +59,9 @@ export const unlockSyncToken = async (key) => {
             .map((h, i) => String.fromCharCode(parseInt(h, 16) ^ key.charCodeAt(i % key.length)))
             .join('');
         if (decrypted && decrypted.startsWith('ghp_')) {
-            localStorage.setItem('sbe_github_token', decrypted);
+            localStorage.setItem('sf_github_token', decrypted);
             if (isNative) {
-                await Preferences.set({ key: 'sbe_github_token', value: decrypted });
+                await Preferences.set({ key: 'sf_github_token', value: decrypted });
             }
             return true;
         }
@@ -70,15 +70,15 @@ export const unlockSyncToken = async (key) => {
 };
 
 export const hasGitHubToken = () => {
-    return !!(localStorage.getItem('sbe_github_token') || import.meta.env.VITE_GITHUB_TOKEN);
+    return !!(localStorage.getItem('sf_github_token') || import.meta.env.VITE_GITHUB_TOKEN);
 };
 
 export const setCustomGitHubToken = async (token) => {
     if (!token || !token.trim()) return false;
     const cleanToken = token.trim();
-    localStorage.setItem('sbe_github_token', cleanToken);
+    localStorage.setItem('sf_github_token', cleanToken);
     if (isNative) {
-        await Preferences.set({ key: 'sbe_github_token', value: cleanToken });
+        await Preferences.set({ key: 'sf_github_token', value: cleanToken });
     }
     return true;
 };
@@ -98,9 +98,9 @@ export function useAdmin() {
                     localStorage.removeItem(oldKey);
                 }
             } else {
-                const { value: storedToken } = await Preferences.get({ key: 'sbe_github_token' });
-                if (storedToken && !localStorage.getItem('sbe_github_token')) {
-                    localStorage.setItem('sbe_github_token', storedToken);
+                const { value: storedToken } = await Preferences.get({ key: 'sf_github_token' });
+                if (storedToken && !localStorage.getItem('sf_github_token')) {
+                    localStorage.setItem('sf_github_token', storedToken);
                 }
             }
 
@@ -108,27 +108,27 @@ export function useAdmin() {
             if (value === 'admin') {
                 appStore.setAdmin(true);
                 appStore.setSuperAdmin(false);
-                if (!localStorage.getItem('sbe_github_token')) {
+                if (!localStorage.getItem('sf_github_token')) {
                     await unlockSyncToken('sahil123');
                 }
             } else if (value === 'superadmin') {
                 appStore.setAdmin(true);
                 appStore.setSuperAdmin(true);
-                if (!localStorage.getItem('sbe_github_token')) {
+                if (!localStorage.getItem('sf_github_token')) {
                     await unlockSyncToken('sahil123');
                 }
             } else if (value === 'sahil') {
                 appStore.setAdmin(true);
                 appStore.setSuperAdmin(true);
                 await checkWorkzoneAuth('sahil');
-                if (!localStorage.getItem('sbe_github_token')) {
+                if (!localStorage.getItem('sf_github_token')) {
                     await unlockSyncToken('sahil123');
                 }
             } else if (value === 'slnp') {
                 appStore.setAdmin(true);
                 appStore.setSuperAdmin(true);
                 await checkWorkzoneAuth('slnp');
-                if (!localStorage.getItem('sbe_github_token')) {
+                if (!localStorage.getItem('sf_github_token')) {
                     await unlockSyncToken('sahil123');
                 }
             }

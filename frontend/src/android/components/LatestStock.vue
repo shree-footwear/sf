@@ -9,7 +9,7 @@
         </button>
         <div>
           <h1 class="text-lg font-black tracking-tight">Latest Stock</h1>
-          <p class="text-[10px] text-slate-400 uppercase tracking-widest font-bold">Sri Brundabana Enterprises</p>
+          <p class="text-[10px] text-slate-400 uppercase tracking-widest font-bold">Shree Footwear</p>
         </div>
       </div>
       <div class="flex flex-col items-end gap-1">
@@ -159,7 +159,7 @@ import { Share } from '@capacitor/share';
 import { jsPDF } from 'jspdf';
 import axios from 'axios';
 
-const STORAGE_KEY = 'sbe_latest_stock';
+const STORAGE_KEY = 'sf_latest_stock';
 
 const GROUPS = [
   { folder: 'Cubix', brands: ['CUBIX', 'CUBIX 2'], onlyWithPhotos: true, minQty: 6, icon: '👟' },

@@ -136,7 +136,7 @@ const banners = [
     tab: 'PARAGON LADIES',
     brand: 'SOLEA',
     color: '#9333ea',
-    cloudinaryUrl: 'https://res.cloudinary.com/dieqsg5tr/image/upload/v1790145353/e-sbe/banners/02_solea_cover.webp',
+    cloudinaryUrl: 'https://res.cloudinary.com/emxrzem0/image/upload/v1798118513/e-sf/banners/02_solea_cover.webp',
     filename: '02_solea_cover.webp'
   },
   {
@@ -146,7 +146,7 @@ const banners = [
     tab: 'PARALITE',
     brand: 'PARALITE',
     color: '#2563eb',
-    cloudinaryUrl: 'https://res.cloudinary.com/dieqsg5tr/image/upload/v1790145362/e-sbe/banners/06_paralite_cover.webp',
+    cloudinaryUrl: 'https://res.cloudinary.com/emxrzem0/image/upload/v1798118514/e-sf/banners/06_paralite_cover.webp',
     filename: '06_paralite_cover.webp'
   },
   {
@@ -156,7 +156,7 @@ const banners = [
     tab: 'EEKEN',
     brand: 'EEKEN',
     color: '#0d9488',
-    cloudinaryUrl: 'https://res.cloudinary.com/dieqsg5tr/image/upload/v1790145377/e-sbe/banners/13_eeken_clogs.webp',
+    cloudinaryUrl: 'https://res.cloudinary.com/emxrzem0/image/upload/v1798118515/e-sf/banners/13_eeken_clogs.webp',
     filename: '13_eeken_clogs.webp'
   },
   {
@@ -166,7 +166,7 @@ const banners = [
     tab: 'P-TOES PARALITE',
     brand: 'P-TOES',
     color: '#ea580c',
-    cloudinaryUrl: 'https://res.cloudinary.com/dieqsg5tr/image/upload/v1790145368/e-sbe/banners/09_ptoes_cover.webp',
+    cloudinaryUrl: 'https://res.cloudinary.com/emxrzem0/image/upload/v1798118515/e-sf/banners/09_ptoes_cover.webp',
     filename: '09_ptoes_cover.webp'
   },
   {
@@ -176,7 +176,7 @@ const banners = [
     tab: 'PARAGON GENTS',
     brand: 'VERTEX',
     color: '#b45309',
-    cloudinaryUrl: 'https://res.cloudinary.com/dieqsg5tr/image/upload/v1790145356/e-sbe/banners/03_vertex_cover.webp',
+    cloudinaryUrl: 'https://res.cloudinary.com/emxrzem0/image/upload/v1798118513/e-sf/banners/03_vertex_cover.webp',
     filename: '03_vertex_cover.webp'
   },
   {
@@ -186,7 +186,7 @@ const banners = [
     tab: 'PARAGON GENTS',
     brand: 'COMFY',
     color: '#0284c7',
-    cloudinaryUrl: 'https://res.cloudinary.com/dieqsg5tr/image/upload/v1790145358/e-sbe/banners/04_comfy_cover.webp',
+    cloudinaryUrl: 'https://res.cloudinary.com/emxrzem0/image/upload/v1798118514/e-sf/banners/04_comfy_cover.webp',
     filename: '04_comfy_cover.webp'
   },
   {
@@ -196,7 +196,7 @@ const banners = [
     tab: 'Escoute',
     brand: 'ESCOUTE',
     color: '#475569',
-    cloudinaryUrl: 'https://res.cloudinary.com/dieqsg5tr/image/upload/v1790145360/e-sbe/banners/05_escoute_cover.webp',
+    cloudinaryUrl: 'https://res.cloudinary.com/emxrzem0/image/upload/v1798118514/e-sf/banners/05_escoute_cover.webp',
     filename: '05_escoute_cover.webp'
   },
   {
@@ -206,7 +206,7 @@ const banners = [
     tab: 'PARAGON LADIES',
     brand: 'MERIVA',
     color: '#db2777',
-    cloudinaryUrl: 'https://res.cloudinary.com/dieqsg5tr/image/upload/v1790145364/e-sbe/banners/07_meriva_cover.webp',
+    cloudinaryUrl: 'https://res.cloudinary.com/emxrzem0/image/upload/v1798118514/e-sf/banners/07_meriva_cover.webp',
     filename: '07_meriva_cover.webp'
   },
   {
@@ -216,7 +216,7 @@ const banners = [
     tab: 'Max',
     brand: 'MAX',
     color: '#16a34a',
-    cloudinaryUrl: 'https://res.cloudinary.com/dieqsg5tr/image/upload/v1790145366/e-sbe/banners/08_paragon_max_cover.webp',
+    cloudinaryUrl: 'https://res.cloudinary.com/emxrzem0/image/upload/v1798118514/e-sf/banners/08_paragon_max_cover.webp',
     filename: '08_paragon_max_cover.webp'
   },
   {
@@ -226,7 +226,7 @@ const banners = [
     tab: 'School',
     brand: 'SCHOOL',
     color: '#3b82f6',
-    cloudinaryUrl: 'https://res.cloudinary.com/dieqsg5tr/image/upload/v1790145370/e-sbe/banners/10_school_shoes_cover.webp',
+    cloudinaryUrl: 'https://res.cloudinary.com/emxrzem0/image/upload/v1798118515/e-sf/banners/10_school_shoes_cover.webp',
     filename: '10_school_shoes_cover.webp'
   },
   {
@@ -236,7 +236,7 @@ const banners = [
     tab: 'Safety',
     brand: 'TUFFBOOT',
     color: '#dc2626',
-    cloudinaryUrl: 'https://res.cloudinary.com/dieqsg5tr/image/upload/v1790145372/e-sbe/banners/11_tuffboot_cover.webp',
+    cloudinaryUrl: 'https://res.cloudinary.com/emxrzem0/image/upload/v1798118515/e-sf/banners/11_tuffboot_cover.webp',
     filename: '11_tuffboot_cover.webp'
   },
   {
@@ -246,7 +246,7 @@ const banners = [
     tab: 'EEKEN',
     brand: 'EEKEN',
     color: '#059669',
-    cloudinaryUrl: 'https://res.cloudinary.com/dieqsg5tr/image/upload/v1790145375/e-sbe/banners/12_eeken_main.webp',
+    cloudinaryUrl: 'https://res.cloudinary.com/emxrzem0/image/upload/v1798118515/e-sf/banners/12_eeken_main.webp',
     filename: '12_eeken_main.webp'
   },
   {
@@ -256,7 +256,7 @@ const banners = [
     tab: 'PARAGON GENTS',
     brand: 'PARAGON',
     color: '#e11d48',
-    cloudinaryUrl: 'https://res.cloudinary.com/dieqsg5tr/image/upload/v1790145352/e-sbe/banners/01_paragon_main.webp',
+    cloudinaryUrl: 'https://res.cloudinary.com/emxrzem0/image/upload/v1798118513/e-sf/banners/01_paragon_main.webp',
     filename: '01_paragon_main.webp'
   }
 ];

@@ -94,7 +94,7 @@ watch(() => route.query, async (query) => {
 }, { immediate: true, deep: true });
 
 const isLocal = ref(window.location.hostname === "localhost" || window.location.hostname === "127.0.0.1");
-const cloudName = import.meta.env.VITE_CLOUDINARY_SECONDARY_CLOUD_NAME || 'dieqsg5tr';
+const cloudName = import.meta.env.VITE_CLOUDINARY_SECONDARY_CLOUD_NAME || 'emxrzem0';
 
 // Pages that are part of the Hub (navbar is completely hidden on these)
 const hubPages = new Set(['/home', '/ledger', '/daybook', '/sample-room', '/stock-trend', '/pdf-gen', '/rate-chart', '/line-list', '/quotation', '/old-stock', '/analyzer']);
@@ -106,35 +106,35 @@ const hideMobileBottomBar = computed(() => {
 
 // UI State
 const activeScrollGroup = ref('');
-const companyName = ref('SBE');
+const companyName = ref('SF');
 
 
 // Load Config with robust Offline Caching & Fallback
 const loadConfig = async () => {
     try {
-        const configFile = import.meta.env.VITE_CONFIG_FILE || 'sbe.json';
+        const configFile = import.meta.env.VITE_CONFIG_FILE || 'sf.json';
         const response = await fetch(`${import.meta.env.BASE_URL}config/${configFile}?t=${Date.now()}`);
         if (!response.ok) throw new Error(`HTTP ${response.status}`);
         const conf = await response.json();
         appStore.$patch({ config: conf });
-        companyName.value = conf.companyName || 'SBE';
+        companyName.value = conf.companyName || 'SF';
         try {
-            localStorage.setItem('sbe_config_cache', JSON.stringify(conf));
+            localStorage.setItem('sf_config_cache', JSON.stringify(conf));
         } catch (e) {}
     } catch (err) {
         // Offline Fallback 1: LocalStorage Cache
         try {
-            const cached = localStorage.getItem('sbe_config_cache');
+            const cached = localStorage.getItem('sf_config_cache');
             if (cached) {
                 const conf = JSON.parse(cached);
                 appStore.$patch({ config: conf });
-                companyName.value = conf.companyName || 'SBE';
+                companyName.value = conf.companyName || 'SF';
                 return;
             }
         } catch (e) {}
         
         // Offline Fallback 2: Built-in default config
-        const fallbackConfig = { companyName: 'SBE Rayagada', theme: 'blue' };
+        const fallbackConfig = { companyName: 'SF Srikakulam', theme: 'blue' };
         appStore.$patch({ config: fallbackConfig });
         companyName.value = fallbackConfig.companyName;
     }

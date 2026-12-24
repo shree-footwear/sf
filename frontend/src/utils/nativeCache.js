@@ -3,7 +3,7 @@ import { Capacitor } from '@capacitor/core';
 import { getOptimizedImageUrl } from './formatters.js';
 
 const CACHE_DIR = 'image_cache';
-const CACHE_NAME = 'sbe-images-v1';
+const CACHE_NAME = 'sf-images-v1';
 let isSyncing = false;
 
 /**
@@ -162,6 +162,6 @@ export async function fetchCachedImageAsBase64(url, productName) {
  */
 export async function performDeltaSync(stockDataList = null) {
   // Intentionally a no-op to prevent burning Cloudinary bandwidth credits.
-  console.log('[SBE Cache] On-demand lazy caching active (bulk prefetch disabled to conserve Cloudinary credits).');
+  console.log('[SF Cache] On-demand lazy caching active (bulk prefetch disabled to conserve Cloudinary credits).');
   return;
 }

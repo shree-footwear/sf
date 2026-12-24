@@ -31,11 +31,11 @@ const ledgerDataPath = path.resolve(
 );
 const hubStockDataPath = path.resolve(
   __dirname,
-  "../../sbe-hub/public/assets/stock-data.json"
+  "../../sf-hub/public/assets/stock-data.json"
 );
 const hubLedgerDataPath = path.resolve(
   __dirname,
-  "../../sbe-hub/public/assets/ledger-data.json"
+  "../../sf-hub/public/assets/ledger-data.json"
 );
 const notificationsPath = path.resolve(
   __dirname,
@@ -43,7 +43,7 @@ const notificationsPath = path.resolve(
 );
 const hubNotificationsPath = path.resolve(
   __dirname,
-  "../../sbe-hub/public/assets/notifications.json"
+  "../../sf-hub/public/assets/notifications.json"
 );
 const tallyTimeout = 120000; // 2 minutes timeout for Tally queries
 const repoRoot = path.resolve(__dirname, "../../");
